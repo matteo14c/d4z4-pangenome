@@ -1,0 +1,25 @@
+figure_in_article	script	output (relative to workflow/scripts/figures_msv9/)
+Figure 1	workflow/scripts/figures_msv9/fig1_msv9.R	out/Figure1.pdf, out/Figure1.png
+Figure 2	workflow/scripts/figures_msv9/fig2_msv9.R	out/Figure2.pdf, out/Figure2.png
+Figure 3	workflow/scripts/figures_msv9/fig3_msv9.R	out/Figure3.pdf, out/Figure3.png
+Figure 4	workflow/scripts/figures_msv9/fig4_msv9.R	out/Figure4.pdf, out/Figure4.png
+Figure 5	workflow/scripts/figures_msv9/fig5_msv9.R	out/Figure5.pdf, out/Figure5.png
+Fig. S1	workflow/scripts/figures_msv9/supplementary/FigS1__build_S1/v2/figS1.R	supplementary/FigS1__build_S1/v2/out/figS1.png
+Fig. S2	workflow/scripts/figures_msv9/supplementary/FigS2__build_S2/v2/figS2.R	supplementary/FigS2__build_S2/v2/out/figS2.png
+Fig. S3	workflow/scripts/figures_msv9/figS3_msv9.R	out/FigS3.pdf, out/FigS3.png
+Fig. S4	workflow/scripts/figures_msv9/supplementary/FigS4__build_S6/final_2026-11-03/v2/figS6.R	supplementary/FigS4__build_S6/final_2026-11-03/v2/out/figS6.png
+Fig. S5	workflow/scripts/figures_msv9/figS7_msv9.R	out/FigS7.pdf, out/FigS7.png (build name figS7)
+Fig. S6	workflow/scripts/figures_msv9/supplementary/FigS6__build_S8/figS8.R	supplementary/FigS6__build_S8/out/figS8.png
+Fig. S7	workflow/scripts/figures_msv9/supplementary/FigS7__build_S9/v2/figS9.R	supplementary/FigS7__build_S9/v2/out/figS9.png
+Fig. S8	workflow/scripts/figures_msv9/supplementary/FigS8__build_S10/v2/figS10.R	supplementary/FigS8__build_S10/v2/out/figS10.png
+Fig. S9	workflow/scripts/figures_msv9/supplementary/FigS9__build_S12/v2_notext/figS12.R	supplementary/FigS9__build_S12/v2_notext/out/figS12.png
+Fig. S10	workflow/scripts/figures_msv9/supplementary/FigS10__build_S14/v2/figS14.R	supplementary/FigS10__build_S14/v2/out/figS14.png
+Fig. S11	workflow/scripts/figures_msv9/fig5_msv9.R	out/FigS18.pdf, out/FigS18.png (contacts panel; build name FigS18)
+Fig. S12	workflow/scripts/figures_msv9/fig1_msv9.R	out/FigS17.pdf, out/FigS17.png (Nei panel; build name FigS17)
+Fig. S13	workflow/scripts/figures_msv9/supplementary/FigS13__build_S4/v2/figS4.R	supplementary/FigS13__build_S4/v2/out/figS4.png
+Fig. S14	workflow/scripts/figures_msv9/supplementary/FigS14__build_S15/v2/figS15.R	supplementary/FigS14__build_S15/v2/out/figS15.png
+Fig. S15	workflow/scripts/figures_msv9/supplementary/FigS15__build_S5/figS5.R	supplementary/FigS15__build_S5/out/figS5.png
+Fig. S16	workflow/scripts/figures_msv9/fig3_msv9.R	out/FigS19.pdf, out/FigS19.png (allele size panel; build name FigS19)
+Fig. S17	workflow/scripts/figures_msv9/supplementary/FigS17__build_S_spacer_annotation_layers/v2_notext/figS_spacer_annotation_layers.R	supplementary/FigS17__build_S_spacer_annotation_layers/v2_notext/out/figS_spacer_annotation_layers.png
+Fig. S18	workflow/scripts/figures_msv9/supplementary/FigS18__build_S13/final_2026-11-02/figS13/figS13_2026-11-02.R	supplementary/FigS18__build_S13/final_2026-11-02/figS13/figS13.png
+Fig. S19	workflow/scripts/figures_msv9/supplementary/FigS19__build_S11/v2_notext/figS11.R	supplementary/FigS19__build_S11/v2_notext/out/figS11.png

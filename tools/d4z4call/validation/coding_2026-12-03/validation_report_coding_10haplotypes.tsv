@@ -1,0 +1,84 @@
+check	scope	n_compared	n_identical	n_mismatch	expected	observed	example
+file md5 orfs.tsv = orf_per_label	per label	10	10	0			
+file md5 orf_contexts.fa = orf_per_label	per label	10	10	0			
+file md5 orf_proteins.fa = orf_per_label	per label	10	10	0			
+file md5 orf_vs_dux4.tsv = orf_per_label	per label	10	10	0			
+ORF ids (dux4_id) present in both	all ORFs	4098	4098	0			
+orfs.tsv column context_downstream_bp	all ORFs	4098	4098	0			
+orfs.tsv column context_end	all ORFs	4098	4098	0			
+orfs.tsv column context_length	all ORFs	4098	4098	0			
+orfs.tsv column context_start	all ORFs	4098	4098	0			
+orfs.tsv column context_upstream_bp	all ORFs	4098	4098	0			
+orfs.tsv column contig	all ORFs	4098	4098	0			
+orfs.tsv column dux4_aln_len	all ORFs	4098	4098	0			
+orfs.tsv column dux4_hit_end	all ORFs	4098	4098	0			
+orfs.tsv column dux4_hit_start	all ORFs	4098	4098	0			
+orfs.tsv column dux4_pid	all ORFs	4098	4098	0			
+orfs.tsv column dux4_qend	all ORFs	4098	4098	0			
+orfs.tsv column dux4_qstart	all ORFs	4098	4098	0			
+orfs.tsv column dux4_to_plam_dist	all ORFs	4098	4098	0			
+orfs.tsv column element_class	all ORFs	4098	4098	0			
+orfs.tsv column element_id	all ORFs	4098	4098	0			
+orfs.tsv column element_length	all ORFs	4098	4098	0			
+orfs.tsv column haplotype	all ORFs	4098	4098	0			
+orfs.tsv column label	all ORFs	4098	4098	0			
+orfs.tsv column orf_nt_len	all ORFs	4098	4098	0			
+orfs.tsv column orf_status	all ORFs	4098	4098	0			
+orfs.tsv column plam_end	all ORFs	4098	4098	0			
+orfs.tsv column plam_present	all ORFs	4098	4098	0			
+orfs.tsv column plam_start	all ORFs	4098	4098	0			
+orfs.tsv column polyA_motif	all ORFs	4098	4098	0			
+orfs.tsv column polyAplam	all ORFs	4098	4098	0			
+orfs.tsv column projected_atg	all ORFs	4098	4098	0			
+orfs.tsv column projected_cds_end	all ORFs	4098	4098	0			
+orfs.tsv column protein_aa_len	all ORFs	4098	4098	0			
+orfs.tsv column sample_id	all ORFs	4098	4098	0			
+orfs.tsv column start_codon	all ORFs	4098	4098	0			
+orfs.tsv column strand	all ORFs	4098	4098	0			
+orfs.tsv column valid_protein	all ORFs	4098	4098	0			
+copies (element_id) present in both	pas_per_label	5016	5016	0			
+PAS window column stop_genomic_pos	all copies	5016	5016	0			
+PAS window column window_genomic_start	all copies	5016	5016	0			
+PAS window column window_genomic_end	all copies	5016	5016	0			
+PAS window column window_len_scanned	all copies	5016	5016	0			
+PAS window column contig_stop1000_polyA_valid	all copies	5016	5016	0			
+PAS window column contig_stop1000_polyA_motif	all copies	5016	5016	0			
+PAS window column contig_stop1000_polyA_pos_in_window	all copies	5016	5016	0			
+PAS window column contig_stop1000_polyA_dist_from_stop	all copies	5016	5016	0			
+PAS window column contig_stop1000_polyA_genomic_start	all copies	5016	5016	0			
+PAS window column contig_stop1000_polyA_genomic_end	all copies	5016	5016	0			
+PAS window column contig_stop1000_pas_canonical_count	all copies	5016	5016	0			
+PAS window column contig_stop1000_pas_canonical_hits	all copies	5016	5016	0			
+PAS window column contig_stop1000_pas_alternative_count	all copies	5016	5016	0			
+PAS window column contig_stop1000_pas_alternative_hits	all copies	5016	5016	0			
+PAS window column contig_stop1000_pas_weak_count	all copies	5016	5016	0			
+PAS window column contig_stop1000_pas_weak_hits	all copies	5016	5016	0			
+116 evidence column any_recognized_pas_candidate	all copies	5016	5016	0			
+116 evidence column both_reference_homeobox_spans_fully_covered	all copies	5016	5016	0			
+116 evidence column dux4_fl_best_alignment_length_aa	all copies	5016	5016	0			
+116 evidence column dux4_fl_best_bitscore	all copies	5016	5016	0			
+116 evidence column dux4_fl_best_evalue	all copies	5016	5016	0			
+116 evidence column dux4_fl_best_orf_alignment_aa	all copies	5016	5016	0			
+116 evidence column dux4_fl_best_pident	all copies	5016	5016	0			
+116 evidence column dux4_fl_best_reference_alignment_aa	all copies	5016	5016	0			
+116 evidence column hd1_reference_aa_covered	all copies	5016	5016	0			
+116 evidence column hd1_reference_coverage_pct	all copies	5016	5016	0			
+116 evidence column hd1_reference_interval_aa	all copies	5016	5016	0			
+116 evidence column hd1_reference_span_fully_covered	all copies	5016	5016	0			
+116 evidence column hd2_reference_aa_covered	all copies	5016	5016	0			
+116 evidence column hd2_reference_coverage_pct	all copies	5016	5016	0			
+116 evidence column hd2_reference_interval_aa	all copies	5016	5016	0			
+116 evidence column hd2_reference_span_fully_covered	all copies	5016	5016	0			
+116 evidence column label	all copies	5016	5016	0			
+116 evidence column n_projected_orfs	all copies	5016	5016	0			
+116 evidence column pas_alternative_count	all copies	5016	5016	0			
+116 evidence column pas_alternative_hits	all copies	5016	5016	0			
+116 evidence column pas_canonical_count	all copies	5016	5016	0			
+116 evidence column pas_canonical_hits	all copies	5016	5016	0			
+116 evidence column pas_weak_count	all copies	5016	5016	0			
+116 evidence column pas_weak_hits	all copies	5016	5016	0			
+116 evidence column selected_orf_id	all copies	5016	5016	0			
+116 evidence column selected_orf_protein_length_aa	all copies	5016	5016	0			
+116 evidence column selected_orf_start_codon	all copies	5016	5016	0			
+116 evidence column selected_orf_status	all copies	5016	5016	0			
+116 evidence column selected_orf_stop_found	all copies	5016	5016	0			

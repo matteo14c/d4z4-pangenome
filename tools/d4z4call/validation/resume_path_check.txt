@@ -1,0 +1,11 @@
+window_names.tsv identical (resume path vs full run)
+HG00097_hap1 window_markers identical
+HG00097_hap2 window_markers identical
+HG00126_hap2 window_markers identical
+HG00146_hap1 window_markers identical
+HG00290_hap1 window_markers identical
+HG01123_mat window_markers identical
+HG01258_mat window_markers identical
+HG02257_pat window_markers identical
+HG06807_mat window_markers identical
+NA19700_hap2 window_markers identical

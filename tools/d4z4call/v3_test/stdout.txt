@@ -1,0 +1,16 @@
+catalogue copies 242963 | L01 26256
+terminal arrays: v3 1183 published 1183 {'both': 1183, 'left_only': 0, 'right_only': 0}
+all_terminal_arrays: 1183 rows, 29 shared columns compared, rows that differ: 0
+solver exit 0 
+solved_ends.tsv: BYTE-IDENTICAL
+unsolved_material.tsv: BYTE-IDENTICAL
+haplotype_status.tsv: BYTE-IDENTICAL
+contig_classes.tsv: BYTE-IDENTICAL
+extra_ends.tsv: BYTE-IDENTICAL
+array_unit_layers.tsv: 1183 rows, 16 shared columns compared, rows that differ: 0
+alleles_by_contig_463hap.tsv: 1148 rows, 17 shared columns compared, rows that differ: 0
+terminal_contigs_telomere_models.tsv: 1148 rows, 24 shared columns compared, rows that differ: 0
+solved_ends: 920 rows, 20 shared columns compared, rows that differ: 0
+contigs with a different array type: 0 | different class: 0
+haplotype status v3: {'solved at 4q35 and 10q26': 390, 'solved at 4q35 and 10q26, with extra material': 39, 'ambiguous': 28, 'solved, a slot without an allele': 6}
+published: {'solved at 4q35 and 10q26': 390, 'solved at 4q35 and 10q26, with extra material': 39, 'ambiguous': 28, 'solved, a slot without an allele': 6}

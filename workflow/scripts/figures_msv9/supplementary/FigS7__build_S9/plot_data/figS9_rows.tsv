@@ -1,0 +1,17 @@
+haplotype	contig	accession	slot	hap_class	restricted_census	n_full_units	model	composition	allele_status	ref_bp	contig_len	x_left_kb	x_right_kb	contig_start_in_window	contig_end_in_window	old_classification
+HG02257_mat	HG02257#2#CM089258.1	CM089258.1	4q35 allele	in_cis	True	2	multi array, same orientation	4-type	complete	190765950	190800409	-183.051	34.459	False	True	in_cis_duplication
+HG03942_pat	HG03942#1#CM088391.1	CM088391.1	4q35 allele	in_cis	True	2	multi array, same orientation	4-type	complete	191343923	191384098	-301.35	40.175	False	True	in_cis_duplication
+NA19338_hap2	NA19338#2#CM087773.1	CM087773.1	4q35 allele	in_cis	False	2	multi array, same orientation	4-type	complete	191562698	191603681	-210.111	40.983	False	True	in_cis_duplication
+HG02572_pat	HG02572#1#CM088159.1	CM088159.1	10q26 allele	two_ends	True	1	one array	4-type	complete	134572945	134611877	-76.165	38.932	False	True	one_allele_split_across_contigs
+HG02572_pat	HG02572#1#CM088153.1	CM088153.1	4q35 allele	two_ends	True	1	one array	4-type	complete	192091298	192127765	-86.172	36.467	False	True	one_allele_split_across_contigs
+NA19185_hap1	NA19185#1#CM087728.1	CM087728.1	10q26 allele	two_ends	True	1	multi array, same orientation	different type	complete	134391458	134425681	-242.313	34.223	False	True	one_allele_split_across_contigs
+NA19185_hap1	NA19185#1#CM087722.1	CM087722.1	4q35 allele	two_ends	True	1	one array	4-type	complete	190925386	190959856	-175.137	34.47	False	True	one_allele_split_across_contigs
+HG00235_hap2	HG00235#2#JBIREE010000036.1	JBIREE010000036.1	terminal-array material, not placed	not_placed	True	1				71131	105436	-71.131	34.305	True	True	one_allele_split_across_contigs
+HG00235_hap2	HG00235#2#JBIREE010000060.1	JBIREE010000060.1	terminal-array material, not placed	not_placed	True	1				43186	76340	-43.186	33.154	True	True	one_allele_split_across_contigs
+HG02976_hap2	HG02976#2#CM087126.1	CM087126.1	10q26 allele	not_placed	True	1	one array	hybrid	complete	134307619	134346216	-73.021	38.597	False	True	mosaic_haplotype_absent_from_master
+HG02976_hap2	HG02976#2#JBHDVX010000031.1	JBHDVX010000031.1	terminal-array material, not placed	not_placed	True	1				28894	67211	-28.894	38.317	True	True	mosaic_haplotype_absent_from_master
+HG02976_hap2	HG02976#2#JBHDVX010000082.1	JBHDVX010000082.1	terminal-array material, not placed	not_placed	True	1				88919	132075	-88.919	43.156	True	True	mosaic_haplotype_absent_from_master
+NA19443_hap2	NA19443#2#JBHIIR010000056.1	JBHIIR010000056.1	terminal-array material, not placed	not_placed	True	1				72684	104016	-72.684	31.332	True	True	one_allele_split_across_contigs
+NA19443_hap2	NA19443#2#JBHIIR010000057.1	JBHIIR010000057.1	terminal-array material, not placed	not_placed	True	1				53904	87072	-53.904	33.168	True	True	one_allele_split_across_contigs
+NA21309_pat	NA21309#1#CM092107.1	CM092107.1	4q35 allele	extra_material	False	1	one array	4-type	complete	191116210	191150535	-69.509	34.325	False	True	one_allele_split_across_contigs
+NA21309_pat	NA21309#1#JAHEPC020000089.1	JAHEPC020000089.1	extra material	extra_material	False	1				62395	98538	-62.395	36.143	True	True	one_allele_split_across_contigs

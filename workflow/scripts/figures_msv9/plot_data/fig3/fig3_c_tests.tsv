@@ -1,0 +1,3 @@
+locus	n_complete	n_joined	median_complete	median_joined	P_mann_whitney	test
+4q35	329	44	24.0	31.5	2.3771554425344732e-05	two-sided Mann-Whitney, normal approximation with tie correction
+10q26	314	55	19.5	28.0	1.5264695387706695e-06	two-sided Mann-Whitney, normal approximation with tie correction

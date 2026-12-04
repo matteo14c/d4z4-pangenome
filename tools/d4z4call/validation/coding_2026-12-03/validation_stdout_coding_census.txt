@@ -1,0 +1,136 @@
+labels 464 copies 242963
+file md5 orfs.tsv = orf_per_label [per label]: 463/464 identical; e.g. T2T
+file md5 orf_contexts.fa = orf_per_label [per label]: 464/464 identical
+file md5 orf_proteins.fa = orf_per_label [per label]: 464/464 identical
+file md5 orf_vs_dux4.tsv = orf_per_label [per label]: 464/464 identical
+ORF ids (dux4_id) present in both [all ORFs]: 198526/198526 identical
+orfs.tsv column context_downstream_bp [all ORFs]: 198526/198526 identical
+orfs.tsv column context_end [all ORFs]: 198526/198526 identical
+orfs.tsv column context_length [all ORFs]: 198526/198526 identical
+orfs.tsv column context_start [all ORFs]: 198526/198526 identical
+orfs.tsv column context_upstream_bp [all ORFs]: 198526/198526 identical
+orfs.tsv column contig [all ORFs]: 198526/198526 identical
+orfs.tsv column dux4_aln_len [all ORFs]: 198526/198526 identical
+orfs.tsv column dux4_hit_end [all ORFs]: 198526/198526 identical
+orfs.tsv column dux4_hit_start [all ORFs]: 198526/198526 identical
+orfs.tsv column dux4_pid [all ORFs]: 198526/198526 identical
+orfs.tsv column dux4_qend [all ORFs]: 198526/198526 identical
+orfs.tsv column dux4_qstart [all ORFs]: 198526/198526 identical
+orfs.tsv column dux4_to_plam_dist [all ORFs]: 198526/198526 identical
+orfs.tsv column element_class [all ORFs]: 198526/198526 identical
+orfs.tsv column element_id [all ORFs]: 198526/198526 identical
+orfs.tsv column element_length [all ORFs]: 198526/198526 identical
+orfs.tsv column haplotype [all ORFs]: 198093/198526 identical; e.g. T2T:T2T_D4Z4_00001_CHM13#0#chr1_128105721_128109167_-|DUX4|128106471|128107738: hap vs T2T
+orfs.tsv column label [all ORFs]: 198526/198526 identical
+orfs.tsv column orf_nt_len [all ORFs]: 198526/198526 identical
+orfs.tsv column orf_status [all ORFs]: 198526/198526 identical
+orfs.tsv column plam_end [all ORFs]: 198526/198526 identical
+orfs.tsv column plam_present [all ORFs]: 198526/198526 identical
+orfs.tsv column plam_start [all ORFs]: 198526/198526 identical
+orfs.tsv column polyA_motif [all ORFs]: 198526/198526 identical
+orfs.tsv column polyAplam [all ORFs]: 198526/198526 identical
+orfs.tsv column projected_atg [all ORFs]: 198526/198526 identical
+orfs.tsv column projected_cds_end [all ORFs]: 198526/198526 identical
+orfs.tsv column protein_aa_len [all ORFs]: 198526/198526 identical
+orfs.tsv column sample_id [all ORFs]: 198526/198526 identical
+orfs.tsv column start_codon [all ORFs]: 198526/198526 identical
+orfs.tsv column strand [all ORFs]: 198526/198526 identical
+orfs.tsv column valid_protein [all ORFs]: 198526/198526 identical
+copies (element_id) present in both [pas_per_label]: 242963/242963 identical
+PAS window column stop_genomic_pos [all copies]: 242963/242963 identical
+PAS window column window_genomic_start [all copies]: 242963/242963 identical
+PAS window column window_genomic_end [all copies]: 242963/242963 identical
+PAS window column window_len_scanned [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_polyA_valid [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_polyA_motif [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_polyA_pos_in_window [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_polyA_dist_from_stop [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_polyA_genomic_start [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_polyA_genomic_end [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_pas_canonical_count [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_pas_canonical_hits [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_pas_alternative_count [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_pas_alternative_hits [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_pas_weak_count [all copies]: 242963/242963 identical
+PAS window column contig_stop1000_pas_weak_hits [all copies]: 242963/242963 identical
+116 evidence column any_recognized_pas_candidate [all copies]: 242963/242963 identical
+116 evidence column both_reference_homeobox_spans_fully_covered [all copies]: 242963/242963 identical
+116 evidence column dux4_fl_best_alignment_length_aa [all copies]: 242963/242963 identical
+116 evidence column dux4_fl_best_bitscore [all copies]: 242963/242963 identical
+116 evidence column dux4_fl_best_evalue [all copies]: 242963/242963 identical
+116 evidence column dux4_fl_best_orf_alignment_aa [all copies]: 242963/242963 identical
+116 evidence column dux4_fl_best_pident [all copies]: 242963/242963 identical
+116 evidence column dux4_fl_best_reference_alignment_aa [all copies]: 242963/242963 identical
+116 evidence column hd1_reference_aa_covered [all copies]: 242963/242963 identical
+116 evidence column hd1_reference_coverage_pct [all copies]: 242963/242963 identical
+116 evidence column hd1_reference_interval_aa [all copies]: 242963/242963 identical
+116 evidence column hd1_reference_span_fully_covered [all copies]: 242963/242963 identical
+116 evidence column hd2_reference_aa_covered [all copies]: 242963/242963 identical
+116 evidence column hd2_reference_coverage_pct [all copies]: 242963/242963 identical
+116 evidence column hd2_reference_interval_aa [all copies]: 242963/242963 identical
+116 evidence column hd2_reference_span_fully_covered [all copies]: 242963/242963 identical
+116 evidence column label [all copies]: 242963/242963 identical
+116 evidence column n_projected_orfs [all copies]: 242963/242963 identical
+116 evidence column pas_alternative_count [all copies]: 242963/242963 identical
+116 evidence column pas_alternative_hits [all copies]: 242963/242963 identical
+116 evidence column pas_canonical_count [all copies]: 242963/242963 identical
+116 evidence column pas_canonical_hits [all copies]: 242963/242963 identical
+116 evidence column pas_weak_count [all copies]: 242963/242963 identical
+116 evidence column pas_weak_hits [all copies]: 242963/242963 identical
+116 evidence column selected_orf_id [all copies]: 242963/242963 identical
+116 evidence column selected_orf_protein_length_aa [all copies]: 242963/242963 identical
+116 evidence column selected_orf_start_codon [all copies]: 242963/242963 identical
+116 evidence column selected_orf_status [all copies]: 242963/242963 identical
+116 evidence column selected_orf_stop_found [all copies]: 242963/242963 identical
+catalogue copies present in both [labels of the run]: 242963/242963 identical
+catalogue column selected_orf_id [all copies]: 242963/242963 identical
+catalogue column selected_orf_status [all copies]: 242963/242963 identical
+catalogue column selected_orf_protein_length_aa [all copies]: 242963/242963 identical
+catalogue column hd1_reference_aa_covered [all copies]: 242963/242963 identical
+catalogue column hd2_reference_aa_covered [all copies]: 242963/242963 identical
+catalogue column both_reference_homeobox_spans_fully_covered [all copies]: 242963/242963 identical
+catalogue column pas_canonical_hits [all copies]: 242963/242963 identical
+catalogue column pas_alternative_hits [all copies]: 242963/242963 identical
+catalogue column pas_weak_hits [all copies]: 242963/242963 identical
+catalogue column pas_canonical_count [all copies]: 242963/242963 identical
+catalogue column pas_alternative_count [all copies]: 242963/242963 identical
+HD-complete copies (116 both spans) = k7_hd_complete_elements [per element]: 59821/59821 identical
+k7 pass_disjoint_projected [HD-complete copies]: 59821/59821 identical
+k7 cterm_327_424_aa_covered [HD-complete copies]: 59821/59821 identical
+k7 cterm_405_424_aa_covered [HD-complete copies]: 59821/59821 identical
+k7 orf_len_aa [HD-complete copies]: 59821/59821 identical
+k7 selected_orf_id [HD-complete copies]: 59821/59821 identical
+strong-or-alternative candidates = k7_candidates_2033 [per element]: 2033/2033 identical
+k7_candidates_2033 orf_len_aa [2,033 candidates]: 2033/2033 identical
+k7_candidates_2033 orf_class [2,033 candidates]: 2033/2033 identical
+k7_candidates_2033 pas_tier [2,033 candidates]: 2033/2033 identical
+k7_candidates_2033 pas_position [2,033 candidates]: 2033/2033 identical
+k7_candidates_2033 top_hexamer [2,033 candidates]: 2033/2033 identical
+k7_candidates_2033 cterm_full [2,033 candidates]: 2033/2033 identical
+full-length strong-tier set = TableS_fulllength_strong_tier_elements [per element]: 234/234 identical
+TableS_fulllength orf_len_aa [full-length strong-tier]: 234/234 identical
+TableS_fulllength orf_class [full-length strong-tier]: 234/234 identical
+TableS_fulllength pas_tier [full-length strong-tier]: 234/234 identical
+TableS_fulllength pas_position [full-length strong-tier]: 234/234 identical
+TableS_fulllength top_hexamer [full-length strong-tier]: 234/234 identical
+funnel copies [T2T-inclusive]: observed 242963, expected 242963
+funnel funnel_two_homeodomains [T2T-inclusive]: observed 42450, expected 42450
+funnel funnel_strong_or_alternative [T2T-inclusive]: observed 2033, expected 2033
+funnel funnel_strong [T2T-inclusive]: observed 978, expected 978
+funnel funnel_orf_ge403 [T2T-inclusive]: observed 235, expected 235
+funnel funnel_full_length [T2T-inclusive]: observed 234, expected 234
+funnel copies [HPRC-only]: observed 242440, expected 242440
+funnel funnel_two_homeodomains [HPRC-only]: observed 42351, expected 42351
+funnel funnel_strong_or_alternative [HPRC-only]: observed 2029, expected 2029
+funnel funnel_strong [HPRC-only]: observed 975
+funnel funnel_orf_ge403 [HPRC-only]: observed 234
+funnel funnel_full_length [HPRC-only]: observed 233, expected 233
+funnel copies [T2T-CHM13]: observed 523, expected 523
+funnel funnel_two_homeodomains [T2T-CHM13]: observed 99
+funnel funnel_strong_or_alternative [T2T-CHM13]: observed 4
+funnel funnel_strong [T2T-CHM13]: observed 3
+funnel funnel_orf_ge403 [T2T-CHM13]: observed 1
+funnel funnel_full_length [T2T-CHM13]: observed 1, expected 1
+offsets {766: 230, 989: 1, 753: 3}
+Data S18 pas_strong per position (strong-tier set joined to published placement) [14 positions]: 14/14 identical
+TOTAL mismatching items 434

@@ -1,0 +1,9 @@
+chromosome	acrocentric	clusters_45S	juxtaposed_arrays	juxtaposed_with_45S	interleaved_arrays	interleaved_with_45S
+chr1	False	0	0	0	4	0
+chr4	False	0	1	0	0	0
+chr10	False	0	1	0	0	0
+chr13	True	1	0	0	1	1
+chr14	True	1	0	0	9	9
+chr15	True	2	0	0	2	2
+chr21	True	1	0	0	6	6
+chr22	True	1	0	0	6	6

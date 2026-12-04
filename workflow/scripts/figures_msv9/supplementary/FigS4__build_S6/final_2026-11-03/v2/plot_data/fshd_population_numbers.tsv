@@ -1,0 +1,151 @@
+key	value	basis
+full census|individuals	232	solved table
+full census|haplotypes	463	solved table
+full census|slots	926	solved table
+full census|haplotypes_with_macropopulation	459	sample structure
+restricted census|individuals	201	solved table
+restricted census|haplotypes	401	solved table
+restricted census|slots	802	solved table
+restricted census|haplotypes_with_macropopulation	397	sample structure
+restriction|individuals_removed	31	extra material readings 2, 3 and 5
+restriction|individuals_removed|2 fragmentation combined with misphasing	8	extra material
+restriction|individuals_removed|3 fragmentation within its own haplotype	1	extra material
+restriction|individuals_removed|5 unresolved	23	extra material
+restriction|individuals_kept_with_acrocentric_end_only	6	extra material reading 1
+full census|configuration_comparisons	55	one macro-population against the other four
+restricted census|configuration_comparisons	50	one macro-population against the other four
+configuration|qB 4q35 allele|AFR	8/114 vs 161/283; OR=0.06; P=2.4e-22; corrected 1.2e-20	restricted census, Fisher, Bonferroni
+configuration|permissive 4q35 allele|AFR	84/114 vs 93/283; OR=5.72; P=1.2e-13; corrected 6.2e-12	restricted census, Fisher, Bonferroni
+configuration|10B161 label at 4q35|AFR	11/114 vs 0/283; OR=inf; P=7.7e-07; corrected 3.8e-05	restricted census, Fisher, Bonferroni
+configuration|qB 4q35 allele|AMR	52/78 vs 117/319; OR=3.45; P=3e-06; corrected 0.00015	restricted census, Fisher, Bonferroni
+configuration|hybrid array|AFR	12/114 vs 3/283; OR=10.98; P=4e-05; corrected 0.002	restricted census, Fisher, Bonferroni
+configuration|qB 4q35 allele|EAS	55/89 vs 114/308; OR=2.75; P=5e-05; corrected 0.0025	restricted census, Fisher, Bonferroni
+configuration|permissive 4q35 allele|AMR	19/78 vs 158/319; OR=0.33; P=6.8e-05; corrected 0.0034	restricted census, Fisher, Bonferroni
+configuration|4-type array at 10q26|SAS	11/68 vs 11/329; OR=5.58; P=0.00026; corrected 0.013	restricted census, Fisher, Bonferroni
+configuration|10q26-type end on an acrocentric short arm|AFR	6/114 vs 0/283; OR=inf; P=0.00051; corrected 0.025	restricted census, Fisher, Bonferroni
+full census|label|placed_ends	920	placed ends
+full census|label|with_window	914	placed ends with a probe window
+full census|label|single	349	exact single label
+full census|label|composite	541	composite label
+full census|label|shared_4A166_10A166	509	composite 4A166/10A166
+full census|label|unassigned	24	no published entry
+full census|label|unassigned_nearest	SSLP 2-10 bp in 23; one SNP in 2	nearest published entry
+full census|label|letter	774/788	single letter, assembled distal end
+full census|label|chromosome_vs_locus	366/381	label naming one chromosome
+full census|label|chromosome_vs_array_type	340/376	label naming one chromosome, 4-type or 10-type array
+full census|label|chr10_only_labels	35 (10B161 32; 10A176 3)	labels naming chromosome 10 alone
+full census|label|chr10_only_labels_by_locus_and_array	10q26 4-type 22; 4q35 4-type 13	
+full census|label|chr10_only_labels_by_locus_and_macropopulation	10q26 AMR 4; 10q26 EAS 4; 10q26 EUR 1; 10q26 SAS 12; 4q35 AFR 13	
+full census|label|chr10_only_labels_distal_end	10q26 qA 3; 10q26 qB 16; 10q26 none 3; 4q35 qA PAS 11; 4q35 none 2	
+full census|label|10type_arrays_at_10q26	422: 4A166/10A166 419; unassigned 2; 4A168/4B168 1	labels on 10-type arrays at 10q26
+full census|label|4type_at_10q26	27: chr10 label 22 (12 SAS); letter 23/23; locus 22/23	
+full census|label|hybrid array	18: published entry 16; claim wrong 1	
+full census|label|arrays in cis	28: published entry 28; claim wrong 1	
+full census|label|claim_wrong_ends	18: single homogeneous array of the locus type 15; hybrid array 1; 4-type array at 10q26 1; arrays in cis 1	label names the wrong chromosome or distal end
+full census|label|claim_wrong_chr10_label	13	of which chromosome-10 labels
+full census|label|claim_wrong_other	HG00146_hap1 4B163 hybrid array EUR; HG00272_hap2 4B163 4-type array at 10q26 EUR; HG01252_mat 4B163 single homogeneous array of the locus type AMR; NA20799_hap1 4B163 single homogeneous array of the locus type EUR; NA20805_hap2 4A168/4B168 single homogeneous array of the locus type EUR	
+full census|label|excluding_chr10_label_at_4q35	letter 774/777; chromosome 366/368	
+full census|label|excluding_chr10_label_at_4q35|AFR	letter 229/229; chromosome 65/65	
+full census|label|excluding_chr10_label_at_4q35|AMR	letter 140/141; chromosome 83/83	
+full census|label|excluding_chr10_label_at_4q35|EAS	letter 178/178; chromosome 90/90	
+full census|label|excluding_chr10_label_at_4q35|EUR	letter 90/92; chromosome 49/51	
+full census|label|excluding_chr10_label_at_4q35|SAS	letter 129/129; chromosome 74/74	
+full census|label|AFR|claim_wrong	13/277 vs 5/629; OR=6.15; P=0.00029; within locus x distal end MH OR=3.96, P=0.026	AFR against the other four, labelled ends
+full census|label|AFR|claim_wrong_excluding_chr10_label	0/277 vs 5/629; OR=0.00; P=0.33; within locus x distal end MH OR=0.00, P=0.18	AFR against the other four, labelled ends
+full census|label|AFR|unassigned	13/277 vs 11/629; OR=2.77; P=0.022; within locus x distal end MH OR=2.98, P=0.028	AFR against the other four, labelled ends
+full census|label|AFR|shared_4A166_10A166	186/277 vs 320/629; OR=1.97; P=6.3e-06; within locus x distal end MH OR=2.11, P=0.006	AFR against the other four, labelled ends
+restricted census|label|placed_ends	797	placed ends
+restricted census|label|with_window	791	placed ends with a probe window
+restricted census|label|single	309	exact single label
+restricted census|label|composite	463	composite label
+restricted census|label|shared_4A166_10A166	435	composite 4A166/10A166
+restricted census|label|unassigned	19	no published entry
+restricted census|label|unassigned_nearest	SSLP 2-10 bp in 18; one SNP in 2	nearest published entry
+restricted census|label|letter	674/685	single letter, assembled distal end
+restricted census|label|chromosome_vs_locus	324/337	label naming one chromosome
+restricted census|label|chromosome_vs_array_type	301/332	label naming one chromosome, 4-type or 10-type array
+restricted census|label|chr10_only_labels	30 (10B161 27; 10A176 3)	labels naming chromosome 10 alone
+restricted census|label|chr10_only_labels_by_locus_and_array	10q26 4-type 19; 4q35 4-type 11	
+restricted census|label|chr10_only_labels_by_locus_and_macropopulation	10q26 AMR 3; 10q26 EAS 3; 10q26 EUR 1; 10q26 SAS 11; 4q35 AFR 11	
+restricted census|label|chr10_only_labels_distal_end	10q26 qA 3; 10q26 qB 14; 10q26 none 2; 4q35 qA PAS 9; 4q35 none 2	
+restricted census|label|10type_arrays_at_10q26	365: 4A166/10A166 362; unassigned 2; 4A168/4B168 1	labels on 10-type arrays at 10q26
+restricted census|label|4type_at_10q26	23: chr10 label 19 (11 SAS); letter 20/20; locus 19/20	
+restricted census|label|hybrid array	16: published entry 14; claim wrong 1	
+restricted census|label|arrays in cis	25: published entry 25; claim wrong 1	
+restricted census|label|claim_wrong_ends	15: single homogeneous array of the locus type 12; hybrid array 1; 4-type array at 10q26 1; arrays in cis 1	label names the wrong chromosome or distal end
+restricted census|label|claim_wrong_chr10_label	11	of which chromosome-10 labels
+restricted census|label|claim_wrong_other	HG00146_hap1 4B163 hybrid array EUR; HG00272_hap2 4B163 4-type array at 10q26 EUR; HG01252_mat 4B163 single homogeneous array of the locus type AMR; NA20805_hap2 4A168/4B168 single homogeneous array of the locus type EUR	
+restricted census|label|excluding_chr10_label_at_4q35	letter 674/676; chromosome 324/326	
+restricted census|label|excluding_chr10_label_at_4q35|AFR	letter 184/184; chromosome 55/55	
+restricted census|label|excluding_chr10_label_at_4q35|AMR	letter 125/126; chromosome 73/73	
+restricted census|label|excluding_chr10_label_at_4q35|EAS	letter 161/161; chromosome 79/79	
+restricted census|label|excluding_chr10_label_at_4q35|EUR	letter 74/75; chromosome 43/45	
+restricted census|label|excluding_chr10_label_at_4q35|SAS	letter 122/122; chromosome 69/69	
+restricted census|label|AFR|claim_wrong	11/225 vs 4/558; OR=7.12; P=0.00039; within locus x distal end MH OR=4.93, P=0.023	AFR against the other four, labelled ends
+restricted census|label|AFR|claim_wrong_excluding_chr10_label	0/225 vs 4/558; OR=0.00; P=0.58; within locus x distal end MH OR=0.00, P=0.36	AFR against the other four, labelled ends
+restricted census|label|AFR|unassigned	10/225 vs 9/558; OR=2.84; P=0.036; within locus x distal end MH OR=3.08, P=0.057	AFR against the other four, labelled ends
+restricted census|label|AFR|shared_4A166_10A166	149/225 vs 283/558; OR=1.91; P=9.5e-05; within locus x distal end MH OR=1.88, P=0.034	AFR against the other four, labelled ends
+full census|marker|array_type	892/893	two positions against 4-type/10-type arrays, in sample
+full census|marker|heldout|two positions	99.9% (lowest split 99.6%)	30% of individuals held out, 20 splits
+full census|marker|heldout|eleven published	91.3% (lowest split 88.1%)	30% of individuals held out, 20 splits
+full census|marker|heldout|all variable	92.6% (lowest split 87.9%)	30% of individuals held out, 20 splits
+full census|marker|variable_positions	149	variable among these ends
+full census|marker|locus	885/914; exceptions 4-type array at 10q26 27; hybrid array 2	two positions against the locus
+full census|marker|chr10_labelled_ends	35: 4 35	two-position call on ends whose label names chromosome 10
+restricted census|marker|array_type	772/772	two positions against 4-type/10-type arrays, in sample
+restricted census|marker|heldout|two positions	100.0% (lowest split 100.0%)	30% of individuals held out, 20 splits
+restricted census|marker|heldout|eleven published	91.7% (lowest split 88.3%)	30% of individuals held out, 20 splits
+restricted census|marker|heldout|all variable	92.3% (lowest split 89.8%)	30% of individuals held out, 20 splits
+restricted census|marker|variable_positions	142	variable among these ends
+restricted census|marker|locus	766/791; exceptions 4-type array at 10q26 23; hybrid array 2	two positions against the locus
+restricted census|marker|chr10_labelled_ends	30: 4 30	two-position call on ends whose label names chromosome 10
+full census|short|10q26 qA	72/322 (22.4%); median 20, mean 21.3 units	one array, type matching the locus, one contig
+full census|short|4q35 permissive	7/163 (4.3%); median 27, mean 30.7 units	one array, type matching the locus, one contig
+full census|short|4q35 qA no PAS	2/11 (18.2%); median 28, mean 24.0 units	one array, type matching the locus, one contig
+full census|short|4q35 qB	15/176 (8.5%); median 22, mean 24.0 units	one array, type matching the locus, one contig
+full census|short|4q35 permissive vs 10q26 qA	7/163 vs 72/322; OR=0.16; P=4.8e-08	Fisher exact
+full census|units|4q35 permissive vs 10q26 qA	CLES=0.69; P=2.4e-11	Mann-Whitney
+full census|short|4q35 permissive vs 10q26 qA|stratified	MH OR=0.18; P=1.5e-05; Breslow-Day chi2=3.37 on 4 df, P=0.5	stratified by macro-population
+full census|units|4q35 permissive vs 10q26 qA|stratified	van Elteren z=5.51; P=3.5e-08	stratified Wilcoxon
+full census|short|4q35 qB vs 10q26 qA	15/176 vs 72/322; OR=0.32; P=6.8e-05	Fisher exact
+full census|units|4q35 qB vs 10q26 qA	CLES=0.58; P=0.0019	Mann-Whitney
+full census|short|4q35 qB vs 10q26 qA|stratified	MH OR=0.34; P=6e-05; Breslow-Day chi2=41.11 on 4 df, P=2.5e-08	stratified by macro-population
+full census|units|4q35 qB vs 10q26 qA|stratified	van Elteren z=4.55; P=5.5e-06	stratified Wilcoxon
+full census|short|4q35 permissive vs 4q35 qB	7/163 vs 15/176; OR=0.48; P=0.13	Fisher exact
+full census|units|4q35 permissive vs 4q35 qB	CLES=0.62; P=0.00012	Mann-Whitney
+full census|short|4q35 permissive vs 4q35 qB|stratified	MH OR=0.32; P=0.014; Breslow-Day chi2=12.27 on 4 df, P=0.015	stratified by macro-population
+full census|units|4q35 permissive vs 4q35 qB|stratified	van Elteren z=3.25; P=0.0012	stratified Wilcoxon
+restricted census|short|10q26 qA	62/281 (22.1%); median 20, mean 21.3 units	one array, type matching the locus, one contig
+restricted census|short|4q35 permissive	6/138 (4.3%); median 26, mean 30.5 units	one array, type matching the locus, one contig
+restricted census|short|4q35 qA no PAS	0/7 (0.0%); median 28, mean 25.4 units	one array, type matching the locus, one contig
+restricted census|short|4q35 qB	11/155 (7.1%); median 22, mean 24.1 units	one array, type matching the locus, one contig
+restricted census|short|4q35 permissive vs 10q26 qA	6/138 vs 62/281; OR=0.16; P=9.2e-07	Fisher exact
+restricted census|units|4q35 permissive vs 10q26 qA	CLES=0.69; P=2.3e-10	Mann-Whitney
+restricted census|short|4q35 permissive vs 10q26 qA|stratified	MH OR=0.19; P=8.9e-05; Breslow-Day chi2=3.36 on 4 df, P=0.5	stratified by macro-population
+restricted census|units|4q35 permissive vs 10q26 qA|stratified	van Elteren z=5.15; P=2.5e-07	stratified Wilcoxon
+restricted census|short|4q35 qB vs 10q26 qA	11/155 vs 62/281; OR=0.27; P=4.5e-05	Fisher exact
+restricted census|units|4q35 qB vs 10q26 qA	CLES=0.59; P=0.0019	Mann-Whitney
+restricted census|short|4q35 qB vs 10q26 qA|stratified	MH OR=0.27; P=3.2e-05; Breslow-Day chi2=24.30 on 4 df, P=7e-05	stratified by macro-population
+restricted census|units|4q35 qB vs 10q26 qA|stratified	van Elteren z=4.65; P=3.3e-06	stratified Wilcoxon
+restricted census|short|4q35 permissive vs 4q35 qB	6/138 vs 11/155; OR=0.60; P=0.45	Fisher exact
+restricted census|units|4q35 permissive vs 4q35 qB	CLES=0.62; P=0.00025	Mann-Whitney
+restricted census|short|4q35 permissive vs 4q35 qB|stratified	MH OR=0.39; P=0.13; Breslow-Day chi2=6.30 on 4 df, P=0.18	stratified by macro-population
+restricted census|units|4q35 permissive vs 4q35 qB|stratified	van Elteren z=3.28; P=0.0011	stratified Wilcoxon
+full census|fshd1|decidable	453/463	4q35 slots
+full census|fshd1|open	10 (6 proximal pieces, 2 telomeric pieces, 2 empty)	4q35 slots
+full census|fshd1|short_permissive	7	exact, 10 units or fewer, permissive
+full census|fshd1|short_permissive_alleles	HG02071_pat (8 u, complete, 4A166/10A166);HG02080_mat (10 u, complete, 4A166/10A166);HG02392_hap2 (10 u, no telomere, 4A161);HG03139_hap2 (9 u, complete, 4A161);HG03470_hap1 (8 u, complete, unassigned);HG03521_hap1 (10 u, complete, 4A166/10A166);HG04184_pat (8 u, complete, 4A161)	
+full census|fshd1|min_units_permissive	8.0	permissive alleles on one contig
+full census|fshd1|frequency_alleles	7/453 = 1.5% (95% CI 0.8-3.2%)	Wilson interval
+full census|fshd1|frequency_haplotypes	7/463 = 1.5% (95% CI 0.7-3.1%)	Wilson interval
+full census|fshd1|frequency_individuals	7/232 = 3.0% (95% CI 1.5-6.1%)	Wilson interval
+full census|fshd1|permissive_lower_bound_le10	2: HG03041_mat (at least 8 u);NA18620_hap2 (at least 8 u)	size is a lower bound
+restricted census|fshd1|decidable	393/401	4q35 slots
+restricted census|fshd1|open	8 (5 proximal pieces, 2 telomeric pieces, 1 empty)	4q35 slots
+restricted census|fshd1|short_permissive	6	exact, 10 units or fewer, permissive
+restricted census|fshd1|short_permissive_alleles	HG02071_pat (8 u, complete, 4A166/10A166);HG02080_mat (10 u, complete, 4A166/10A166);HG03139_hap2 (9 u, complete, 4A161);HG03470_hap1 (8 u, complete, unassigned);HG03521_hap1 (10 u, complete, 4A166/10A166);HG04184_pat (8 u, complete, 4A161)	
+restricted census|fshd1|min_units_permissive	8.0	permissive alleles on one contig
+restricted census|fshd1|frequency_alleles	6/393 = 1.5% (95% CI 0.7-3.3%)	Wilson interval
+restricted census|fshd1|frequency_haplotypes	6/401 = 1.5% (95% CI 0.7-3.2%)	Wilson interval
+restricted census|fshd1|frequency_individuals	6/201 = 3.0% (95% CI 1.4-6.4%)	Wilson interval
+restricted census|fshd1|permissive_lower_bound_le10	2: HG03041_mat (at least 8 u);NA18620_hap2 (at least 8 u)	size is a lower bound

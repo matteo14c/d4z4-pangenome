@@ -1,0 +1,13 @@
+species	flank	assembly	placements	rank1_support_class	rank1_layer_30kb	rank1_class_30kb	n_L1J_30kb	n_L1I_30kb	n_L3J_30kb	n_L3I_30kb	n_L2_30kb	first_rank_L1_30kb	first_rank_L1to3_30kb	rank1_layer_100kb	rank1_class_100kb	n_L1J_100kb	n_L1I_100kb	n_L3J_100kb	n_L3I_100kb	n_L2_100kb	first_rank_L1_100kb	first_rank_L1to3_100kb	rank1_layer_1Mb	rank1_class_1Mb	n_L1J_1Mb	n_L1I_1Mb	n_L3J_1Mb	n_L3I_1Mb	n_L2_1Mb	first_rank_L1_1Mb	first_rank_L1to3_1Mb
+chimpanzee	4q	mPanTro3_hap2	9	confident_pair	1	juxtaposed	2	0	3	0	0	1	1	1	juxtaposed	2	0	3	0	0	1	1	1	juxtaposed	3	0	2	0	0	1	1
+chimpanzee	10q	mPanTro3_hap2	14	confident_pair	1	juxtaposed	2	0	10	0	0	1	1	1	juxtaposed	2	0	10	0	0	1	1	1	juxtaposed	3	0	9	0	0	1	1
+bonobo	4q	mPanPan1_pat	7	confident_pair	1	juxtaposed	3	0	2	0	0	1	1	1	juxtaposed	4	0	1	0	0	1	1	1	juxtaposed	5	0	0	0	0	1	1
+bonobo	10q	mPanPan1_pat	10	confident_pair	1	juxtaposed	3	0	5	0	0	1	1	1	juxtaposed	4	0	4	0	0	1	1	1	juxtaposed	5	0	3	0	0	1	1
+western_gorilla	4q	mGorGor1_pat	84	confident_pair	1	juxtaposed	1	0	0	2	0	1	1	1	juxtaposed	1	0	0	2	0	1	1	1	juxtaposed	1	0	0	2	0	1	1
+western_gorilla	10q	mGorGor1_pat	89	confident_pair	1	juxtaposed	1	0	5	2	0	1	1	1	juxtaposed	1	0	5	2	0	1	1	1	juxtaposed	1	0	5	2	0	1	1
+sumatran_orangutan	4q	mPonAbe1_hap2	143	partial_support_pair	4	none	0	0	0	0	0			4	none	1	0	1	0	0	6	6	4	none	2	0	0	0	0	6	6
+sumatran_orangutan	10q	mPonAbe1_hap2	152	partial_support_pair	4	none	0	0	0	0	0			4	none	1	0	1	0	0	6	6	4	none	2	0	0	0	0	6	6
+bornean_orangutan	4q	mPonPyg2_hap1	123	partial_support_pair	4	none	0	0	0	0	0			4	none	1	0	1	0	0	5	5	3	interleaved	1	0	1	2	0	5	1
+bornean_orangutan	10q	mPonPyg2_hap1	139	partial_support_pair	4	none	0	0	0	0	0			4	none	1	0	1	0	0	5	5	4	none	1	0	1	2	0	5	2
+siamang	4q	mSymSyn1_hap2	641	confident_pair	4	none	2	0	13	0	0	22	10	4	none	3	0	14	0	0	18	9	4	none	3	0	14	0	0	18	9
+siamang	10q	mSymSyn1_hap2	752	confident_pair	4	none	2	0	17	0	0	30	11	4	none	3	0	18	0	0	25	7	4	none	3	0	18	0	0	25	7

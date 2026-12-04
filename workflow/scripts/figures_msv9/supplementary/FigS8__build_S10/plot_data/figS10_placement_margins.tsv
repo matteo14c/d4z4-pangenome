@@ -1,0 +1,17 @@
+locus	canonical_4q_10q	n_candidates	median_delta_bitscore	min_delta_bitscore	median_delta_pident	min_delta_pident	pct_within_20_bits	separation_band	position_id	n_loci_in_position	position_candidates	pas_strong	pas_alternative	tier	architecture	modal_orf_aa	top_hexamer	stratum_b	band
+chr22:6039856-6041147	no	673	645.0	613.0	11.269	10.717	0.0	high (>5)	T2T_interleaved_17919	1	673	0	673	alternative only	interleaved	196	CATAAA@847	0	high
+chr14:5360570-5361884	no	558	424.0	253.0	8.116	5.122	0.0	high (>5)	T2T_interleaved_17905	1	558	558	0	strong	interleaved	311	ATTAAA@933	0	high
+chr22:9582421-9584362	no	291	77.0	77.0	1.269	1.268	0.0	moderate (1-5)	unclustered:CHM13#0#chr22:9582421-9584362:.	1	291	0	291	alternative only	dispersed (no T2T cluster)	388	CATAAA@870	0	moderate
+chr14:4237132-4238434	no	181	608.0	589.0	10.638	10.061	0.0	high (>5)	unclustered:CHM13#0#chr14:4237132-4238434:.	1	181	181	0	strong	dispersed (no T2T cluster)	379	ATTAAA@569	0	high
+chr4:193436060-193437334	yes	156	31.0	22.0	0.549	0.392	0.0	low (<1 pident)	T2T_interleaved_17925	2	235	235	0	strong	juxtaposed	424	ATTAAA@766	231	low
+chr4:193449245-193450519	yes	79	35.0	35.0	0.627	0.627	0.0	low (<1 pident)	T2T_interleaved_17925	2	235	235	0	strong	juxtaposed	424	ATTAAA@766	231	low
+chr15:5134199-5135466	no	72	635.0	630.0	11.067	10.988	0.0	high (>5)	T2T_interleaved_17909	2	73	0	73	alternative only	interleaved	196	CATAAA@847	0	high
+chr10:134618565-134619833	yes	9	20.0	4.0	0.548	0.099	44.4	low (<1 pident)	T2T_interleaved_17894	1	9	3	6	strong	juxtaposed	422	ATTAAA@766	6	low
+chr22:2383962-2385264	no	5	42.0	42.0	0.708	0.708	0.0	low (<1 pident)	unclustered:CHM13#0#chr22:2383962-2385264:.	1	5	0	5	alternative only	dispersed (no T2T cluster)	158	TATAAA@987	0	low
+chr22:9649656-9650925	no	3	635.0	635.0	11.067	11.067	0.0	high (>5)	T2T_interleaved_17924	1	3	0	3	alternative only	interleaved	196	CATAAA@847	0	high
+chr15:5084737-5085999	no	1	4.0	4.0	0.08	0.08	100.0	low (<1 pident)	T2T_interleaved_17909	2	73	0	73	alternative only	interleaved	196	CATAAA@847	0	low
+chr14:4280224-4281062	no	1	426.0	426.0	11.19	11.19	0.0	high (>5)	T2T_interleaved_17900	1	1	0	1	alternative only	interleaved	196	TATAAA@214	0	high
+chr14:5305766-5307034	no	1	434.0	434.0	8.287	8.287	0.0	high (>5)	T2T_interleaved_17904	1	1	1	0	strong	interleaved	311	ATTAAA@933	0	high
+chrY:11528266-11529531	no	1	542.0	542.0	9.375	9.375	0.0	high (>5)	unclustered:CHM13#0#chrY:11528266-11529531:.	1	1	0	1	alternative only	dispersed (no T2T cluster)	154	CATAAA@961	0	high
+chrY:11536230-11537498	no	1	644.0	644.0	11.225	11.225	0.0	high (>5)	unclustered:CHM13#0#chrY:11536230-11537498:.	1	1	0	1	alternative only	dispersed (no T2T cluster)	196	CATAAA@847	0	high
+chr14:5031227-5032497	no	1	168.0	168.0	2.914	2.914	0.0	moderate (1-5)	T2T_interleaved_17901	1	1	0	1	alternative only	interleaved	535	CATAAA@750	0	moderate

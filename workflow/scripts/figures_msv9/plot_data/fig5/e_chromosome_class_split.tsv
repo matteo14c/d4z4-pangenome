@@ -1,0 +1,10 @@
+organism	chrclass	N	k
+Homo sapiens	acrocentric	6	6
+Pan paniscus	acrocentric	14	4
+Pan paniscus	non-acrocentric	5	0
+Pan troglodytes	acrocentric	16	16
+Pan troglodytes	non-acrocentric	5	0
+Pongo abelii	acrocentric	20	17
+Pongo abelii	non-acrocentric	17	8
+Pongo pygmaeus	acrocentric	20	12
+Pongo pygmaeus	non-acrocentric	22	9

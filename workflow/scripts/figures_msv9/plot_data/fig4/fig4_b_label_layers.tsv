@@ -1,0 +1,61 @@
+configuration	layer	cls	n
+single homogeneous array of the locus type	window	one published name	189
+single homogeneous array of the locus type	window	several names, one chromosome	298
+single homogeneous array of the locus type	window	several names, both chromosomes	211
+single homogeneous array of the locus type	window	no published sequence	26
+single homogeneous array of the locus type	window	window not read in full	1
+single homogeneous array of the locus type	window	no window	6
+single homogeneous array of the locus type	name	published name, sequence matches	612
+single homogeneous array of the locus type	name	published name, sequence differs or not published	49
+single homogeneous array of the locus type	name	name never published	7
+single homogeneous array of the locus type	name	no published class: arrays in cis	0
+single homogeneous array of the locus type	name	not named: no assembled distal end	57
+single homogeneous array of the locus type	name	not named: no probe window	6
+hybrid array	window	one published name	1
+hybrid array	window	several names, one chromosome	5
+hybrid array	window	several names, both chromosomes	8
+hybrid array	window	no published sequence	2
+hybrid array	window	window not read in full	0
+hybrid array	window	no window	0
+hybrid array	name	published name, sequence matches	10
+hybrid array	name	published name, sequence differs or not published	2
+hybrid array	name	name never published	3
+hybrid array	name	no published class: arrays in cis	0
+hybrid array	name	not named: no assembled distal end	1
+hybrid array	name	not named: no probe window	0
+arrays in cis	window	one published name	3
+arrays in cis	window	several names, one chromosome	7
+arrays in cis	window	several names, both chromosomes	10
+arrays in cis	window	no published sequence	5
+arrays in cis	window	window not read in full	0
+arrays in cis	window	no window	0
+arrays in cis	name	published name, sequence matches	0
+arrays in cis	name	published name, sequence differs or not published	0
+arrays in cis	name	name never published	0
+arrays in cis	name	no published class: arrays in cis	25
+arrays in cis	name	not named: no assembled distal end	0
+arrays in cis	name	not named: no probe window	0
+4-type array at 10q26	window	one published name	22
+4-type array at 10q26	window	several names, one chromosome	0
+4-type array at 10q26	window	several names, both chromosomes	1
+4-type array at 10q26	window	no published sequence	0
+4-type array at 10q26	window	window not read in full	0
+4-type array at 10q26	window	no window	0
+4-type array at 10q26	name	published name, sequence matches	17
+4-type array at 10q26	name	published name, sequence differs or not published	0
+4-type array at 10q26	name	name never published	3
+4-type array at 10q26	name	no published class: arrays in cis	0
+4-type array at 10q26	name	not named: no assembled distal end	3
+4-type array at 10q26	name	not named: no probe window	0
+no array	window	one published name	0
+no array	window	several names, one chromosome	2
+no array	window	several names, both chromosomes	0
+no array	window	no published sequence	0
+no array	window	window not read in full	0
+no array	window	no window	0
+no array	name	published name, sequence matches	0
+no array	name	published name, sequence differs or not published	0
+no array	name	name never published	0
+no array	name	no published class: arrays in cis	0
+no array	name	not named: no assembled distal end	2
+no array	name	not named: no probe window	0

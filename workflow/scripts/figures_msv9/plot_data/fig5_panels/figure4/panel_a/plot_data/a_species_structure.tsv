@@ -1,0 +1,15 @@
+organism	n_gaps	n_short	n_long	frac_short	median_short	median_long	structure
+Callithrix jacchus	13	0	13	0.0		4004.0	one
+Cynocephalus volans	102	0	102	0.0		2975.0	one
+Gorilla beringei	72	46	26	0.6388888888888888	2039.0	5240.0	two components
+Gorilla gorilla	108	80	28	0.7407407407407407	2035.5	5084.5	two components
+Homo sapiens	337	74	263	0.2195845697329377	2025.0	6875.0	two components
+Macaca fascicularis	54	1	53	0.018518518518518517	1888.0	5216.0	one
+Macaca mulatta	78	1	77	0.01282051282051282	1555.0	5241.0	one
+Macaca nemestrina	294	2	292	0.006802721088435374	1553.0	5233.0	one
+Microcebus murinus	23	20	3	0.8695652173913043	1567.5	8609.0	one
+Pan paniscus	326	241	85	0.7392638036809815	2018.0	5808.0	two components
+Pan troglodytes	543	383	160	0.7053406998158379	2051.0	5845.5	two components
+Pongo abelii	765	177	588	0.23137254901960785	2032.0	5525.0	two components
+Pongo pygmaeus	537	116	421	0.21601489757914338	2004.0	5509.0	two components
+Symphalangus syndactylus	371	185	186	0.49865229110512127	1994.0	3399.0	two components

@@ -1,0 +1,45 @@
+label	column	n	row	order	other_homologs
+T2T	hsa10	1	Homo sapiens T2T-CHM13	0	
+T2T	hsa3	0	Homo sapiens T2T-CHM13	0	
+T2T	hsa4	1	Homo sapiens T2T-CHM13	0	
+T2T	other	0	Homo sapiens T2T-CHM13	0	
+mPanTro3_hap1	hsa10	0	Pan troglodytes hap1	1	
+mPanTro3_hap1	hsa3	1	Pan troglodytes hap1	1	
+mPanTro3_hap1	hsa4	0	Pan troglodytes hap1	1	
+mPanTro3_hap1	other	0	Pan troglodytes hap1	1	
+mPanTro3_hap2	hsa10	0	Pan troglodytes hap2	2	
+mPanTro3_hap2	hsa3	1	Pan troglodytes hap2	2	
+mPanTro3_hap2	hsa4	7	Pan troglodytes hap2	2	
+mPanTro3_hap2	other	0	Pan troglodytes hap2	2	
+mPanPan1_mat	hsa10	0	Pan paniscus mat	3	
+mPanPan1_mat	hsa3	1	Pan paniscus mat	3	
+mPanPan1_mat	hsa4	2	Pan paniscus mat	3	
+mPanPan1_mat	other	0	Pan paniscus mat	3	
+mPanPan1_pat	hsa10	1	Pan paniscus pat	4	
+mPanPan1_pat	hsa3	1	Pan paniscus pat	4	
+mPanPan1_pat	hsa4	4	Pan paniscus pat	4	
+mPanPan1_pat	other	0	Pan paniscus pat	4	
+mGorGor1_mat	hsa10	0	Gorilla gorilla mat	5	
+mGorGor1_mat	hsa3	1	Gorilla gorilla mat	5	
+mGorGor1_mat	hsa4	1	Gorilla gorilla mat	5	
+mGorGor1_mat	other	0	Gorilla gorilla mat	5	
+mGorGor1_pat	hsa10	0	Gorilla gorilla pat	6	
+mGorGor1_pat	hsa3	1	Gorilla gorilla pat	6	
+mGorGor1_pat	hsa4	1	Gorilla gorilla pat	6	
+mGorGor1_pat	other	0	Gorilla gorilla pat	6	
+mPonAbe1_hap1	hsa10	0	Pongo abelii hap1	7	hsa14,hsa22,hsa2b
+mPonAbe1_hap1	hsa3	2	Pongo abelii hap1	7	hsa14,hsa22,hsa2b
+mPonAbe1_hap1	hsa4	0	Pongo abelii hap1	7	hsa14,hsa22,hsa2b
+mPonAbe1_hap1	other	3	Pongo abelii hap1	7	hsa14,hsa22,hsa2b
+mPonAbe1_hap2	hsa10	0	Pongo abelii hap2	8	
+mPonAbe1_hap2	hsa3	2	Pongo abelii hap2	8	
+mPonAbe1_hap2	hsa4	0	Pongo abelii hap2	8	
+mPonAbe1_hap2	other	0	Pongo abelii hap2	8	
+mPonPyg2_hap1	hsa10	0	Pongo pygmaeus hap1	9	
+mPonPyg2_hap1	hsa3	1	Pongo pygmaeus hap1	9	
+mPonPyg2_hap1	hsa4	0	Pongo pygmaeus hap1	9	
+mPonPyg2_hap1	other	0	Pongo pygmaeus hap1	9	
+mPonPyg2_hap2	hsa10	0	Pongo pygmaeus hap2	10	hsa14
+mPonPyg2_hap2	hsa3	0	Pongo pygmaeus hap2	10	hsa14
+mPonPyg2_hap2	hsa4	0	Pongo pygmaeus hap2	10	hsa14
+mPonPyg2_hap2	other	1	Pongo pygmaeus hap2	10	hsa14

@@ -1,0 +1,1158 @@
+array_id	label	contig	n_repeat_units	s5f
+HG00097_hap1_interleaved_00009	HG00097_hap1	HG00097#1#CM094066.1	36	placed: completely assembled end
+HG00097_hap1_interleaved_00041	HG00097_hap1	HG00097#1#JBIRDD010000049.1	19	placed: completely assembled end
+HG00097_hap2_interleaved_00057	HG00097_hap2	HG00097#2#CM094081.1	29	placed: completely assembled end
+HG00097_hap2_interleaved_00076	HG00097_hap2	HG00097#2#JBIRDE010000004.1	23	placed: solved from fragments or no assembled telomere
+HG00097_hap2_interleaved_00082	HG00097_hap2	HG00097#2#JBIRDE010000024.1	34	placed: solved from fragments or no assembled telomere
+HG00099_hap1_interleaved_00090	HG00099_hap1	HG00099#1#CM087321.1	8	placed: completely assembled end
+HG00099_hap1_interleaved_00091	HG00099_hap1	HG00099#1#JBHDWO010000001.1	37	placed: solved from fragments or no assembled telomere
+HG00099_hap2_interleaved_00119	HG00099_hap2	HG00099#2#CM087359.1	25	placed: completely assembled end
+HG00099_hap2_interleaved_00120	HG00099_hap2	HG00099#2#CM087365.1	61	placed: completely assembled end
+HG00126_hap1_interleaved_00193	HG00126_hap1	HG00126#1#JBHIKU010000030.1	29	placed: solved from fragments or no assembled telomere
+HG00126_hap1_interleaved_00197	HG00126_hap1	HG00126#1#JBHIKU010000038.1	19	placed: solved from fragments or no assembled telomere
+HG00126_hap1_interleaved_00210	HG00126_hap1	HG00126#1#JBHIKU010000061.1	22	placed: solved from fragments or no assembled telomere
+HG00126_hap2_interleaved_00218	HG00126_hap2	HG00126#2#CM090128.1	14	placed: completely assembled end
+HG00126_hap2_interleaved_00236	HG00126_hap2	HG00126#2#JBHIKV010000028.1	10	no allele model could take it
+HG00126_hap2_interleaved_00237	HG00126_hap2	HG00126#2#JBHIKV010000045.1	18	placed: solved from fragments or no assembled telomere
+HG00126_hap2_interleaved_00240	HG00126_hap2	HG00126#2#JBHIKV010000063.1	8	no allele model could take it
+HG00128_hap1_interleaved_00241	HG00128_hap1	HG00128#1#CM090078.1	31	placed: completely assembled end
+HG00128_hap1_interleaved_00243	HG00128_hap1	HG00128#1#CM090084.1	8	placed: completely assembled end
+HG00128_hap2_interleaved_00285	HG00128_hap2	HG00128#2#CM090094.1	14	placed: completely assembled end
+HG00128_hap2_interleaved_00287	HG00128_hap2	HG00128#2#CM090099.1	19	placed: completely assembled end
+HG00128_hap2_interleaved_00306	HG00128_hap2	HG00128#2#JBHIKT010000034.1	19	no allele model could take it
+HG00133_hap1_interleaved_00324	HG00133_hap1	HG00133#1#CM090048.1	37	placed: completely assembled end
+HG00133_hap1_interleaved_00343	HG00133_hap1	HG00133#1#JBHIKQ010000042.1	38	placed: completely assembled end
+HG00133_hap2_interleaved_00365	HG00133_hap2	HG00133#2#CM090063.1	33	placed: completely assembled end
+HG00133_hap2_interleaved_00367	HG00133_hap2	HG00133#2#CM090068.1	22	placed: completely assembled end
+HG00140_hap1_interleaved_00402	HG00140_hap1	HG00140#1#CM087110.1	39	placed: completely assembled end
+HG00140_hap1_interleaved_00404	HG00140_hap1	HG00140#1#CM087115.1	28	placed: completely assembled end
+HG00140_hap2_interleaved_00448	HG00140_hap2	HG00140#2#CM087135.1	40	placed: completely assembled end
+HG00140_hap2_interleaved_00450	HG00140_hap2	HG00140#2#CM087140.1	22	placed: completely assembled end
+HG00146_hap1_interleaved_00490	HG00146_hap1	HG00146#1#JBHIKO010000048.1	21	placed: completely assembled end
+HG00146_hap1_interleaved_00492	HG00146_hap1	HG00146#1#JBHIKO010000050.1	45	placed: solved from fragments or no assembled telomere
+HG00146_hap1_interleaved_00503	HG00146_hap1	HG00146#1#JBHIKO010000062.1	8	placed: solved from fragments or no assembled telomere
+HG00146_hap2_interleaved_00507	HG00146_hap2	HG00146#2#CM090035.1	35	placed: completely assembled end
+HG00146_hap2_interleaved_00509	HG00146_hap2	HG00146#2#CM090038.1	30	placed: completely assembled end
+HG00146_hap2_interleaved_00510	HG00146_hap2	HG00146#2#CM090038.1	14	placed: completely assembled end
+HG00232_hap1_interleaved_00581	HG00232_hap1	HG00232#1#JBHIKM010000010.1	6	placed: completely assembled end
+HG00232_hap1_interleaved_00582	HG00232_hap1	HG00232#1#JBHIKM010000016.1	26	placed: completely assembled end
+HG00232_hap2_interleaved_00634	HG00232_hap2	HG00232#2#JBHIKN010000027.1	19	placed: solved from fragments or no assembled telomere
+HG00232_hap2_interleaved_00635	HG00232_hap2	HG00232#2#JBHIKN010000037.1	8	placed: solved from fragments or no assembled telomere
+HG00232_hap2_interleaved_00638	HG00232_hap2	HG00232#2#JBHIKN010000041.1	33	placed: completely assembled end
+HG00235_hap1_interleaved_00653	HG00235_hap1	HG00235#1#JBIRED010000002.1	9	placed: solved from fragments or no assembled telomere
+HG00235_hap1_interleaved_00663	HG00235_hap1	HG00235#1#JBIRED010000039.1	13	no allele model could take it
+HG00235_hap1_interleaved_00669	HG00235_hap1	HG00235#1#JBIRED010000049.1	28	placed: solved from fragments or no assembled telomere
+HG00235_hap1_interleaved_00672	HG00235_hap1	HG00235#1#JBIRED010000063.1	17	no allele model could take it
+HG00235_hap2_interleaved_00698	HG00235_hap2	HG00235#2#JBIREE010000036.1	22	no allele model could take it
+HG00235_hap2_interleaved_00699	HG00235_hap2	HG00235#2#JBIREE010000039.1	10	placed: solved from fragments or no assembled telomere
+HG00235_hap2_interleaved_00707	HG00235_hap2	HG00235#2#JBIREE010000060.1	13	no allele model could take it
+HG00253_hap1_interleaved_00708	HG00253_hap1	HG00253#1#CM094463.1	22	placed: completely assembled end
+HG00253_hap1_interleaved_00733	HG00253_hap1	HG00253#1#JBIREJ010000041.1	23	placed: completely assembled end
+HG00253_hap1_interleaved_00741	HG00253_hap1	HG00253#1#JBIREJ010000079.1	10	no allele model could take it
+HG00253_hap2_interleaved_00742	HG00253_hap2	HG00253#2#CM094485.1	20	placed: completely assembled end
+HG00253_hap2_interleaved_00750	HG00253_hap2	HG00253#2#JBIREK010000009.1	21	placed: solved from fragments or no assembled telomere
+HG00253_hap2_interleaved_00781	HG00253_hap2	HG00253#2#JBIREK010000071.1	12	placed: solved from fragments or no assembled telomere
+HG00272_hap1_interleaved_00789	HG00272_hap1	HG00272#1#CM094187.1	49	placed: completely assembled end
+HG00272_hap1_interleaved_00790	HG00272_hap1	HG00272#1#CM094193.1	29	placed: completely assembled end
+HG00272_hap2_interleaved_00827	HG00272_hap2	HG00272#2#CM094214.1	21	placed: completely assembled end
+HG00272_hap2_interleaved_00829	HG00272_hap2	HG00272#2#CM094220.1	16	placed: completely assembled end
+HG00280_hap1_interleaved_00859	HG00280_hap1	HG00280#1#CM087148.1	30	placed: completely assembled end
+HG00280_hap1_interleaved_00860	HG00280_hap1	HG00280#1#CM087153.1	43	placed: completely assembled end
+HG00280_hap2_interleaved_00901	HG00280_hap2	HG00280#2#CM087159.1	133	placed: solved from fragments or no assembled telomere
+HG00280_hap2_interleaved_00903	HG00280_hap2	HG00280#2#CM087164.1	30	placed: completely assembled end
+HG00290_hap1_interleaved_00948	HG00290_hap1	HG00290#1#JBHIKK010000011.1	36	placed: solved from fragments or no assembled telomere
+HG00290_hap1_interleaved_00958	HG00290_hap1	HG00290#1#JBHIKK010000030.1	9	placed: solved from fragments or no assembled telomere
+HG00290_hap2_interleaved_00991	HG00290_hap2	HG00290#2#JBHIKL010000013.1	28	placed: completely assembled end
+HG00290_hap2_interleaved_01000	HG00290_hap2	HG00290#2#JBHIKL010000034.1	7	placed: completely assembled end
+HG00320_hap1_interleaved_01019	HG00320_hap1	HG00320#1#CM089949.1	27	placed: completely assembled end
+HG00320_hap1_interleaved_01021	HG00320_hap1	HG00320#1#JBHIKI010000007.1	10	placed: solved from fragments or no assembled telomere
+HG00320_hap1_interleaved_01053	HG00320_hap1	HG00320#1#JBHIKI010000068.1	15	placed: solved from fragments or no assembled telomere
+HG00320_hap2_interleaved_01060	HG00320_hap2	HG00320#2#CM089963.1	23	placed: completely assembled end
+HG00320_hap2_interleaved_01061	HG00320_hap2	HG00320#2#CM089969.1	27	placed: completely assembled end
+HG00321_hap1_interleaved_01099	HG00321_hap1	HG00321#1#CM089539.1	21	placed: completely assembled end
+HG00321_hap1_interleaved_01101	HG00321_hap1	HG00321#1#CM089545.1	38	placed: completely assembled end
+HG00321_hap2_interleaved_01143	HG00321_hap2	HG00321#2#CM089570.1	26	placed: completely assembled end
+HG00321_hap2_interleaved_01145	HG00321_hap2	HG00321#2#CM089576.1	24	placed: completely assembled end
+HG00323_hap1_interleaved_01189	HG00323_hap1	HG00323#1#JBHDWM010000004.1	24	placed: solved from fragments or no assembled telomere
+HG00323_hap1_interleaved_01205	HG00323_hap1	HG00323#1#JBHDWM010000050.1	23	placed: solved from fragments or no assembled telomere
+HG00323_hap2_interleaved_01239	HG00323_hap2	HG00323#2#JBHDWN010000003.1	33	placed: solved from fragments or no assembled telomere
+HG00323_hap2_interleaved_01245	HG00323_hap2	HG00323#2#JBHDWN010000035.1	29	placed: solved from fragments or no assembled telomere
+HG00323_hap2_interleaved_01247	HG00323_hap2	HG00323#2#JBHDWN010000046.1	17	placed: solved from fragments or no assembled telomere
+HG00329_hap1_interleaved_01257	HG00329_hap1	HG00329#1#CM094230.1	19	placed: completely assembled end
+HG00329_hap1_interleaved_01294	HG00329_hap1	HG00329#1#JBIRDP010000063.1	15	placed: solved from fragments or no assembled telomere
+HG00329_hap2_interleaved_01308	HG00329_hap2	HG00329#2#JBIRDQ010000001.1	17	placed: solved from fragments or no assembled telomere
+HG00329_hap2_interleaved_01310	HG00329_hap2	HG00329#2#JBIRDQ010000005.1	28	placed: solved from fragments or no assembled telomere
+HG00329_hap2_interleaved_01321	HG00329_hap2	HG00329#2#JBIRDQ010000031.1	17	no allele model could take it
+HG00329_hap2_interleaved_01322	HG00329_hap2	HG00329#2#JBIRDQ010000036.1	8	no allele model could take it
+HG00344_hap1_interleaved_01348	HG00344_hap1	HG00344#1#JBIREN010000002.1	21	placed: solved from fragments or no assembled telomere
+HG00344_hap1_interleaved_01369	HG00344_hap1	HG00344#1#JBIREN010000027.1	45	no allele model could take it
+HG00344_hap1_interleaved_01370	HG00344_hap1	HG00344#1#JBIREN010000045.1	24	placed: solved from fragments or no assembled telomere
+HG00344_hap1_interleaved_01390	HG00344_hap1	HG00344#1#JBIREN010000078.1	10	no allele model could take it
+HG00344_hap2_interleaved_01399	HG00344_hap2	HG00344#2#CM094516.1	28	placed: completely assembled end
+HG00344_hap2_interleaved_01409	HG00344_hap2	HG00344#2#JBIREO010000035.1	38	placed: solved from fragments or no assembled telomere
+HG00350_hap1_interleaved_01422	HG00350_hap1	HG00350#1#CM094475.1	7	placed: completely assembled end
+HG00350_hap1_interleaved_01423	HG00350_hap1	HG00350#1#JBIREL010000010.1	36	placed: completely assembled end
+HG00350_hap2_interleaved_01455	HG00350_hap2	HG00350#2#CM094494.1	28	placed: completely assembled end
+HG00350_hap2_interleaved_01480	HG00350_hap2	HG00350#2#JBIREM010000039.1	21	placed: completely assembled end
+HG00408_mat_interleaved_01492	HG00408_mat	HG00408#2#CM085967.1	19	placed: completely assembled end
+HG00408_mat_interleaved_01505	HG00408_mat	HG00408#2#JBHDVL010000019.1	35	placed: solved from fragments or no assembled telomere
+HG00408_mat_interleaved_01508	HG00408_mat	HG00408#2#JBHDVL010000033.1	7	placed: solved from fragments or no assembled telomere
+HG00408_mat_interleaved_01517	HG00408_mat	HG00408#2#JBHDVL010000044.1	12	placed: solved from fragments or no assembled telomere
+HG00408_pat_interleaved_01555	HG00408_pat	HG00408#1#JBHDVK010000012.1	13	placed: completely assembled end
+HG00408_pat_interleaved_01558	HG00408_pat	HG00408#1#JBHDVK010000060.1	11	placed: solved from fragments or no assembled telomere
+HG00408_pat_interleaved_01578	HG00408_pat	HG00408#1#JBHDVK010000087.1	7	placed: solved from fragments or no assembled telomere
+HG00423_mat_interleaved_01579	HG00423_mat	HG00423#2#CM089415.1	12	placed: completely assembled end
+HG00423_mat_interleaved_01581	HG00423_mat	HG00423#2#CM089419.1	19	placed: completely assembled end
+HG00423_pat_interleaved_01626	HG00423_pat	HG00423#1#CM089399.1	11	placed: completely assembled end
+HG00423_pat_interleaved_01627	HG00423_pat	HG00423#1#CM089404.1	37	placed: completely assembled end
+HG00438_mat_interleaved_01659	HG00438_mat	HG00438#2#CM089189.1	29	placed: completely assembled end
+HG00438_mat_interleaved_01662	HG00438_mat	HG00438#2#CM089194.1	19	placed: completely assembled end
+HG00438_pat_interleaved_01703	HG00438_pat	HG00438#1#CM089170.1	14	placed: completely assembled end
+HG00438_pat_interleaved_01704	HG00438_pat	HG00438#1#CM089176.1	16	placed: completely assembled end
+HG00438_pat_interleaved_01737	HG00438_pat	HG00438#1#JAHBCB020000060.1	11	no allele model could take it
+HG00544_mat_interleaved_01757	HG00544_mat	HG00544#2#JBHIIN010000009.1	10	placed: solved from fragments or no assembled telomere
+HG00544_mat_interleaved_01769	HG00544_mat	HG00544#2#JBHIIN010000039.1	24	placed: completely assembled end
+HG00544_mat_interleaved_01776	HG00544_mat	HG00544#2#JBHIIN010000057.1	17	placed: solved from fragments or no assembled telomere
+HG00544_pat_interleaved_01805	HG00544_pat	HG00544#1#JBHIIM010000028.1	9	placed: solved from fragments or no assembled telomere
+HG00544_pat_interleaved_01806	HG00544_pat	HG00544#1#JBHIIM010000029.1	21	placed: completely assembled end
+HG00544_pat_interleaved_01821	HG00544_pat	HG00544#1#JBHIIM010000050.1	11	placed: solved from fragments or no assembled telomere
+HG00558_mat_interleaved_01828	HG00558_mat	HG00558#2#CM088522.1	35	placed: completely assembled end
+HG00558_mat_interleaved_01830	HG00558_mat	HG00558#2#CM088528.1	26	placed: completely assembled end
+HG00558_pat_interleaved_01870	HG00558_pat	HG00558#1#CM088493.1	24	placed: completely assembled end
+HG00558_pat_interleaved_01899	HG00558_pat	HG00558#1#JBHIHC010000035.1	31	placed: solved from fragments or no assembled telomere
+HG00558_pat_interleaved_01901	HG00558_pat	HG00558#1#JBHIHC010000061.1	41	placed: solved from fragments or no assembled telomere
+HG00597_mat_interleaved_01918	HG00597_mat	HG00597#2#CM085782.1	23	placed: completely assembled end
+HG00597_mat_interleaved_01920	HG00597_mat	HG00597#2#CM085787.1	36	placed: completely assembled end
+HG00597_pat_interleaved_01955	HG00597_pat	HG00597#1#CM085773.1	10	placed: completely assembled end
+HG00597_pat_interleaved_01956	HG00597_pat	HG00597#1#JBHDUU010000002.1	33	placed: completely assembled end
+HG005_mat_interleaved_01984	HG005_mat	HG005#2#CM099979.1	7	placed: completely assembled end
+HG005_mat_interleaved_02001	HG005_mat	HG005#2#JAHEPN020000071.1	57	placed: completely assembled end
+HG005_pat_interleaved_02021	HG005_pat	HG005#1#CM099990.1	52	placed: completely assembled end
+HG005_pat_interleaved_02022	HG005_pat	HG005#1#JAHEPO020000009.1	24	placed: completely assembled end
+HG00609_mat_interleaved_02058	HG00609_mat	HG00609#2#CM086359.1	21	placed: completely assembled end
+HG00609_mat_interleaved_02059	HG00609_mat	HG00609#2#CM086365.1	23	placed: completely assembled end
+HG00609_pat_interleaved_02106	HG00609_pat	HG00609#1#CM086349.1	19	placed: completely assembled end
+HG00609_pat_interleaved_02107	HG00609_pat	HG00609#1#CM086353.1	14	placed: completely assembled end
+HG00621_mat_interleaved_02134	HG00621_mat	HG00621#2#CM087863.1	17	placed: completely assembled end
+HG00621_mat_interleaved_02136	HG00621_mat	HG00621#2#CM087868.1	20	placed: completely assembled end
+HG00621_pat_interleaved_02176	HG00621_pat	HG00621#1#CM087849.1	14	placed: completely assembled end
+HG00621_pat_interleaved_02178	HG00621_pat	HG00621#1#CM087855.1	11	placed: completely assembled end
+HG00639_mat_interleaved_02212	HG00639_mat	HG00639#2#CM088553.1	32	placed: completely assembled end
+HG00639_mat_interleaved_02214	HG00639_mat	HG00639#2#CM088558.1	17	placed: completely assembled end
+HG00639_pat_interleaved_02253	HG00639_pat	HG00639#1#CM088538.1	41	placed: completely assembled end
+HG00639_pat_interleaved_02254	HG00639_pat	HG00639#1#CM088544.1	19	placed: completely assembled end
+HG00642_mat_interleaved_02287	HG00642_mat	HG00642#2#CM086620.1	28	placed: completely assembled end
+HG00642_mat_interleaved_02289	HG00642_mat	HG00642#2#CM086624.1	39	placed: completely assembled end
+HG00642_pat_interleaved_02338	HG00642_pat	HG00642#1#JBHDST010000005.1	41	placed: solved from fragments or no assembled telomere
+HG00642_pat_interleaved_02339	HG00642_pat	HG00642#1#JBHDST010000010.1	40	placed: solved from fragments or no assembled telomere
+HG00642_pat_interleaved_02357	HG00642_pat	HG00642#1#JBHDST010000027.1	13	no allele model could take it
+HG00642_pat_interleaved_02371	HG00642_pat	HG00642#1#JBHDST010000069.1	5	no allele model could take it
+HG00658_mat_interleaved_02373	HG00658_mat	HG00658#2#CM088802.1	16	placed: completely assembled end
+HG00658_mat_interleaved_02385	HG00658_mat	HG00658#2#JBHIHV010000002.1	17	placed: completely assembled end
+HG00658_pat_interleaved_02426	HG00658_pat	HG00658#1#CM088780.1	24	placed: completely assembled end
+HG00658_pat_interleaved_02439	HG00658_pat	HG00658#1#JBHIHU010000067.1	24	placed: completely assembled end
+HG00673_mat_interleaved_02447	HG00673_mat	HG00673#2#CM089155.1	26	placed: completely assembled end
+HG00673_mat_interleaved_02448	HG00673_mat	HG00673#2#CM089161.1	14	placed: completely assembled end
+HG00673_pat_interleaved_02486	HG00673_pat	HG00673#1#CM089144.1	23	placed: completely assembled end
+HG00673_pat_interleaved_02488	HG00673_pat	HG00673#1#CM089148.1	13	placed: completely assembled end
+HG00706_mat_interleaved_02515	HG00706_mat	HG00706#2#CM100058.1	26	placed: completely assembled end
+HG00706_mat_interleaved_02517	HG00706_mat	HG00706#2#CM100064.1	8	placed: completely assembled end
+HG00706_pat_interleaved_02547	HG00706_pat	HG00706#1#CM100014.1	23	placed: completely assembled end
+HG00706_pat_interleaved_02558	HG00706_pat	HG00706#1#JBJXWD010000008.1	22	placed: solved from fragments or no assembled telomere
+HG00706_pat_interleaved_02588	HG00706_pat	HG00706#1#JBJXWD010000088.1	13	placed: solved from fragments or no assembled telomere
+HG00733_mat_interleaved_02590	HG00733_mat	HG00733#2#CM099645.1	12	placed: completely assembled end
+HG00733_mat_interleaved_02615	HG00733_mat	HG00733#2#JAHEPP020000052.1	19	placed: completely assembled end
+HG00733_pat_interleaved_02632	HG00733_pat	HG00733#1#JAHEPQ020000007.1	11	placed: solved from fragments or no assembled telomere
+HG00733_pat_interleaved_02653	HG00733_pat	HG00733#1#JAHEPQ020000051.1	16	placed: solved from fragments or no assembled telomere
+HG00733_pat_interleaved_02671	HG00733_pat	HG00733#1#JAHEPQ020000071.1	17	no allele model could take it
+HG00733_pat_interleaved_02672	HG00733_pat	HG00733#1#JAHEPQ020000083.1	30	no allele model could take it
+HG00735_mat_interleaved_02673	HG00735_mat	HG00735#2#CM087886.1	48	placed: completely assembled end
+HG00735_mat_interleaved_02674	HG00735_mat	HG00735#2#CM087891.1	5	placed: completely assembled end
+HG00735_pat_interleaved_02712	HG00735_pat	HG00735#1#CM087877.1	34	placed: completely assembled end
+HG00735_pat_interleaved_02714	HG00735_pat	HG00735#1#CM087882.1	26	placed: completely assembled end
+HG00738_mat_interleaved_02757	HG00738_mat	HG00738#2#CM086682.1	30	placed: solved from fragments or no assembled telomere
+HG00738_mat_interleaved_02776	HG00738_mat	HG00738#2#JBHDSY010000042.1	12	placed: solved from fragments or no assembled telomere
+HG00738_pat_interleaved_02794	HG00738_pat	HG00738#1#CM086649.1	30	placed: completely assembled end
+HG00738_pat_interleaved_02810	HG00738_pat	HG00738#1#JBHDSX010000052.1	10	placed: solved from fragments or no assembled telomere
+HG00738_pat_interleaved_02812	HG00738_pat	HG00738#1#JBHDSX010000090.1	7	placed: solved from fragments or no assembled telomere
+HG00741_mat_interleaved_02814	HG00741_mat	HG00741#2#CM087915.1	17	placed: completely assembled end
+HG00741_mat_interleaved_02847	HG00741_mat	HG00741#2#JAHALX020000035.1	12	placed: completely assembled end
+HG00741_pat_interleaved_02866	HG00741_pat	HG00741#1#CM087902.1	9	placed: completely assembled end
+HG00741_pat_interleaved_02886	HG00741_pat	HG00741#1#JAHALY020000046.1	37	placed: completely assembled end
+HG01071_mat_interleaved_02900	HG01071_mat	HG01071#2#CM089130.1	42	placed: completely assembled end
+HG01071_mat_interleaved_02902	HG01071_mat	HG01071#2#CM089134.1	8	placed: completely assembled end
+HG01071_pat_interleaved_02939	HG01071_pat	HG01071#1#CM089114.1	30	placed: completely assembled end
+HG01071_pat_interleaved_02941	HG01071_pat	HG01071#1#CM089119.1	37	placed: completely assembled end
+HG01074_mat_interleaved_02968	HG01074_mat	HG01074#2#CM088816.1	20	placed: completely assembled end
+HG01074_mat_interleaved_02984	HG01074_mat	HG01074#2#JBHIHX010000046.1	24	placed: completely assembled end
+HG01074_pat_interleaved_02997	HG01074_pat	HG01074#1#CM088790.1	9	placed: completely assembled end
+HG01074_pat_interleaved_03018	HG01074_pat	HG01074#1#JBHIHW010000015.1	19	placed: completely assembled end
+HG01081_mat_interleaved_03044	HG01081_mat	HG01081#2#CM088587.1	22	placed: completely assembled end
+HG01081_mat_interleaved_03065	HG01081_mat	HG01081#2#JBHIHH010000043.1	21	placed: completely assembled end
+HG01081_pat_interleaved_03077	HG01081_pat	HG01081#1#CM088571.1	8	placed: completely assembled end
+HG01081_pat_interleaved_03078	HG01081_pat	HG01081#1#JBHIHG010000001.1	24	placed: completely assembled end
+HG01099_mat_interleaved_03141	HG01099_mat	HG01099#2#JBHDRQ010000049.1	29	placed: solved from fragments or no assembled telomere
+HG01099_mat_interleaved_03143	HG01099_mat	HG01099#2#JBHDRQ010000051.1	7	placed: solved from fragments or no assembled telomere
+HG01099_mat_interleaved_03158	HG01099_mat	HG01099#2#JBHDRQ010000073.1	26	no allele model could take it
+HG01099_mat_interleaved_03159	HG01099_mat	HG01099#2#JBHDRQ010000076.1	32	no allele model could take it
+HG01099_pat_interleaved_03169	HG01099_pat	HG01099#1#CM086263.1	38	placed: completely assembled end
+HG01099_pat_interleaved_03170	HG01099_pat	HG01099#1#JBHDRP010000002.1	33	placed: completely assembled end
+HG01099_pat_interleaved_03180	HG01099_pat	HG01099#1#JBHDRP010000021.1	19	no allele model could take it
+HG01106_mat_interleaved_03198	HG01106_mat	HG01106#2#CM087968.1	18	placed: completely assembled end
+HG01106_mat_interleaved_03202	HG01106_mat	HG01106#2#JAHAMB020000011.1	17	placed: completely assembled end
+HG01106_pat_interleaved_03230	HG01106_pat	HG01106#1#CM087956.1	22	placed: completely assembled end
+HG01106_pat_interleaved_03236	HG01106_pat	HG01106#1#JAHAMC020000003.1	26	placed: solved from fragments or no assembled telomere
+HG01106_pat_interleaved_03246	HG01106_pat	HG01106#1#JAHAMC020000031.1	6	placed: solved from fragments or no assembled telomere
+HG01109_mat_interleaved_03256	HG01109_mat	HG01109#2#CM092079.1	9	placed: completely assembled end
+HG01109_mat_interleaved_03257	HG01109_mat	HG01109#2#JAHEOZ020000001.1	24	placed: completely assembled end
+HG01109_pat_interleaved_03301	HG01109_pat	HG01109#1#CM092086.1	32	placed: solved from fragments or no assembled telomere
+HG01109_pat_interleaved_03302	HG01109_pat	HG01109#1#CM092091.1	13	placed: completely assembled end
+HG01123_mat_interleaved_03367	HG01123_mat	HG01123#2#JAGYYY020000011.1	49	placed: completely assembled end
+HG01123_mat_interleaved_03370	HG01123_mat	HG01123#2#JAGYYY020000029.1	6	placed: solved from fragments or no assembled telomere
+HG01123_pat_interleaved_03383	HG01123_pat	HG01123#1#CM089087.1	9	placed: completely assembled end
+HG01123_pat_interleaved_03398	HG01123_pat	HG01123#1#JAGYYZ020000017.1	28	placed: completely assembled end
+HG01150_mat_interleaved_03410	HG01150_mat	HG01150#2#CM088618.1	13	placed: completely assembled end
+HG01150_mat_interleaved_03417	HG01150_mat	HG01150#2#JBHIHJ010000006.1	23	placed: solved from fragments or no assembled telomere
+HG01150_mat_interleaved_03436	HG01150_mat	HG01150#2#JBHIHJ010000025.1	27	placed: solved from fragments or no assembled telomere
+HG01150_pat_interleaved_03450	HG01150_pat	HG01150#1#CM088602.1	10	placed: completely assembled end
+HG01150_pat_interleaved_03484	HG01150_pat	HG01150#1#JBHIHI010000072.1	45	placed: completely assembled end
+HG01167_hap1_interleaved_03499	HG01167_hap1	HG01167#1#CM094526.1	24	placed: completely assembled end
+HG01167_hap1_interleaved_03514	HG01167_hap1	HG01167#1#JBIREP010000009.1	13	placed: solved from fragments or no assembled telomere
+HG01167_hap1_interleaved_03535	HG01167_hap1	HG01167#1#JBIREP010000086.1	11	placed: solved from fragments or no assembled telomere
+HG01167_hap2_interleaved_03542	HG01167_hap2	HG01167#2#CM094541.1	31	placed: completely assembled end
+HG01167_hap2_interleaved_03544	HG01167_hap2	HG01167#2#CM094546.1	24	placed: completely assembled end
+HG01175_mat_interleaved_03574	HG01175_mat	HG01175#2#CM087938.1	52	placed: completely assembled end
+HG01175_mat_interleaved_03575	HG01175_mat	HG01175#2#CM087943.1	9	placed: completely assembled end
+HG01175_pat_interleaved_03616	HG01175_pat	HG01175#1#CM087923.1	34	placed: completely assembled end
+HG01175_pat_interleaved_03618	HG01175_pat	HG01175#1#CM087929.1	21	placed: completely assembled end
+HG01192_mat_interleaved_03657	HG01192_mat	HG01192#2#CM085941.1	30	placed: completely assembled end
+HG01192_mat_interleaved_03659	HG01192_mat	HG01192#2#CM085945.1	18	placed: completely assembled end
+HG01192_pat_interleaved_03683	HG01192_pat	HG01192#1#JBHDVI010000002.1	35	placed: completely assembled end
+HG01192_pat_interleaved_03688	HG01192_pat	HG01192#1#JBHDVI010000006.1	16	placed: solved from fragments or no assembled telomere
+HG01192_pat_interleaved_03698	HG01192_pat	HG01192#1#JBHDVI010000039.1	15	placed: solved from fragments or no assembled telomere
+HG01243_mat_interleaved_03710	HG01243_mat	HG01243#2#CM099595.1	13	placed: completely assembled end
+HG01243_mat_interleaved_03751	HG01243_mat	HG01243#2#JAHEOX020000069.1	30	placed: completely assembled end
+HG01243_pat_interleaved_03765	HG01243_pat	HG01243#1#CM099607.1	21	placed: completely assembled end
+HG01243_pat_interleaved_03795	HG01243_pat	HG01243#1#JAHEOY020000070.1	22	placed: completely assembled end
+HG01252_mat_interleaved_03797	HG01252_mat	HG01252#2#CM088859.1	6	placed: completely assembled end
+HG01252_mat_interleaved_03798	HG01252_mat	HG01252#2#JBHIHZ010000001.1	16	placed: solved from fragments or no assembled telomere
+HG01252_mat_interleaved_03805	HG01252_mat	HG01252#2#JBHIHZ010000030.1	18	placed: solved from fragments or no assembled telomere
+HG01252_pat_interleaved_03840	HG01252_pat	HG01252#1#CM088828.1	10	placed: completely assembled end
+HG01252_pat_interleaved_03860	HG01252_pat	HG01252#1#JBHIHY010000011.1	31	placed: completely assembled end
+HG01255_mat_interleaved_03887	HG01255_mat	HG01255#2#CM086724.1	7	placed: completely assembled end
+HG01255_mat_interleaved_03904	HG01255_mat	HG01255#2#JBHDTC010000031.1	6	placed: solved from fragments or no assembled telomere
+HG01255_mat_interleaved_03905	HG01255_mat	HG01255#2#JBHDTC010000035.1	25	placed: solved from fragments or no assembled telomere
+HG01255_pat_interleaved_03925	HG01255_pat	HG01255#1#CM086705.1	19	placed: completely assembled end
+HG01255_pat_interleaved_03927	HG01255_pat	HG01255#1#CM086711.1	15	placed: completely assembled end
+HG01255_pat_interleaved_03947	HG01255_pat	HG01255#1#JBHDTB010000048.1	13	no allele model could take it
+HG01258_mat_interleaved_03957	HG01258_mat	HG01258#2#CM088140.1	42	placed: completely assembled end
+HG01258_mat_interleaved_03959	HG01258_mat	HG01258#2#JAGYYU020000002.1	21	placed: solved from fragments or no assembled telomere
+HG01258_mat_interleaved_03998	HG01258_mat	HG01258#2#JAGYYU020000087.1	17	placed: solved from fragments or no assembled telomere
+HG01258_pat_interleaved_04007	HG01258_pat	HG01258#1#CM088111.1	22	placed: completely assembled end
+HG01258_pat_interleaved_04020	HG01258_pat	HG01258#1#JAGYYV020000044.1	18	placed: solved from fragments or no assembled telomere
+HG01258_pat_interleaved_04035	HG01258_pat	HG01258#1#JAGYYV020000064.1	17	placed: solved from fragments or no assembled telomere
+HG01261_mat_interleaved_04045	HG01261_mat	HG01261#2#CM085921.1	30	placed: completely assembled end
+HG01261_mat_interleaved_04052	HG01261_mat	HG01261#2#JBHDVH010000010.1	34	placed: completely assembled end
+HG01261_pat_interleaved_04093	HG01261_pat	HG01261#1#CM085908.1	24	placed: completely assembled end
+HG01261_pat_interleaved_04110	HG01261_pat	HG01261#1#JBHDVG010000043.1	18	placed: completely assembled end
+HG01346_mat_interleaved_04120	HG01346_mat	HG01346#2#CM086599.1	30	placed: completely assembled end
+HG01346_mat_interleaved_04150	HG01346_mat	HG01346#2#JBHDSS010000017.1	9	placed: completely assembled end
+HG01346_pat_interleaved_04165	HG01346_pat	HG01346#1#CM086586.1	37	placed: completely assembled end
+HG01346_pat_interleaved_04174	HG01346_pat	HG01346#1#JBHDSR010000004.1	36	placed: solved from fragments or no assembled telomere
+HG01346_pat_interleaved_04210	HG01346_pat	HG01346#1#JBHDSR010000080.1	8	no allele model could take it
+HG01358_mat_interleaved_04211	HG01358_mat	HG01358#2#CM089066.1	29	placed: completely assembled end
+HG01358_mat_interleaved_04213	HG01358_mat	HG01358#2#CM089072.1	6	placed: completely assembled end
+HG01358_pat_interleaved_04253	HG01358_pat	HG01358#1#CM089053.1	26	placed: completely assembled end
+HG01358_pat_interleaved_04254	HG01358_pat	HG01358#1#CM089059.1	10	placed: completely assembled end
+HG01361_mat_interleaved_04300	HG01361_mat	HG01361#2#CM089038.1	32	placed: completely assembled end
+HG01361_mat_interleaved_04301	HG01361_mat	HG01361#2#CM089043.1	10	placed: completely assembled end
+HG01361_pat_interleaved_04335	HG01361_pat	HG01361#1#CM089022.1	54	placed: completely assembled end
+HG01361_pat_interleaved_04337	HG01361_pat	HG01361#1#CM089027.1	9	placed: completely assembled end
+HG01361_pat_interleaved_04365	HG01361_pat	HG01361#1#JAGYYX020000018.1	26	no allele model could take it
+HG01361_pat_interleaved_04366	HG01361_pat	HG01361#1#JAGYYX020000044.1	7	no allele model could take it
+HG01433_mat_interleaved_04375	HG01433_mat	HG01433#2#CM086509.1	25	placed: completely assembled end
+HG01433_mat_interleaved_04377	HG01433_mat	HG01433#2#CM086515.1	8	placed: completely assembled end
+HG01433_pat_interleaved_04444	HG01433_pat	HG01433#1#JBHDSJ010000046.1	9	no allele model could take it
+HG01433_pat_interleaved_04447	HG01433_pat	HG01433#1#JBHDSJ010000058.1	15	placed: solved from fragments or no assembled telomere
+HG01433_pat_interleaved_04448	HG01433_pat	HG01433#1#JBHDSJ010000060.1	34	placed: solved from fragments or no assembled telomere
+HG01433_pat_interleaved_04461	HG01433_pat	HG01433#1#JBHDSJ010000097.1	6	no allele model could take it
+HG01496_mat_interleaved_04469	HG01496_mat	HG01496#2#CM086392.1	17	placed: completely assembled end
+HG01496_mat_interleaved_04477	HG01496_mat	HG01496#2#JBHDSA010000011.1	21	placed: completely assembled end
+HG01496_pat_interleaved_04523	HG01496_pat	HG01496#1#JBHDRZ010000049.1	70	placed: completely assembled end
+HG01496_pat_interleaved_04530	HG01496_pat	HG01496#1#JBHDRZ010000058.1	21	placed: solved from fragments or no assembled telomere
+HG01530_hap1_interleaved_04546	HG01530_hap1	HG01530#1#CM087534.1	12	placed: completely assembled end
+HG01530_hap1_interleaved_04548	HG01530_hap1	HG01530#1#CM087539.1	23	placed: completely assembled end
+HG01530_hap1_interleaved_04562	HG01530_hap1	HG01530#1#JBHDXF010000022.1	9	no allele model could take it
+HG01530_hap2_interleaved_04577	HG01530_hap2	HG01530#2#CM087558.1	33	placed: completely assembled end
+HG01530_hap2_interleaved_04578	HG01530_hap2	HG01530#2#CM087562.1	33	placed: completely assembled end
+HG01530_hap2_interleaved_04607	HG01530_hap2	HG01530#2#JBHDXG010000087.1	9	no allele model could take it
+HG01784_hap1_interleaved_04608	HG01784_hap1	HG01784#1#CM087568.1	16	placed: completely assembled end
+HG01784_hap1_interleaved_04628	HG01784_hap1	HG01784#1#JBHDXH010000011.1	10	placed: solved from fragments or no assembled telomere
+HG01784_hap1_interleaved_04647	HG01784_hap1	HG01784#1#JBHDXH010000069.1	31	placed: solved from fragments or no assembled telomere
+HG01784_hap2_interleaved_04650	HG01784_hap2	HG01784#2#CM087601.1	23	placed: completely assembled end
+HG01784_hap2_interleaved_04664	HG01784_hap2	HG01784#2#JBHDXI010000031.1	44	placed: solved from fragments or no assembled telomere
+HG01786_hap1_interleaved_04692	HG01786_hap1	HG01786#1#CM089502.1	17	placed: completely assembled end
+HG01786_hap1_interleaved_04694	HG01786_hap1	HG01786#1#CM089508.1	13	placed: completely assembled end
+HG01786_hap2_interleaved_04730	HG01786_hap2	HG01786#2#CM089532.1	26	placed: completely assembled end
+HG01786_hap2_interleaved_04756	HG01786_hap2	HG01786#2#JBHIIX010000038.1	33	placed: solved from fragments or no assembled telomere
+HG01786_hap2_interleaved_04757	HG01786_hap2	HG01786#2#JBHIIX010000046.1	7	placed: solved from fragments or no assembled telomere
+HG01884_mat_interleaved_04796	HG01884_mat	HG01884#2#JBHDSC010000004.1	51	placed: completely assembled end
+HG01884_mat_interleaved_04818	HG01884_mat	HG01884#2#JBHDSC010000047.1	6	placed: completely assembled end
+HG01884_pat_interleaved_04831	HG01884_pat	HG01884#1#CM086409.1	12	placed: completely assembled end
+HG01884_pat_interleaved_04849	HG01884_pat	HG01884#1#JBHDSB010000012.1	30	placed: completely assembled end
+HG01884_pat_interleaved_04874	HG01884_pat	HG01884#1#JBHDSB010000081.1	12	no allele model could take it
+HG01891_mat_interleaved_04875	HG01891_mat	HG01891#2#CM088207.1	24	placed: completely assembled end
+HG01891_mat_interleaved_04876	HG01891_mat	HG01891#2#CM088207.1	10	placed: completely assembled end
+HG01891_mat_interleaved_04892	HG01891_mat	HG01891#2#JAGYVN020000011.1	24	placed: solved from fragments or no assembled telomere
+HG01891_mat_interleaved_04893	HG01891_mat	HG01891#2#JAGYVN020000039.1	11	placed: solved from fragments or no assembled telomere
+HG01891_pat_interleaved_04931	HG01891_pat	HG01891#1#JAGYVO020000021.1	29	placed: completely assembled end
+HG01891_pat_interleaved_04934	HG01891_pat	HG01891#1#JAGYVO020000041.1	16	no allele model could take it
+HG01891_pat_interleaved_04946	HG01891_pat	HG01891#1#JAGYVO020000067.1	22	placed: completely assembled end
+HG01928_mat_interleaved_04964	HG01928_mat	HG01928#2#CM089008.1	13	placed: completely assembled end
+HG01928_mat_interleaved_04978	HG01928_mat	HG01928#2#JAGYVP020000021.1	11	no allele model could take it
+HG01928_mat_interleaved_04979	HG01928_mat	HG01928#2#JAGYVP020000029.1	10	no allele model could take it
+HG01928_mat_interleaved_04995	HG01928_mat	HG01928#2#JAGYVP020000038.1	28	placed: solved from fragments or no assembled telomere
+HG01928_pat_interleaved_05008	HG01928_pat	HG01928#1#CM088986.1	7	placed: completely assembled end
+HG01928_pat_interleaved_05009	HG01928_pat	HG01928#1#CM088986.1	21	placed: completely assembled end
+HG01928_pat_interleaved_05011	HG01928_pat	HG01928#1#CM088992.1	28	placed: completely assembled end
+HG01934_mat_interleaved_05060	HG01934_mat	HG01934#2#JBHIIB010000010.1	43	placed: completely assembled end
+HG01934_pat_interleaved_05095	HG01934_pat	HG01934#1#CM088844.1	6	placed: completely assembled end
+HG01934_pat_interleaved_05105	HG01934_pat	HG01934#1#JBHIIA010000058.1	32	placed: completely assembled end
+HG01940_mat_interleaved_05124	HG01940_mat	HG01940#2#CM088661.1	19	placed: completely assembled end
+HG01940_mat_interleaved_05126	HG01940_mat	HG01940#2#CM088665.1	17	placed: completely assembled end
+HG01940_pat_interleaved_05166	HG01940_pat	HG01940#1#CM088631.1	23	placed: completely assembled end
+HG01940_pat_interleaved_05186	HG01940_pat	HG01940#1#JBHIHK010000042.1	8	placed: solved from fragments or no assembled telomere
+HG01940_pat_interleaved_05205	HG01940_pat	HG01940#1#JBHIHK010000067.1	6	placed: solved from fragments or no assembled telomere
+HG01943_mat_interleaved_05206	HG01943_mat	HG01943#2#CM089364.1	15	placed: completely assembled end
+HG01943_mat_interleaved_05237	HG01943_mat	HG01943#2#JBHIIL010000060.1	23	placed: completely assembled end
+HG01943_pat_interleaved_05248	HG01943_pat	HG01943#1#CM089355.1	25	placed: completely assembled end
+HG01943_pat_interleaved_05261	HG01943_pat	HG01943#1#JBHIIK010000012.1	15	placed: completely assembled end
+HG01952_mat_interleaved_05288	HG01952_mat	HG01952#2#CM087997.1	31	placed: completely assembled end
+HG01952_mat_interleaved_05290	HG01952_mat	HG01952#2#CM088003.1	9	placed: completely assembled end
+HG01952_pat_interleaved_05329	HG01952_pat	HG01952#1#CM087978.1	21	placed: completely assembled end
+HG01952_pat_interleaved_05344	HG01952_pat	HG01952#1#JAHAME020000016.1	9	placed: solved from fragments or no assembled telomere
+HG01952_pat_interleaved_05345	HG01952_pat	HG01952#1#JAHAME020000037.1	48	placed: solved from fragments or no assembled telomere
+HG01960_mat_interleaved_05376	HG01960_mat	HG01960#2#JBHIHN010000003.1	59	placed: completely assembled end
+HG01960_mat_interleaved_05392	HG01960_mat	HG01960#2#JBHIHN010000048.1	17	placed: solved from fragments or no assembled telomere
+HG01960_mat_interleaved_05397	HG01960_mat	HG01960#2#JBHIHN010000063.1	7	placed: solved from fragments or no assembled telomere
+HG01960_pat_interleaved_05407	HG01960_pat	HG01960#1#CM088649.1	15	placed: completely assembled end
+HG01960_pat_interleaved_05425	HG01960_pat	HG01960#1#JBHIHM010000030.1	36	placed: completely assembled end
+HG01960_pat_interleaved_05436	HG01960_pat	HG01960#1#JBHIHM010000070.1	24	no allele model could take it
+HG01969_mat_interleaved_05444	HG01969_mat	HG01969#2#CM088703.1	9	placed: completely assembled end
+HG01969_mat_interleaved_05460	HG01969_mat	HG01969#2#JBHIHP010000002.1	21	placed: solved from fragments or no assembled telomere
+HG01969_mat_interleaved_05466	HG01969_mat	HG01969#2#JBHIHP010000028.1	10	placed: solved from fragments or no assembled telomere
+HG01969_pat_interleaved_05479	HG01969_pat	HG01969#1#CM088691.1	29	placed: completely assembled end
+HG01969_pat_interleaved_05505	HG01969_pat	HG01969#1#JBHIHO010000044.1	18	placed: completely assembled end
+HG01975_mat_interleaved_05521	HG01975_mat	HG01975#2#CM099816.1	15	placed: completely assembled end
+HG01975_mat_interleaved_05522	HG01975_mat	HG01975#2#CM099816.1	20	placed: completely assembled end
+HG01975_mat_interleaved_05534	HG01975_mat	HG01975#2#JBJUVT010000004.1	29	placed: completely assembled end
+HG01975_pat_interleaved_05559	HG01975_pat	HG01975#1#CM099801.1	8	placed: completely assembled end
+HG01975_pat_interleaved_05583	HG01975_pat	HG01975#1#JBJUVS010000063.1	40	placed: completely assembled end
+HG01978_mat_interleaved_05607	HG01978_mat	HG01978#2#CM089276.1	23	placed: completely assembled end
+HG01978_mat_interleaved_05620	HG01978_mat	HG01978#2#JAGYVS020000038.1	54	placed: completely assembled end
+HG01978_pat_interleaved_05642	HG01978_pat	HG01978#1#CM089250.1	25	placed: completely assembled end
+HG01978_pat_interleaved_05686	HG01978_pat	HG01978#1#JAGYVR020000065.1	31	placed: completely assembled end
+HG01981_mat_interleaved_05687	HG01981_mat	HG01981#2#CM086335.1	58	placed: completely assembled end
+HG01981_mat_interleaved_05698	HG01981_mat	HG01981#2#JBHDRW010000002.1	41	placed: solved from fragments or no assembled telomere
+HG01981_mat_interleaved_05733	HG01981_mat	HG01981#2#JBHDRW010000066.1	10	placed: solved from fragments or no assembled telomere
+HG01981_pat_interleaved_05734	HG01981_pat	HG01981#1#CM086321.1	30	placed: completely assembled end
+HG01981_pat_interleaved_05736	HG01981_pat	HG01981#1#CM086325.1	14	placed: completely assembled end
+HG01993_mat_interleaved_05777	HG01993_mat	HG01993#2#CM086535.1	32	placed: completely assembled end
+HG01993_mat_interleaved_05779	HG01993_mat	HG01993#2#CM086538.1	18	placed: completely assembled end
+HG01993_pat_interleaved_05812	HG01993_pat	HG01993#1#CM086494.1	32	placed: completely assembled end
+HG01993_pat_interleaved_05814	HG01993_pat	HG01993#1#CM086498.1	22	placed: completely assembled end
+HG02004_mat_interleaved_05864	HG02004_mat	HG02004#2#CM086311.1	44	placed: completely assembled end
+HG02004_mat_interleaved_05866	HG02004_mat	HG02004#2#CM086314.1	24	placed: completely assembled end
+HG02004_pat_interleaved_05904	HG02004_pat	HG02004#1#CM086305.1	26	placed: completely assembled end
+HG02004_pat_interleaved_05908	HG02004_pat	HG02004#1#JBHDRT010000012.1	10	placed: solved from fragments or no assembled telomere
+HG02004_pat_interleaved_05913	HG02004_pat	HG02004#1#JBHDRT010000027.1	24	placed: solved from fragments or no assembled telomere
+HG02004_pat_interleaved_05914	HG02004_pat	HG02004#1#JBHDRT010000032.1	20	no allele model could take it
+HG02015_mat_interleaved_05939	HG02015_mat	HG02015#2#CM085898.1	37	placed: completely assembled end
+HG02015_mat_interleaved_05968	HG02015_mat	HG02015#2#JBHDVF010000067.1	9	placed: completely assembled end
+HG02015_pat_interleaved_05984	HG02015_pat	HG02015#1#CM085891.1	19	placed: completely assembled end
+HG02015_pat_interleaved_06008	HG02015_pat	HG02015#1#JBHDVE010000043.1	37	placed: solved from fragments or no assembled telomere
+HG02015_pat_interleaved_06009	HG02015_pat	HG02015#1#JBHDVE010000059.1	12	placed: solved from fragments or no assembled telomere
+HG02015_pat_interleaved_06014	HG02015_pat	HG02015#1#JBHDVE010000099.1	18	placed: solved from fragments or no assembled telomere
+HG02027_mat_interleaved_06025	HG02027_mat	HG02027#2#CM086986.1	18	placed: completely assembled end
+HG02027_mat_interleaved_06027	HG02027_mat	HG02027#2#CM086991.1	14	placed: completely assembled end
+HG02027_pat_interleaved_06069	HG02027_pat	HG02027#1#CM086976.1	33	placed: completely assembled end
+HG02027_pat_interleaved_06071	HG02027_pat	HG02027#1#CM086979.1	15	placed: completely assembled end
+HG02040_hap1_interleaved_06100	HG02040_hap1	HG02040#1#CM087374.1	21	placed: completely assembled end
+HG02040_hap1_interleaved_06118	HG02040_hap1	HG02040#1#JBHDWS010000013.1	23	placed: completely assembled end
+HG02040_hap2_interleaved_06127	HG02040_hap2	HG02040#2#CM087408.1	5	placed: completely assembled end
+HG02040_hap2_interleaved_06152	HG02040_hap2	HG02040#2#JBHDWT010000010.1	16	placed: solved from fragments or no assembled telomere
+HG02055_mat_interleaved_06167	HG02055_mat	HG02055#2#CM092198.1	28	placed: completely assembled end
+HG02055_mat_interleaved_06179	HG02055_mat	HG02055#2#JAHEPJ020000014.1	27	placed: completely assembled end
+HG02055_pat_interleaved_06211	HG02055_pat	HG02055#1#CM092210.1	34	placed: completely assembled end
+HG02055_pat_interleaved_06212	HG02055_pat	HG02055#1#JAHEPK020000002.1	48	placed: completely assembled end
+HG02056_mat_interleaved_06257	HG02056_mat	HG02056#2#CM085886.1	14	placed: completely assembled end
+HG02056_mat_interleaved_06267	HG02056_mat	HG02056#2#JBHDVD010000004.1	23	placed: completely assembled end
+HG02071_mat_interleaved_06286	HG02071_mat	HG02071#2#CM088287.1	8	placed: completely assembled end
+HG02071_mat_interleaved_06309	HG02071_mat	HG02071#2#JBHIGJ010000048.1	12	placed: completely assembled end
+HG02071_pat_interleaved_06330	HG02071_pat	HG02071#1#CM088264.1	6	placed: completely assembled end
+HG02071_pat_interleaved_06363	HG02071_pat	HG02071#1#JBHIGI010000074.1	9	placed: completely assembled end
+HG02074_mat_interleaved_06367	HG02074_mat	HG02074#2#CM088295.1	17	placed: completely assembled end
+HG02074_mat_interleaved_06395	HG02074_mat	HG02074#2#JBHIGL010000044.1	8	placed: solved from fragments or no assembled telomere
+HG02074_mat_interleaved_06397	HG02074_mat	HG02074#2#JBHIGL010000060.1	22	placed: solved from fragments or no assembled telomere
+HG02074_mat_interleaved_06409	HG02074_mat	HG02074#2#JBHIGL010000094.1	22	placed: solved from fragments or no assembled telomere
+HG02074_pat_interleaved_06410	HG02074_pat	HG02074#1#CM088269.1	46	placed: completely assembled end
+HG02074_pat_interleaved_06443	HG02074_pat	HG02074#1#JBHIGK010000054.1	17	no allele model could take it
+HG02074_pat_interleaved_06445	HG02074_pat	HG02074#1#JBHIGK010000074.1	8	placed: completely assembled end
+HG02074_pat_interleaved_06455	HG02074_pat	HG02074#1#JBHIGK010000113.1	7	no allele model could take it
+HG02080_mat_interleaved_06456	HG02080_mat	HG02080#2#CM092046.1	11	placed: completely assembled end
+HG02080_mat_interleaved_06457	HG02080_mat	HG02080#2#CM092051.1	26	placed: completely assembled end
+HG02080_pat_interleaved_06499	HG02080_pat	HG02080#1#CM092065.1	19	placed: completely assembled end
+HG02080_pat_interleaved_06500	HG02080_pat	HG02080#1#JAHEOW020000007.1	20	placed: completely assembled end
+HG02083_mat_interleaved_06564	HG02083_mat	HG02083#2#JBHDTW010000014.1	26	placed: completely assembled end
+HG02083_mat_interleaved_06574	HG02083_mat	HG02083#2#JBHDTW010000041.1	8	placed: solved from fragments or no assembled telomere
+HG02083_mat_interleaved_06576	HG02083_mat	HG02083#2#JBHDTW010000055.1	7	placed: solved from fragments or no assembled telomere
+HG02083_pat_interleaved_06583	HG02083_pat	HG02083#1#CM086953.1	17	placed: completely assembled end
+HG02083_pat_interleaved_06594	HG02083_pat	HG02083#1#JBHDTV010000006.1	13	placed: solved from fragments or no assembled telomere
+HG02083_pat_interleaved_06617	HG02083_pat	HG02083#1#JBHDTV010000070.1	6	placed: solved from fragments or no assembled telomere
+HG02109_mat_interleaved_06618	HG02109_mat	HG02109#2#CM092145.1	38	placed: completely assembled end
+HG02109_mat_interleaved_06633	HG02109_mat	HG02109#2#JAHEPF020000012.1	7	placed: solved from fragments or no assembled telomere
+HG02109_mat_interleaved_06665	HG02109_mat	HG02109#2#JAHEPF020000070.1	9	placed: solved from fragments or no assembled telomere
+HG02109_pat_interleaved_06666	HG02109_pat	HG02109#1#CM092159.1	23	placed: completely assembled end
+HG02109_pat_interleaved_06668	HG02109_pat	HG02109#1#CM092165.1	34	placed: completely assembled end
+HG02129_mat_interleaved_06697	HG02129_mat	HG02129#2#CM085859.1	15	placed: completely assembled end
+HG02129_mat_interleaved_06706	HG02129_mat	HG02129#2#JBHDVB010000004.1	6	L07 recurrent array (not a terminal array)
+HG02129_mat_interleaved_06709	HG02129_mat	HG02129#2#JBHDVB010000011.1	9	placed: solved from fragments or no assembled telomere
+HG02129_mat_interleaved_06725	HG02129_mat	HG02129#2#JBHDVB010000035.1	19	placed: solved from fragments or no assembled telomere
+HG02129_mat_interleaved_06736	HG02129_mat	HG02129#2#JBHDVB010000065.1	17	placed: solved from fragments or no assembled telomere
+HG02129_pat_interleaved_06737	HG02129_pat	HG02129#1#CM085848.1	14	placed: completely assembled end
+HG02129_pat_interleaved_06739	HG02129_pat	HG02129#1#CM085853.1	56	placed: completely assembled end
+HG02132_mat_interleaved_06782	HG02132_mat	HG02132#2#CM086906.1	16	placed: completely assembled end
+HG02132_mat_interleaved_06783	HG02132_mat	HG02132#2#CM086911.1	11	placed: completely assembled end
+HG02132_pat_interleaved_06814	HG02132_pat	HG02132#1#CM086895.1	17	placed: completely assembled end
+HG02132_pat_interleaved_06820	HG02132_pat	HG02132#1#JBHDTR010000011.1	9	placed: solved from fragments or no assembled telomere
+HG02132_pat_interleaved_06856	HG02132_pat	HG02132#1#JBHDTR010000087.1	18	placed: solved from fragments or no assembled telomere
+HG02135_mat_interleaved_06868	HG02135_mat	HG02135#2#JBHIGN010000010.1	13	placed: solved from fragments or no assembled telomere
+HG02135_mat_interleaved_06893	HG02135_mat	HG02135#2#JBHIGN010000053.1	27	placed: completely assembled end
+HG02135_mat_interleaved_06899	HG02135_mat	HG02135#2#JBHIGN010000099.1	9	placed: solved from fragments or no assembled telomere
+HG02135_pat_interleaved_06901	HG02135_pat	HG02135#1#CM088312.1	16	placed: completely assembled end
+HG02135_pat_interleaved_06922	HG02135_pat	HG02135#1#JBHIGM010000094.1	27	placed: completely assembled end
+HG02145_mat_interleaved_06943	HG02145_mat	HG02145#2#CM099661.1	15	placed: completely assembled end
+HG02145_mat_interleaved_06944	HG02145_mat	HG02145#2#JAHKSF020000008.1	34	placed: completely assembled end
+HG02145_pat_interleaved_06985	HG02145_pat	HG02145#1#CM099676.1	37	placed: completely assembled end
+HG02145_pat_interleaved_06993	HG02145_pat	HG02145#1#JAHKSG020000074.1	13	placed: completely assembled end
+HG02148_mat_interleaved_07014	HG02148_mat	HG02148#2#CM088028.1	30	placed: completely assembled end
+HG02148_mat_interleaved_07028	HG02148_mat	HG02148#2#JAHAMF020000007.1	17	placed: completely assembled end
+HG02148_pat_interleaved_07054	HG02148_pat	HG02148#1#CM087987.1	22	placed: completely assembled end
+HG02148_pat_interleaved_07073	HG02148_pat	HG02148#1#JAHAMG020000046.1	23	placed: solved from fragments or no assembled telomere
+HG02148_pat_interleaved_07085	HG02148_pat	HG02148#1#JAHAMG020000061.1	9	placed: solved from fragments or no assembled telomere
+HG02155_hap1_interleaved_07090	HG02155_hap1	HG02155#1#CM091910.1	33	placed: completely assembled end
+HG02155_hap1_interleaved_07092	HG02155_hap1	HG02155#1#CM091915.1	11	placed: completely assembled end
+HG02155_hap2_interleaved_07133	HG02155_hap2	HG02155#2#CM091922.1	16	placed: completely assembled end
+HG02155_hap2_interleaved_07134	HG02155_hap2	HG02155#2#CM091927.1	9	placed: completely assembled end
+HG02165_hap1_interleaved_07179	HG02165_hap1	HG02165#1#CM087442.1	24	placed: completely assembled end
+HG02165_hap1_interleaved_07180	HG02165_hap1	HG02165#1#CM087447.1	8	placed: completely assembled end
+HG02165_hap2_interleaved_07218	HG02165_hap2	HG02165#2#CM087458.1	24	placed: completely assembled end
+HG02165_hap2_interleaved_07220	HG02165_hap2	HG02165#2#CM087462.1	22	placed: completely assembled end
+HG02178_hap1_interleaved_07262	HG02178_hap1	HG02178#1#CM089923.1	12	placed: completely assembled end
+HG02178_hap1_interleaved_07264	HG02178_hap1	HG02178#1#CM089927.1	27	placed: completely assembled end
+HG02178_hap2_interleaved_07294	HG02178_hap2	HG02178#2#CM089936.1	19	placed: completely assembled end
+HG02178_hap2_interleaved_07295	HG02178_hap2	HG02178#2#CM089940.1	22	placed: completely assembled end
+HG02257_mat_interleaved_07328	HG02257_mat	HG02257#2#CM089258.1	25	placed: completely assembled end
+HG02257_mat_interleaved_07329	HG02257_mat	HG02257#2#CM089258.1	10	placed: completely assembled end
+HG02257_mat_interleaved_07331	HG02257_mat	HG02257#2#CM089264.1	25	placed: completely assembled end
+HG02257_pat_interleaved_07369	HG02257_pat	HG02257#1#CM089219.1	38	placed: completely assembled end
+HG02257_pat_interleaved_07371	HG02257_pat	HG02257#1#CM089225.1	16	placed: completely assembled end
+HG02258_mat_interleaved_07416	HG02258_mat	HG02258#2#CM085835.1	48	placed: completely assembled end
+HG02258_mat_interleaved_07418	HG02258_mat	HG02258#2#CM085840.1	27	placed: completely assembled end
+HG02258_pat_interleaved_07454	HG02258_pat	HG02258#1#CM085824.1	54	placed: completely assembled end
+HG02258_pat_interleaved_07456	HG02258_pat	HG02258#1#CM085828.1	11	placed: completely assembled end
+HG02273_hap1_interleaved_07482	HG02273_hap1	HG02273#1#CM087024.1	9	placed: completely assembled end
+HG02273_hap1_interleaved_07483	HG02273_hap1	HG02273#1#JBHDVQ010000005.1	31	placed: completely assembled end
+HG02273_hap2_interleaved_07531	HG02273_hap2	HG02273#2#CM087036.1	9	placed: completely assembled end
+HG02273_hap2_interleaved_07561	HG02273_hap2	HG02273#2#JBHDVR010000043.1	30	placed: completely assembled end
+HG02280_mat_interleaved_07572	HG02280_mat	HG02280#2#CM086280.1	25	placed: completely assembled end
+HG02280_mat_interleaved_07581	HG02280_mat	HG02280#2#JBHDRS010000013.1	39	placed: solved from fragments or no assembled telomere
+HG02280_mat_interleaved_07590	HG02280_mat	HG02280#2#JBHDRS010000079.1	8	placed: solved from fragments or no assembled telomere
+HG02280_pat_interleaved_07594	HG02280_pat	HG02280#1#CM086293.1	18	placed: completely assembled end
+HG02280_pat_interleaved_07616	HG02280_pat	HG02280#1#JBHDRR010000011.1	27	placed: completely assembled end
+HG02293_mat_interleaved_07634	HG02293_mat	HG02293#2#CM086240.1	17	placed: completely assembled end
+HG02293_mat_interleaved_07660	HG02293_mat	HG02293#2#JBHDRO010000063.1	26	placed: solved from fragments or no assembled telomere
+HG02293_pat_interleaved_07674	HG02293_pat	HG02293#1#CM086251.1	30	placed: completely assembled end
+HG02293_pat_interleaved_07700	HG02293_pat	HG02293#1#JBHDRN010000071.1	19	placed: solved from fragments or no assembled telomere
+HG02300_mat_interleaved_07712	HG02300_mat	HG02300#2#CM086449.1	22	placed: completely assembled end
+HG02300_mat_interleaved_07742	HG02300_mat	HG02300#2#JBHDSE010000062.1	43	placed: completely assembled end
+HG02300_pat_interleaved_07761	HG02300_pat	HG02300#1#CM086438.1	8	placed: completely assembled end
+HG02300_pat_interleaved_07775	HG02300_pat	HG02300#1#JBHDSD010000015.1	38	placed: completely assembled end
+HG02391_hap1_interleaved_07830	HG02391_hap1	HG02391#1#JBHDXJ010000003.1	14	placed: solved from fragments or no assembled telomere
+HG02391_hap1_interleaved_07831	HG02391_hap1	HG02391#1#JBHDXJ010000006.1	29	placed: completely assembled end
+HG02391_hap1_interleaved_07854	HG02391_hap1	HG02391#1#JBHDXJ010000103.1	15	placed: solved from fragments or no assembled telomere
+HG02391_hap2_interleaved_07864	HG02391_hap2	HG02391#2#CM087611.1	18	placed: completely assembled end
+HG02391_hap2_interleaved_07866	HG02391_hap2	HG02391#2#CM087617.1	17	placed: completely assembled end
+HG02392_hap1_interleaved_07903	HG02392_hap1	HG02392#1#CM099880.1	17	placed: completely assembled end
+HG02392_hap1_interleaved_07905	HG02392_hap1	HG02392#1#CM099884.1	22	placed: completely assembled end
+HG02392_hap1_interleaved_07923	HG02392_hap1	HG02392#1#JBHIKE010000028.1	8	no allele model could take it
+HG02392_hap2_interleaved_07955	HG02392_hap2	HG02392#2#JBHIKF010000011.1	22	placed: solved from fragments or no assembled telomere
+HG02392_hap2_interleaved_07959	HG02392_hap2	HG02392#2#JBHIKF010000043.1	18	placed: solved from fragments or no assembled telomere
+HG02392_hap2_interleaved_07960	HG02392_hap2	HG02392#2#JBHIKF010000062.1	12	placed: solved from fragments or no assembled telomere
+HG02451_mat_interleaved_07964	HG02451_mat	HG02451#2#CM086224.1	25	placed: completely assembled end
+HG02451_mat_interleaved_07965	HG02451_mat	HG02451#2#CM086229.1	26	placed: completely assembled end
+HG02451_pat_interleaved_08022	HG02451_pat	HG02451#1#JBHDRJ010000031.1	34	no allele model could take it
+HG02451_pat_interleaved_08023	HG02451_pat	HG02451#1#JBHDRJ010000039.1	16	no allele model could take it
+HG02451_pat_interleaved_08024	HG02451_pat	HG02451#1#JBHDRJ010000049.1	22	placed: solved from fragments or no assembled telomere
+HG02451_pat_interleaved_08038	HG02451_pat	HG02451#1#JBHDRJ010000055.1	16	placed: solved from fragments or no assembled telomere
+HG02486_mat_interleaved_08048	HG02486_mat	HG02486#2#CM088217.1	29	placed: completely assembled end
+HG02486_mat_interleaved_08049	HG02486_mat	HG02486#2#CM088223.1	23	placed: completely assembled end
+HG02486_pat_interleaved_08089	HG02486_pat	HG02486#1#JAGYVM020000003.1	14	placed: solved from fragments or no assembled telomere
+HG02486_pat_interleaved_08106	HG02486_pat	HG02486#1#JAGYVM020000039.1	31	placed: completely assembled end
+HG02486_pat_interleaved_08117	HG02486_pat	HG02486#1#JAGYVM020000047.1	18	placed: solved from fragments or no assembled telomere
+HG02514_mat_interleaved_08126	HG02514_mat	HG02514#2#CM098746.1	15	placed: completely assembled end
+HG02514_mat_interleaved_08128	HG02514_mat	HG02514#2#CM098751.1	9	placed: completely assembled end
+HG02514_mat_interleaved_08140	HG02514_mat	HG02514#2#JBJKOJ010000006.1	6	L07 recurrent array (not a terminal array)
+HG02514_pat_interleaved_08171	HG02514_pat	HG02514#1#CM098735.1	15	placed: completely assembled end
+HG02514_pat_interleaved_08185	HG02514_pat	HG02514#1#JBJKOI010000009.1	6	placed: solved from fragments or no assembled telomere
+HG02514_pat_interleaved_08200	HG02514_pat	HG02514#1#JBJKOI010000072.1	28	placed: solved from fragments or no assembled telomere
+HG02523_mat_interleaved_08207	HG02523_mat	HG02523#2#CM086936.1	14	placed: completely assembled end
+HG02523_mat_interleaved_08208	HG02523_mat	HG02523#2#CM086942.1	27	placed: completely assembled end
+HG02523_pat_interleaved_08251	HG02523_pat	HG02523#1#JBHDTT010000004.1	8	placed: solved from fragments or no assembled telomere
+HG02523_pat_interleaved_08278	HG02523_pat	HG02523#1#JBHDTT010000060.1	7	placed: solved from fragments or no assembled telomere
+HG02523_pat_interleaved_08289	HG02523_pat	HG02523#1#JBHDTT010000080.1	16	no allele model could take it
+HG02523_pat_interleaved_08290	HG02523_pat	HG02523#1#JBHDTT010000099.1	27	no allele model could take it
+HG02559_mat_interleaved_08291	HG02559_mat	HG02559#2#CM088246.1	33	placed: completely assembled end
+HG02559_mat_interleaved_08297	HG02559_mat	HG02559#2#JAGYVJ020000011.1	35	placed: solved from fragments or no assembled telomere
+HG02559_mat_interleaved_08328	HG02559_mat	HG02559#2#JAGYVJ020000061.1	13	placed: solved from fragments or no assembled telomere
+HG02559_pat_interleaved_08336	HG02559_pat	HG02559#1#CM088233.1	14	placed: completely assembled end
+HG02559_pat_interleaved_08338	HG02559_pat	HG02559#1#CM088237.1	29	placed: completely assembled end
+HG02572_mat_interleaved_08379	HG02572_mat	HG02572#2#CM088171.1	61	placed: completely assembled end
+HG02572_mat_interleaved_08381	HG02572_mat	HG02572#2#CM088177.1	10	placed: completely assembled end
+HG02572_pat_interleaved_08412	HG02572_pat	HG02572#1#CM088153.1	23	placed: completely assembled end
+HG02572_pat_interleaved_08414	HG02572_pat	HG02572#1#CM088159.1	20	placed: completely assembled end
+HG02583_hap1_interleaved_08447	HG02583_hap1	HG02583#1#CM089488.1	34	placed: completely assembled end
+HG02583_hap1_interleaved_08461	HG02583_hap1	HG02583#1#JBHIIU010000003.1	19	placed: solved from fragments or no assembled telomere
+HG02583_hap1_interleaved_08478	HG02583_hap1	HG02583#1#JBHIIU010000067.1	7	placed: solved from fragments or no assembled telomere
+HG02583_hap2_interleaved_08479	HG02583_hap2	HG02583#2#CM089515.1	31	placed: completely assembled end
+HG02583_hap2_interleaved_08489	HG02583_hap2	HG02583#2#JBHIIV010000011.1	21	placed: solved from fragments or no assembled telomere
+HG02583_hap2_interleaved_08509	HG02583_hap2	HG02583#2#JBHIIV010000060.1	13	placed: solved from fragments or no assembled telomere
+HG02602_mat_interleaved_08511	HG02602_mat	HG02602#2#CM099704.1	27	placed: completely assembled end
+HG02602_mat_interleaved_08523	HG02602_mat	HG02602#2#JBJUVL010000005.1	31	placed: solved from fragments or no assembled telomere
+HG02602_mat_interleaved_08544	HG02602_mat	HG02602#2#JBJUVL010000054.1	14	placed: solved from fragments or no assembled telomere
+HG02602_pat_interleaved_08545	HG02602_pat	HG02602#1#CM099685.1	20	placed: completely assembled end
+HG02602_pat_interleaved_08547	HG02602_pat	HG02602#1#CM099690.1	17	placed: completely assembled end
+HG02615_mat_interleaved_08580	HG02615_mat	HG02615#2#CM086692.1	61	placed: completely assembled end
+HG02615_mat_interleaved_08607	HG02615_mat	HG02615#2#JBHDTA010000009.1	16	placed: solved from fragments or no assembled telomere
+HG02615_mat_interleaved_08612	HG02615_mat	HG02615#2#JBHDTA010000024.1	7	placed: solved from fragments or no assembled telomere
+HG02615_pat_interleaved_08620	HG02615_pat	HG02615#1#CM086671.1	17	placed: completely assembled end
+HG02615_pat_interleaved_08622	HG02615_pat	HG02615#1#CM086674.1	11	placed: completely assembled end
+HG02622_mat_interleaved_08657	HG02622_mat	HG02622#2#CM088097.1	18	placed: completely assembled end
+HG02622_mat_interleaved_08688	HG02622_mat	HG02622#2#JAHAON020000046.1	7	placed: solved from fragments or no assembled telomere
+HG02622_mat_interleaved_08690	HG02622_mat	HG02622#2#JAHAON020000057.1	20	placed: solved from fragments or no assembled telomere
+HG02622_pat_interleaved_08703	HG02622_pat	HG02622#1#JAHAOO020000009.1	25	placed: solved from fragments or no assembled telomere
+HG02622_pat_interleaved_08705	HG02622_pat	HG02622#1#JAHAOO020000013.1	21	placed: solved from fragments or no assembled telomere
+HG02622_pat_interleaved_08718	HG02622_pat	HG02622#1#JAHAOO020000028.1	11	no allele model could take it
+HG02622_pat_interleaved_08719	HG02622_pat	HG02622#1#JAHAOO020000043.1	12	no allele model could take it
+HG02622_pat_interleaved_08738	HG02622_pat	HG02622#1#JAHAOO020000082.1	29	no allele model could take it
+HG02630_mat_interleaved_08739	HG02630_mat	HG02630#2#CM091738.1	11	placed: completely assembled end
+HG02630_mat_interleaved_08741	HG02630_mat	HG02630#2#CM091744.1	11	placed: completely assembled end
+HG02630_pat_interleaved_08789	HG02630_pat	HG02630#1#CM091807.1	26	placed: completely assembled end
+HG02630_pat_interleaved_08790	HG02630_pat	HG02630#1#CM091812.1	23	placed: completely assembled end
+HG02647_mat_interleaved_08840	HG02647_mat	HG02647#2#CM086576.1	32	placed: completely assembled end
+HG02647_mat_interleaved_08841	HG02647_mat	HG02647#2#JBHDSQ010000003.1	53	placed: solved from fragments or no assembled telomere
+HG02647_mat_interleaved_08852	HG02647_mat	HG02647#2#JBHDSQ010000018.1	6	placed: solved from fragments or no assembled telomere
+HG02647_pat_interleaved_08877	HG02647_pat	HG02647#1#CM086557.1	34	placed: completely assembled end
+HG02647_pat_interleaved_08879	HG02647_pat	HG02647#1#CM086562.1	41	placed: completely assembled end
+HG02668_mat_interleaved_08911	HG02668_mat	HG02668#2#CM088895.1	30	placed: completely assembled end
+HG02668_mat_interleaved_08913	HG02668_mat	HG02668#2#CM088900.1	23	placed: completely assembled end
+HG02668_mat_interleaved_08914	HG02668_mat	HG02668#2#CM088900.1	5	placed: completely assembled end
+HG02668_pat_interleaved_08932	HG02668_pat	HG02668#1#JBHIIC010000001.1	74	placed: solved from fragments or no assembled telomere
+HG02668_pat_interleaved_08935	HG02668_pat	HG02668#1#JBHIIC010000009.1	37	placed: solved from fragments or no assembled telomere
+HG02668_pat_interleaved_08945	HG02668_pat	HG02668#1#JBHIIC010000045.1	9	no allele model could take it
+HG02668_pat_interleaved_08964	HG02668_pat	HG02668#1#JBHIIC010000099.1	6	no allele model could take it
+HG02698_mat_interleaved_08992	HG02698_mat	HG02698#2#JBHDTM010000031.1	32	placed: solved from fragments or no assembled telomere
+HG02698_mat_interleaved_08996	HG02698_mat	HG02698#2#JBHDTM010000040.1	50	placed: solved from fragments or no assembled telomere
+HG02698_mat_interleaved_09010	HG02698_mat	HG02698#2#JBHDTM010000060.1	17	no allele model could take it
+HG02698_pat_interleaved_09011	HG02698_pat	HG02698#1#CM086829.1	12	placed: completely assembled end
+HG02698_pat_interleaved_09024	HG02698_pat	HG02698#1#JBHDTL010000051.1	37	placed: completely assembled end
+HG02717_mat_interleaved_09053	HG02717_mat	HG02717#2#CM088970.1	26	placed: completely assembled end
+HG02717_mat_interleaved_09056	HG02717_mat	HG02717#2#CM088975.1	42	placed: completely assembled end
+HG02717_pat_interleaved_09087	HG02717_pat	HG02717#1#CM088957.1	18	placed: completely assembled end
+HG02717_pat_interleaved_09089	HG02717_pat	HG02717#1#CM088962.1	78	placed: completely assembled end
+HG02723_mat_interleaved_09122	HG02723_mat	HG02723#2#CM092011.1	22	placed: completely assembled end
+HG02723_mat_interleaved_09124	HG02723_mat	HG02723#2#CM092016.1	33	placed: completely assembled end
+HG02723_mat_interleaved_09148	HG02723_mat	HG02723#2#JAHEOT020000055.1	6	no allele model could take it
+HG02723_pat_interleaved_09149	HG02723_pat	HG02723#1#CM092029.1	89	placed: completely assembled end
+HG02723_pat_interleaved_09150	HG02723_pat	HG02723#1#CM092035.1	12	placed: completely assembled end
+HG02735_mat_interleaved_09183	HG02735_mat	HG02735#2#CM089347.1	18	placed: completely assembled end
+HG02735_mat_interleaved_09185	HG02735_mat	HG02735#2#JBHIIJ010000003.1	36	placed: solved from fragments or no assembled telomere
+HG02735_mat_interleaved_09199	HG02735_mat	HG02735#2#JBHIIJ010000023.1	6	placed: solved from fragments or no assembled telomere
+HG02735_pat_interleaved_09219	HG02735_pat	HG02735#1#CM089329.1	31	placed: completely assembled end
+HG02735_pat_interleaved_09221	HG02735_pat	HG02735#1#CM089334.1	21	placed: completely assembled end
+HG02738_mat_interleaved_09254	HG02738_mat	HG02738#2#CM099931.1	30	placed: completely assembled end
+HG02738_mat_interleaved_09256	HG02738_mat	HG02738#2#CM099934.1	18	placed: completely assembled end
+HG02738_pat_interleaved_09278	HG02738_pat	HG02738#1#CM099923.1	37	placed: completely assembled end
+HG02738_pat_interleaved_09285	HG02738_pat	HG02738#1#JBJXQJ010000015.1	20	placed: solved from fragments or no assembled telomere
+HG02809_mat_interleaved_09321	HG02809_mat	HG02809#2#CM088361.1	14	placed: completely assembled end
+HG02809_mat_interleaved_09322	HG02809_mat	HG02809#2#CM088367.1	9	placed: completely assembled end
+HG02809_pat_interleaved_09363	HG02809_pat	HG02809#1#CM088343.1	14	placed: completely assembled end
+HG02809_pat_interleaved_09364	HG02809_pat	HG02809#1#CM088348.1	50	placed: completely assembled end
+HG02818_mat_interleaved_09405	HG02818_mat	HG02818#2#CM091991.1	34	placed: completely assembled end
+HG02818_mat_interleaved_09406	HG02818_mat	HG02818#2#CM091991.1	30	placed: completely assembled end
+HG02818_mat_interleaved_09407	HG02818_mat	HG02818#2#CM091991.1	5	placed: completely assembled end
+HG02818_mat_interleaved_09408	HG02818_mat	HG02818#2#JAHEOR020000004.1	35	placed: completely assembled end
+HG02818_pat_interleaved_09447	HG02818_pat	HG02818#1#JAHEOS020000010.1	8	placed: solved from fragments or no assembled telomere
+HG02818_pat_interleaved_09461	HG02818_pat	HG02818#1#JAHEOS020000033.1	18	placed: solved from fragments or no assembled telomere
+HG02818_pat_interleaved_09462	HG02818_pat	HG02818#1#JAHEOS020000045.1	54	placed: completely assembled end
+HG02841_mat_interleaved_09482	HG02841_mat	HG02841#2#CM098675.1	45	placed: completely assembled end
+HG02841_mat_interleaved_09499	HG02841_mat	HG02841#2#JBJKOH010000047.1	14	placed: solved from fragments or no assembled telomere
+HG02841_mat_interleaved_09500	HG02841_mat	HG02841#2#JBJKOH010000047.1	29	placed: solved from fragments or no assembled telomere
+HG02841_pat_interleaved_09522	HG02841_pat	HG02841#1#CM098701.1	28	placed: completely assembled end
+HG02841_pat_interleaved_09546	HG02841_pat	HG02841#1#JBJKOG010000046.1	12	placed: solved from fragments or no assembled telomere
+HG02841_pat_interleaved_09553	HG02841_pat	HG02841#1#JBJKOG010000090.1	28	placed: solved from fragments or no assembled telomere
+HG02886_mat_interleaved_09561	HG02886_mat	HG02886#2#CM088125.1	19	placed: completely assembled end
+HG02886_mat_interleaved_09563	HG02886_mat	HG02886#2#CM088131.1	11	placed: completely assembled end
+HG02886_pat_interleaved_09592	HG02886_pat	HG02886#1#CM088084.1	17	placed: completely assembled end
+HG02886_pat_interleaved_09593	HG02886_pat	HG02886#1#CM088084.1	10	placed: completely assembled end
+HG02886_pat_interleaved_09614	HG02886_pat	HG02886#1#JAHAOU020000032.1	9	placed: solved from fragments or no assembled telomere
+HG02886_pat_interleaved_09616	HG02886_pat	HG02886#1#JAHAOU020000058.1	34	placed: solved from fragments or no assembled telomere
+HG02922_hap1_interleaved_09629	HG02922_hap1	HG02922#1#CM087002.1	23	placed: completely assembled end
+HG02922_hap1_interleaved_09639	HG02922_hap1	HG02922#1#JBHDVO010000002.1	57	placed: solved from fragments or no assembled telomere
+HG02922_hap1_interleaved_09659	HG02922_hap1	HG02922#1#JBHDVO010000022.1	17	placed: solved from fragments or no assembled telomere
+HG02922_hap2_interleaved_09678	HG02922_hap2	HG02922#2#CM087011.1	47	placed: completely assembled end
+HG02922_hap2_interleaved_09700	HG02922_hap2	HG02922#2#JBHDVP010000034.1	21	placed: solved from fragments or no assembled telomere
+HG02922_hap2_interleaved_09714	HG02922_hap2	HG02922#2#JBHDVP010000055.1	20	placed: solved from fragments or no assembled telomere
+HG02965_hap1_interleaved_09717	HG02965_hap1	HG02965#1#CM087344.1	32	placed: completely assembled end
+HG02965_hap1_interleaved_09719	HG02965_hap1	HG02965#1#CM087350.1	44	placed: completely assembled end
+HG02965_hap2_interleaved_09752	HG02965_hap2	HG02965#2#CM087387.1	22	placed: completely assembled end
+HG02965_hap2_interleaved_09773	HG02965_hap2	HG02965#2#JBHDWR010000005.1	27	placed: solved from fragments or no assembled telomere
+HG02965_hap2_interleaved_09792	HG02965_hap2	HG02965#2#JBHDWR010000069.1	16	no allele model could take it
+HG02976_hap1_interleaved_09823	HG02976_hap1	HG02976#1#JBHDVW010000034.1	17	no allele model could take it
+HG02976_hap1_interleaved_09824	HG02976_hap1	HG02976#1#JBHDVW010000047.1	11	placed: solved from fragments or no assembled telomere
+HG02976_hap1_interleaved_09830	HG02976_hap1	HG02976#1#JBHDVW010000055.1	8	placed: solved from fragments or no assembled telomere
+HG02976_hap2_interleaved_09840	HG02976_hap2	HG02976#2#CM087126.1	19	placed: completely assembled end
+HG02976_hap2_interleaved_09851	HG02976_hap2	HG02976#2#JBHDVX010000031.1	9	no allele model could take it
+HG02976_hap2_interleaved_09859	HG02976_hap2	HG02976#2#JBHDVX010000054.1	8	placed: solved from fragments or no assembled telomere
+HG02976_hap2_interleaved_09870	HG02976_hap2	HG02976#2#JBHDVX010000078.1	28	placed: solved from fragments or no assembled telomere
+HG02976_hap2_interleaved_09871	HG02976_hap2	HG02976#2#JBHDVX010000082.1	27	no allele model could take it
+HG02984_mat_interleaved_09873	HG02984_mat	HG02984#2#CM098808.1	22	placed: completely assembled end
+HG02984_mat_interleaved_09901	HG02984_mat	HG02984#2#JBJKON010000007.1	22	placed: solved from fragments or no assembled telomere
+HG02984_mat_interleaved_09902	HG02984_mat	HG02984#2#JBJKON010000007.1	58	placed: solved from fragments or no assembled telomere
+HG02984_pat_interleaved_09927	HG02984_pat	HG02984#1#CM098794.1	26	placed: solved from fragments or no assembled telomere
+HG02984_pat_interleaved_09939	HG02984_pat	HG02984#1#JBJKOM010000033.1	8	placed: solved from fragments or no assembled telomere
+HG02984_pat_interleaved_09942	HG02984_pat	HG02984#1#JBJKOM010000043.1	52	placed: solved from fragments or no assembled telomere
+HG02984_pat_interleaved_09949	HG02984_pat	HG02984#1#JBJKOM010000054.1	6	placed: solved from fragments or no assembled telomere
+HG03017_mat_interleaved_09956	HG03017_mat	HG03017#2#CM088926.1	26	placed: completely assembled end
+HG03017_mat_interleaved_09957	HG03017_mat	HG03017#2#CM088932.1	43	placed: completely assembled end
+HG03017_pat_interleaved_09985	HG03017_pat	HG03017#1#CM088910.1	50	placed: completely assembled end
+HG03017_pat_interleaved_09986	HG03017_pat	HG03017#1#CM088915.1	7	placed: completely assembled end
+HG03041_mat_interleaved_10018	HG03041_mat	HG03041#2#CM088730.1	9	placed: solved from fragments or no assembled telomere
+HG03041_mat_interleaved_10039	HG03041_mat	HG03041#2#JBHIHR010000011.1	8	placed: solved from fragments or no assembled telomere
+HG03041_mat_interleaved_10058	HG03041_mat	HG03041#2#JBHIHR010000058.1	28	placed: solved from fragments or no assembled telomere
+HG03041_pat_interleaved_10067	HG03041_pat	HG03041#1#CM088713.1	17	placed: completely assembled end
+HG03041_pat_interleaved_10069	HG03041_pat	HG03041#1#CM088718.1	18	placed: completely assembled end
+HG03050_mat_interleaved_10113	HG03050_mat	HG03050#2#CM098781.1	66	placed: completely assembled end
+HG03050_mat_interleaved_10117	HG03050_mat	HG03050#2#JBJKOL010000007.1	16	placed: solved from fragments or no assembled telomere
+HG03050_mat_interleaved_10134	HG03050_mat	HG03050#2#JBJKOL010000061.1	19	placed: solved from fragments or no assembled telomere
+HG03050_pat_interleaved_10142	HG03050_pat	HG03050#1#CM098761.1	74	placed: completely assembled end
+HG03050_pat_interleaved_10146	HG03050_pat	HG03050#1#CM098767.1	21	placed: completely assembled end
+HG03098_mat_interleaved_10168	HG03098_mat	HG03098#2#CM092217.1	45	placed: completely assembled end
+HG03098_mat_interleaved_10195	HG03098_mat	HG03098#2#JAHEPL020000057.1	30	placed: solved from fragments or no assembled telomere
+HG03098_mat_interleaved_10202	HG03098_mat	HG03098#2#JAHEPL020000079.1	22	placed: solved from fragments or no assembled telomere
+HG03098_pat_interleaved_10203	HG03098_pat	HG03098#1#CM092229.1	20	placed: completely assembled end
+HG03098_pat_interleaved_10205	HG03098_pat	HG03098#1#CM092235.1	17	placed: completely assembled end
+HG03098_pat_interleaved_10244	HG03098_pat	HG03098#1#JAHEPM020000102.1	15	no allele model could take it
+HG03130_hap1_interleaved_10253	HG03130_hap1	HG03130#1#CM087254.1	21	placed: completely assembled end
+HG03130_hap1_interleaved_10255	HG03130_hap1	HG03130#1#CM087259.1	27	placed: completely assembled end
+HG03130_hap2_interleaved_10310	HG03130_hap2	HG03130#2#CM087268.1	105	placed: completely assembled end
+HG03130_hap2_interleaved_10312	HG03130_hap2	HG03130#2#CM087273.1	46	placed: completely assembled end
+HG03139_hap1_interleaved_10331	HG03139_hap1	HG03139#1#CM091853.1	47	placed: completely assembled end
+HG03139_hap1_interleaved_10353	HG03139_hap1	HG03139#1#JBIEBX010000007.1	15	placed: solved from fragments or no assembled telomere
+HG03139_hap1_interleaved_10372	HG03139_hap1	HG03139#1#JBIEBX010000060.1	5	placed: solved from fragments or no assembled telomere
+HG03139_hap2_interleaved_10373	HG03139_hap2	HG03139#2#CM091838.1	10	placed: completely assembled end
+HG03139_hap2_interleaved_10374	HG03139_hap2	HG03139#2#CM091841.1	32	placed: completely assembled end
+HG03195_hap1_interleaved_10433	HG03195_hap1	HG03195#1#JBHDVU010000010.1	7	placed: solved from fragments or no assembled telomere
+HG03195_hap1_interleaved_10434	HG03195_hap1	HG03195#1#JBHDVU010000031.1	10	placed: solved from fragments or no assembled telomere
+HG03195_hap1_interleaved_10435	HG03195_hap1	HG03195#1#JBHDVU010000044.1	28	placed: completely assembled end
+HG03195_hap2_interleaved_10467	HG03195_hap2	HG03195#2#JBHDVV010000004.1	73	placed: completely assembled end
+HG03195_hap2_interleaved_10468	HG03195_hap2	HG03195#2#JBHDVV010000005.1	6	placed: solved from fragments or no assembled telomere
+HG03195_hap2_interleaved_10470	HG03195_hap2	HG03195#2#JBHDVV010000040.1	28	placed: solved from fragments or no assembled telomere
+HG03195_hap2_interleaved_10484	HG03195_hap2	HG03195#2#JBHDVV010000061.1	24	placed: solved from fragments or no assembled telomere
+HG03209_hap1_interleaved_10485	HG03209_hap1	HG03209#1#CM087211.1	36	placed: completely assembled end
+HG03209_hap1_interleaved_10486	HG03209_hap1	HG03209#1#CM087217.1	27	placed: completely assembled end
+HG03209_hap2_interleaved_10530	HG03209_hap2	HG03209#2#CM087229.1	18	placed: completely assembled end
+HG03209_hap2_interleaved_10547	HG03209_hap2	HG03209#2#JBHDWH010000032.1	27	placed: solved from fragments or no assembled telomere
+HG03209_hap2_interleaved_10557	HG03209_hap2	HG03209#2#JBHDWH010000044.1	20	placed: solved from fragments or no assembled telomere
+HG03225_hap1_interleaved_10578	HG03225_hap1	HG03225#1#CM089299.1	19	placed: completely assembled end
+HG03225_hap1_interleaved_10592	HG03225_hap1	HG03225#1#JBHIIG010000049.1	17	placed: completely assembled end
+HG03225_hap2_interleaved_10612	HG03225_hap2	HG03225#2#CM089321.1	7	placed: completely assembled end
+HG03225_hap2_interleaved_10613	HG03225_hap2	HG03225#2#JBHIIH010000004.1	20	placed: solved from fragments or no assembled telomere
+HG03225_hap2_interleaved_10642	HG03225_hap2	HG03225#2#JBHIIH010000076.1	31	placed: solved from fragments or no assembled telomere
+HG03239_mat_interleaved_10644	HG03239_mat	HG03239#2#CM088765.1	15	placed: completely assembled end
+HG03239_mat_interleaved_10657	HG03239_mat	HG03239#2#JBHIHT010000009.1	15	placed: solved from fragments or no assembled telomere
+HG03239_mat_interleaved_10658	HG03239_mat	HG03239#2#JBHIHT010000025.1	7	placed: solved from fragments or no assembled telomere
+HG03239_pat_interleaved_10682	HG03239_pat	HG03239#1#CM088746.1	19	placed: completely assembled end
+HG03239_pat_interleaved_10684	HG03239_pat	HG03239#1#CM088751.1	35	placed: completely assembled end
+HG03270_hap1_interleaved_10711	HG03270_hap1	HG03270#1#CM089904.1	12	placed: completely assembled end
+HG03270_hap1_interleaved_10712	HG03270_hap1	HG03270#1#JBHIKC010000007.1	26	placed: solved from fragments or no assembled telomere
+HG03270_hap1_interleaved_10724	HG03270_hap1	HG03270#1#JBHIKC010000039.1	6	placed: solved from fragments or no assembled telomere
+HG03270_hap2_interleaved_10756	HG03270_hap2	HG03270#2#CM089916.1	10	placed: completely assembled end
+HG03270_hap2_interleaved_10762	HG03270_hap2	HG03270#2#JBHIKD010000002.1	13	placed: solved from fragments or no assembled telomere
+HG03270_hap2_interleaved_10786	HG03270_hap2	HG03270#2#JBHIKD010000037.1	9	placed: solved from fragments or no assembled telomere
+HG03270_hap2_interleaved_10790	HG03270_hap2	HG03270#2#JBHIKD010000069.1	28	placed: solved from fragments or no assembled telomere
+HG03270_hap2_interleaved_10791	HG03270_hap2	HG03270#2#JBHIKD010000071.1	17	placed: solved from fragments or no assembled telomere
+HG03369_hap1_interleaved_10799	HG03369_hap1	HG03369#1#CM094387.1	33	placed: completely assembled end
+HG03369_hap1_interleaved_10824	HG03369_hap1	HG03369#1#JBIREB010000047.1	16	placed: completely assembled end
+HG03369_hap1_interleaved_10825	HG03369_hap1	HG03369#1#JBIREB010000047.1	9	placed: completely assembled end
+HG03369_hap2_interleaved_10834	HG03369_hap2	HG03369#2#CM094363.1	30	placed: completely assembled end
+HG03369_hap2_interleaved_10856	HG03369_hap2	HG03369#2#JBIREC010000038.1	26	placed: completely assembled end
+HG03453_mat_interleaved_10866	HG03453_mat	HG03453#2#CM088039.1	57	placed: completely assembled end
+HG03453_mat_interleaved_10883	HG03453_mat	HG03453#2#JAGYVV020000028.1	16	placed: solved from fragments or no assembled telomere
+HG03453_mat_interleaved_10895	HG03453_mat	HG03453#2#JAGYVV020000074.1	20	placed: solved from fragments or no assembled telomere
+HG03453_pat_interleaved_10909	HG03453_pat	HG03453#1#CM088011.1	36	placed: completely assembled end
+HG03453_pat_interleaved_10910	HG03453_pat	HG03453#1#CM088015.1	35	placed: solved from fragments or no assembled telomere
+HG03470_hap1_interleaved_10938	HG03470_hap1	HG03470#1#CM091820.1	9	placed: completely assembled end
+HG03470_hap1_interleaved_10940	HG03470_hap1	HG03470#1#CM091826.1	32	placed: completely assembled end
+HG03470_hap2_interleaved_10979	HG03470_hap2	HG03470#2#CM091868.1	35	placed: completely assembled end
+HG03470_hap2_interleaved_10980	HG03470_hap2	HG03470#2#CM091874.1	7	placed: completely assembled end
+HG03470_hap2_interleaved_10981	HG03470_hap2	HG03470#2#CM091874.1	35	placed: completely assembled end
+HG03471_hap1_interleaved_11012	HG03471_hap1	HG03471#1#CM087521.1	37	placed: completely assembled end
+HG03471_hap1_interleaved_11013	HG03471_hap1	HG03471#1#CM087526.1	22	placed: completely assembled end
+HG03471_hap2_interleaved_11060	HG03471_hap2	HG03471#2#CM087544.1	32	placed: completely assembled end
+HG03471_hap2_interleaved_11061	HG03471_hap2	HG03471#2#CM087549.1	30	placed: completely assembled end
+HG03486_mat_interleaved_11088	HG03486_mat	HG03486#2#CM091958.1	24	placed: completely assembled end
+HG03486_mat_interleaved_11089	HG03486_mat	HG03486#2#CM091964.1	27	placed: completely assembled end
+HG03486_pat_interleaved_11141	HG03486_pat	HG03486#1#CM091972.1	23	placed: completely assembled end
+HG03486_pat_interleaved_11143	HG03486_pat	HG03486#1#CM091978.1	14	placed: completely assembled end
+HG03516_mat_interleaved_11193	HG03516_mat	HG03516#2#JAGYYT020000017.1	10	placed: solved from fragments or no assembled telomere
+HG03516_mat_interleaved_11194	HG03516_mat	HG03516#2#JAGYYT020000034.1	39	placed: solved from fragments or no assembled telomere
+HG03516_mat_interleaved_11196	HG03516_mat	HG03516#2#JAGYYT020000035.1	78	placed: completely assembled end
+HG03516_pat_interleaved_11209	HG03516_pat	HG03516#1#CM089204.1	8	placed: completely assembled end
+HG03516_pat_interleaved_11210	HG03516_pat	HG03516#1#CM089209.1	34	placed: completely assembled end
+HG03521_hap1_interleaved_11249	HG03521_hap1	HG03521#1#CM094413.1	11	placed: completely assembled end
+HG03521_hap1_interleaved_11250	HG03521_hap1	HG03521#1#CM094417.1	30	placed: completely assembled end
+HG03521_hap2_interleaved_11277	HG03521_hap2	HG03521#2#CM094435.1	41	placed: completely assembled end
+HG03521_hap2_interleaved_11284	HG03521_hap2	HG03521#2#JBIREG010000007.1	11	placed: solved from fragments or no assembled telomere
+HG03521_hap2_interleaved_11286	HG03521_hap2	HG03521#2#JBIREG010000034.1	20	placed: solved from fragments or no assembled telomere
+HG03540_mat_interleaved_11313	HG03540_mat	HG03540#2#CM088061.1	19	placed: completely assembled end
+HG03540_mat_interleaved_11327	HG03540_mat	HG03540#2#JAGYVX020000010.1	35	placed: solved from fragments or no assembled telomere
+HG03540_mat_interleaved_11341	HG03540_mat	HG03540#2#JAGYVX020000049.1	15	placed: solved from fragments or no assembled telomere
+HG03540_pat_interleaved_11362	HG03540_pat	HG03540#1#CM088048.1	11	placed: completely assembled end
+HG03540_pat_interleaved_11364	HG03540_pat	HG03540#1#CM088053.1	50	placed: completely assembled end
+HG03579_mat_interleaved_11400	HG03579_mat	HG03579#2#CM089286.1	51	placed: completely assembled end
+HG03579_mat_interleaved_11402	HG03579_mat	HG03579#2#CM089292.1	40	placed: completely assembled end
+HG03579_pat_interleaved_11450	HG03579_pat	HG03579#1#CM088943.1	17	placed: completely assembled end
+HG03579_pat_interleaved_11451	HG03579_pat	HG03579#1#CM088949.1	26	placed: completely assembled end
+HG03583_hap1_interleaved_11483	HG03583_hap1	HG03583#1#JBHIKA010000010.1	21	placed: solved from fragments or no assembled telomere
+HG03583_hap1_interleaved_11484	HG03583_hap1	HG03583#1#JBHIKA010000017.1	14	no allele model could take it
+HG03583_hap1_interleaved_11496	HG03583_hap1	HG03583#1#JBHIKA010000042.1	11	no allele model could take it
+HG03583_hap1_interleaved_11497	HG03583_hap1	HG03583#1#JBHIKA010000043.1	10	no allele model could take it
+HG03583_hap1_interleaved_11506	HG03583_hap1	HG03583#1#JBHIKA010000081.1	9	no allele model could take it
+HG03583_hap1_interleaved_11507	HG03583_hap1	HG03583#1#JBHIKA010000083.1	17	no allele model could take it
+HG03583_hap2_interleaved_11509	HG03583_hap2	HG03583#2#JBHIKB010000003.1	10	placed: solved from fragments or no assembled telomere
+HG03583_hap2_interleaved_11530	HG03583_hap2	HG03583#2#JBHIKB010000031.1	45	no allele model could take it
+HG03583_hap2_interleaved_11531	HG03583_hap2	HG03583#2#JBHIKB010000044.1	23	placed: solved from fragments or no assembled telomere
+HG03654_mat_interleaved_11537	HG03654_mat	HG03654#2#CM086855.1	21	placed: completely assembled end
+HG03654_mat_interleaved_11539	HG03654_mat	HG03654#2#CM086859.1	13	placed: completely assembled end
+HG03654_pat_interleaved_11571	HG03654_pat	HG03654#1#CM086839.1	13	placed: completely assembled end
+HG03654_pat_interleaved_11573	HG03654_pat	HG03654#1#JBHDTN010000005.1	17	placed: solved from fragments or no assembled telomere
+HG03654_pat_interleaved_11587	HG03654_pat	HG03654#1#JBHDTN010000033.1	20	placed: solved from fragments or no assembled telomere
+HG03654_pat_interleaved_11588	HG03654_pat	HG03654#1#JBHDTN010000041.1	25	no allele model could take it
+HG03654_pat_interleaved_11612	HG03654_pat	HG03654#1#JBHDTN010000075.1	26	no allele model could take it
+HG03669_mat_interleaved_11621	HG03669_mat	HG03669#2#CM086747.1	24	placed: completely assembled end
+HG03669_mat_interleaved_11625	HG03669_mat	HG03669#2#JBHDTE010000006.1	17	placed: solved from fragments or no assembled telomere
+HG03669_mat_interleaved_11634	HG03669_mat	HG03669#2#JBHDTE010000038.1	17	placed: solved from fragments or no assembled telomere
+HG03669_pat_interleaved_11657	HG03669_pat	HG03669#1#CM086732.1	30	placed: completely assembled end
+HG03669_pat_interleaved_11659	HG03669_pat	HG03669#1#CM086736.1	22	placed: completely assembled end
+HG03688_mat_interleaved_11713	HG03688_mat	HG03688#2#JBHDTK010000052.1	31	placed: solved from fragments or no assembled telomere
+HG03688_mat_interleaved_11716	HG03688_mat	HG03688#2#JBHDTK010000060.1	15	placed: completely assembled end
+HG03688_pat_interleaved_11733	HG03688_pat	HG03688#1#CM086806.1	31	placed: completely assembled end
+HG03688_pat_interleaved_11752	HG03688_pat	HG03688#1#JBHDTJ010000062.1	31	placed: completely assembled end
+HG03688_pat_interleaved_11760	HG03688_pat	HG03688#1#JBHDTJ010000082.1	18	no allele model could take it
+HG03704_mat_interleaved_11762	HG03704_mat	HG03704#2#CM086193.1	25	placed: completely assembled end
+HG03704_pat_interleaved_11811	HG03704_pat	HG03704#1#CM086215.1	26	placed: completely assembled end
+HG03704_pat_interleaved_11819	HG03704_pat	HG03704#1#JBHDRL010000006.1	39	placed: completely assembled end
+HG03710_mat_interleaved_11851	HG03710_mat	HG03710#2#CM086881.1	22	placed: completely assembled end
+HG03710_mat_interleaved_11877	HG03710_mat	HG03710#2#JBHDTQ010000042.1	19	placed: completely assembled end
+HG03710_pat_interleaved_11889	HG03710_pat	HG03710#1#CM086867.1	40	placed: completely assembled end
+HG03710_pat_interleaved_11909	HG03710_pat	HG03710#1#JBHDTP010000013.1	17	placed: completely assembled end
+HG03742_hap1_interleaved_11925	HG03742_hap1	HG03742#1#CM087626.1	60	placed: completely assembled end
+HG03742_hap1_interleaved_11927	HG03742_hap1	HG03742#1#CM087632.1	11	placed: completely assembled end
+HG03742_hap2_interleaved_11954	HG03742_hap2	HG03742#2#CM087643.1	19	placed: completely assembled end
+HG03742_hap2_interleaved_11956	HG03742_hap2	HG03742#2#CM087647.1	26	placed: completely assembled end
+HG03784_hap1_interleaved_12012	HG03784_hap1	HG03784#1#CM094178.1	16	placed: completely assembled end
+HG03784_hap1_interleaved_12036	HG03784_hap1	HG03784#1#JBIRDL010000055.1	38	placed: completely assembled end
+HG03784_hap2_interleaved_12048	HG03784_hap2	HG03784#2#CM094205.1	41	placed: completely assembled end
+HG03784_hap2_interleaved_12051	HG03784_hap2	HG03784#2#JBIRDM010000005.1	11	placed: solved from fragments or no assembled telomere
+HG03784_hap2_interleaved_12068	HG03784_hap2	HG03784#2#JBIRDM010000035.1	27	placed: solved from fragments or no assembled telomere
+HG03804_mat_interleaved_12077	HG03804_mat	HG03804#2#CM088378.1	41	placed: completely assembled end
+HG03804_mat_interleaved_12079	HG03804_mat	HG03804#2#CM088383.1	27	placed: completely assembled end
+HG03804_pat_interleaved_12118	HG03804_pat	HG03804#1#CM088329.1	14	placed: completely assembled end
+HG03804_pat_interleaved_12132	HG03804_pat	HG03804#1#JBHIGQ010000047.1	15	placed: solved from fragments or no assembled telomere
+HG03804_pat_interleaved_12148	HG03804_pat	HG03804#1#JBHIGQ010000074.1	11	placed: solved from fragments or no assembled telomere
+HG03816_mat_interleaved_12150	HG03816_mat	HG03816#2#CM100046.1	30	placed: completely assembled end
+HG03816_mat_interleaved_12162	HG03816_mat	HG03816#2#JBJXWG010000016.1	40	placed: completely assembled end
+HG03816_pat_interleaved_12179	HG03816_pat	HG03816#1#CM100031.1	48	placed: completely assembled end
+HG03816_pat_interleaved_12185	HG03816_pat	HG03816#1#JBJXWF010000011.1	9	placed: solved from fragments or no assembled telomere
+HG03816_pat_interleaved_12193	HG03816_pat	HG03816#1#JBJXWF010000032.1	9	placed: solved from fragments or no assembled telomere
+HG03831_mat_interleaved_12212	HG03831_mat	HG03831#2#CM086546.1	21	placed: completely assembled end
+HG03831_mat_interleaved_12227	HG03831_mat	HG03831#2#JBHDSO010000010.1	6	L07 recurrent array (not a terminal array)
+HG03831_mat_interleaved_12232	HG03831_mat	HG03831#2#JBHDSO010000039.1	15	placed: solved from fragments or no assembled telomere
+HG03831_mat_interleaved_12246	HG03831_mat	HG03831#2#JBHDSO010000053.1	38	placed: solved from fragments or no assembled telomere
+HG03831_pat_interleaved_12265	HG03831_pat	HG03831#1#CM086525.1	28	placed: completely assembled end
+HG03831_pat_interleaved_12267	HG03831_pat	HG03831#1#CM086529.1	28	placed: completely assembled end
+HG03834_mat_interleaved_12307	HG03834_mat	HG03834#2#CM085811.1	44	placed: completely assembled end
+HG03834_mat_interleaved_12319	HG03834_mat	HG03834#2#JBHDUX010000011.1	7	placed: solved from fragments or no assembled telomere
+HG03834_mat_interleaved_12341	HG03834_mat	HG03834#2#JBHDUX010000068.1	12	placed: solved from fragments or no assembled telomere
+HG03834_pat_interleaved_12349	HG03834_pat	HG03834#1#CM085795.1	24	placed: completely assembled end
+HG03834_pat_interleaved_12350	HG03834_pat	HG03834#1#CM085800.1	22	placed: completely assembled end
+HG03874_hap1_interleaved_12379	HG03874_hap1	HG03874#1#CM089430.1	14	placed: completely assembled end
+HG03874_hap1_interleaved_12380	HG03874_hap1	HG03874#1#CM089436.1	8	placed: completely assembled end
+HG03874_hap2_interleaved_12412	HG03874_hap2	HG03874#2#CM089473.1	19	placed: completely assembled end
+HG03874_hap2_interleaved_12414	HG03874_hap2	HG03874#2#CM089478.1	14	placed: completely assembled end
+HG03927_mat_interleaved_12435	HG03927_mat	HG03927#2#CM086657.1	34	placed: completely assembled end
+HG03927_mat_interleaved_12437	HG03927_mat	HG03927#2#CM086663.1	6	placed: completely assembled end
+HG03927_pat_interleaved_12490	HG03927_pat	HG03927#1#CM086635.1	29	placed: completely assembled end
+HG03927_pat_interleaved_12491	HG03927_pat	HG03927#1#CM086638.1	10	placed: completely assembled end
+HG03942_mat_interleaved_12517	HG03942_mat	HG03942#2#CM088402.1	35	placed: completely assembled end
+HG03942_mat_interleaved_12519	HG03942_mat	HG03942#2#CM088407.1	20	placed: completely assembled end
+HG03942_pat_interleaved_12556	HG03942_pat	HG03942#1#CM088391.1	45	placed: completely assembled end
+HG03942_pat_interleaved_12557	HG03942_pat	HG03942#1#CM088391.1	28	placed: completely assembled end
+HG03942_pat_interleaved_12562	HG03942_pat	HG03942#1#JBHIGS010000002.1	9	placed: solved from fragments or no assembled telomere
+HG03942_pat_interleaved_12591	HG03942_pat	HG03942#1#JBHIGS010000066.1	7	placed: solved from fragments or no assembled telomere
+HG04115_mat_interleaved_12614	HG04115_mat	HG04115#2#JBHDTG010000001.1	38	placed: solved from fragments or no assembled telomere
+HG04115_mat_interleaved_12626	HG04115_mat	HG04115#2#JBHDTG010000046.1	33	placed: completely assembled end
+HG04115_pat_interleaved_12639	HG04115_pat	HG04115#1#CM086757.1	25	placed: completely assembled end
+HG04115_pat_interleaved_12677	HG04115_pat	HG04115#1#JBHDTF010000071.1	21	placed: completely assembled end
+HG04157_mat_interleaved_12690	HG04157_mat	HG04157#2#JBHIGV010000004.1	15	placed: solved from fragments or no assembled telomere
+HG04157_mat_interleaved_12707	HG04157_mat	HG04157#2#JBHIGV010000044.1	16	placed: solved from fragments or no assembled telomere
+HG04157_mat_interleaved_12719	HG04157_mat	HG04157#2#JBHIGV010000076.1	16	no allele model could take it
+HG04157_mat_interleaved_12720	HG04157_mat	HG04157#2#JBHIGV010000096.1	9	no allele model could take it
+HG04157_pat_interleaved_12730	HG04157_pat	HG04157#1#CM088417.1	27	placed: completely assembled end
+HG04157_pat_interleaved_12747	HG04157_pat	HG04157#1#JBHIGU010000016.1	17	placed: solved from fragments or no assembled telomere
+HG04157_pat_interleaved_12755	HG04157_pat	HG04157#1#JBHIGU010000032.1	36	placed: solved from fragments or no assembled telomere
+HG04157_pat_interleaved_12760	HG04157_pat	HG04157#1#JBHIGU010000098.1	8	placed: solved from fragments or no assembled telomere
+HG04160_mat_interleaved_12769	HG04160_mat	HG04160#2#CM088447.1	62	placed: completely assembled end
+HG04160_mat_interleaved_12771	HG04160_mat	HG04160#2#CM088451.1	17	placed: completely assembled end
+HG04160_pat_interleaved_12800	HG04160_pat	HG04160#1#CM088425.1	62	placed: completely assembled end
+HG04160_pat_interleaved_12802	HG04160_pat	HG04160#1#CM088430.1	9	placed: completely assembled end
+HG04184_mat_interleaved_12842	HG04184_mat	HG04184#2#JBHDSI010000001.1	5	placed: solved from fragments or no assembled telomere
+HG04184_mat_interleaved_12844	HG04184_mat	HG04184#2#JBHDSI010000004.1	21	placed: completely assembled end
+HG04184_mat_interleaved_12877	HG04184_mat	HG04184#2#JBHDSI010000065.1	26	placed: solved from fragments or no assembled telomere
+HG04184_pat_interleaved_12884	HG04184_pat	HG04184#1#CM086463.1	17	placed: completely assembled end
+HG04184_pat_interleaved_12897	HG04184_pat	HG04184#1#JBHDSH010000048.1	9	placed: completely assembled end
+HG04187_mat_interleaved_12909	HG04187_mat	HG04187#2#CM099754.1	28	placed: completely assembled end
+HG04187_mat_interleaved_12911	HG04187_mat	HG04187#2#CM099760.1	32	placed: completely assembled end
+HG04187_pat_interleaved_12950	HG04187_pat	HG04187#1#CM099746.1	39	placed: completely assembled end
+HG04187_pat_interleaved_12977	HG04187_pat	HG04187#1#JBJUVO010000076.1	48	placed: completely assembled end
+HG04199_mat_interleaved_12985	HG04199_mat	HG04199#2#CM086793.1	21	placed: completely assembled end
+HG04199_mat_interleaved_12986	HG04199_mat	HG04199#2#JBHDTI010000002.1	15	placed: solved from fragments or no assembled telomere
+HG04199_mat_interleaved_12994	HG04199_mat	HG04199#2#JBHDTI010000037.1	16	placed: solved from fragments or no assembled telomere
+HG04199_pat_interleaved_13015	HG04199_pat	HG04199#1#CM086778.1	24	placed: completely assembled end
+HG04199_pat_interleaved_13044	HG04199_pat	HG04199#1#JBHDTH010000051.1	28	placed: solved from fragments or no assembled telomere
+HG04199_pat_interleaved_13050	HG04199_pat	HG04199#1#JBHDTH010000072.1	19	placed: solved from fragments or no assembled telomere
+HG04204_mat_interleaved_13052	HG04204_mat	HG04204#2#CM088472.1	35	placed: completely assembled end
+HG04204_mat_interleaved_13066	HG04204_mat	HG04204#2#JBHIGZ010000010.1	49	placed: completely assembled end
+HG04204_pat_interleaved_13097	HG04204_pat	HG04204#1#JBHIGY010000004.1	14	placed: completely assembled end
+HG04204_pat_interleaved_13102	HG04204_pat	HG04204#1#JBHIGY010000010.1	9	placed: solved from fragments or no assembled telomere
+HG04204_pat_interleaved_13110	HG04204_pat	HG04204#1#JBHIGY010000053.1	9	placed: solved from fragments or no assembled telomere
+HG04228_mat_interleaved_13142	HG04228_mat	HG04228#2#CM088512.1	35	placed: completely assembled end
+HG04228_mat_interleaved_13157	HG04228_mat	HG04228#2#JBHIHB010000005.1	20	placed: completely assembled end
+HG04228_pat_interleaved_13183	HG04228_pat	HG04228#1#CM088484.1	14	placed: completely assembled end
+HG04228_pat_interleaved_13196	HG04228_pat	HG04228#1#JBHIHA010000054.1	15	placed: completely assembled end
+HG06807_mat_interleaved_13213	HG06807_mat	HG06807#2#CM101432.1	21	placed: completely assembled end
+HG06807_mat_interleaved_13214	HG06807_mat	HG06807#2#CM101432.1	9	placed: completely assembled end
+HG06807_mat_interleaved_13216	HG06807_mat	HG06807#2#CM101438.1	13	placed: completely assembled end
+HG06807_pat_interleaved_13254	HG06807_pat	HG06807#1#CM101398.1	33	placed: completely assembled end
+HG06807_pat_interleaved_13256	HG06807_pat	HG06807#1#CM101404.1	21	placed: completely assembled end
+NA18505_hap1_interleaved_13280	NA18505_hap1	NA18505#1#CM089859.1	15	placed: completely assembled end
+NA18505_hap1_interleaved_13293	NA18505_hap1	NA18505#1#JBHIJY010000028.1	19	placed: solved from fragments or no assembled telomere
+NA18505_hap1_interleaved_13306	NA18505_hap1	NA18505#1#JBHIJY010000045.1	38	placed: solved from fragments or no assembled telomere
+NA18505_hap2_interleaved_13317	NA18505_hap2	NA18505#2#CM089869.1	10	placed: completely assembled end
+NA18505_hap2_interleaved_13346	NA18505_hap2	NA18505#2#JBHIJZ010000034.1	5	no allele model could take it
+NA18505_hap2_interleaved_13347	NA18505_hap2	NA18505#2#JBHIJZ010000036.1	7	placed: solved from fragments or no assembled telomere
+NA18505_hap2_interleaved_13356	NA18505_hap2	NA18505#2#JBHIJZ010000058.1	6	placed: solved from fragments or no assembled telomere
+NA18508_hap1_interleaved_13357	NA18508_hap1	NA18508#1#CM089648.1	9	placed: completely assembled end
+NA18508_hap1_interleaved_13376	NA18508_hap1	NA18508#1#JBHIJG010000039.1	18	no allele model could take it
+NA18508_hap1_interleaved_13392	NA18508_hap1	NA18508#1#JBHIJG010000054.1	10	placed: solved from fragments or no assembled telomere
+NA18508_hap2_interleaved_13395	NA18508_hap2	NA18508#2#JBHIJH010000004.1	31	placed: solved from fragments or no assembled telomere
+NA18508_hap2_interleaved_13417	NA18508_hap2	NA18508#2#JBHIJH010000031.1	32	placed: completely assembled end
+NA18522_hap1_interleaved_13438	NA18522_hap1	NA18522#1#CM087174.1	70	placed: completely assembled end
+NA18522_hap1_interleaved_13445	NA18522_hap1	NA18522#1#JBHDWC010000008.1	24	placed: solved from fragments or no assembled telomere
+NA18522_hap2_interleaved_13485	NA18522_hap2	NA18522#2#CM087189.1	29	placed: completely assembled end
+NA18522_hap2_interleaved_13486	NA18522_hap2	NA18522#2#CM087194.1	20	placed: completely assembled end
+NA18522_hap2_interleaved_13487	NA18522_hap2	NA18522#2#CM087194.1	5	placed: completely assembled end
+NA18565_hap1_interleaved_13521	NA18565_hap1	NA18565#1#CM094318.1	26	placed: completely assembled end
+NA18565_hap1_interleaved_13524	NA18565_hap1	NA18565#1#CM094322.1	14	placed: completely assembled end
+NA18565_hap1_interleaved_13525	NA18565_hap1	NA18565#1#CM094322.1	30	placed: completely assembled end
+NA18565_hap2_interleaved_13574	NA18565_hap2	NA18565#2#CM094340.1	21	placed: completely assembled end
+NA18565_hap2_interleaved_13575	NA18565_hap2	NA18565#2#CM094344.1	10	placed: completely assembled end
+NA18570_hap1_interleaved_13603	NA18570_hap1	NA18570#1#CM087657.1	19	placed: completely assembled end
+NA18570_hap1_interleaved_13604	NA18570_hap1	NA18570#1#CM087657.1	8	placed: completely assembled end
+NA18570_hap1_interleaved_13605	NA18570_hap1	NA18570#1#CM087663.1	13	placed: completely assembled end
+NA18570_hap2_interleaved_13628	NA18570_hap2	NA18570#2#CM087676.1	44	placed: completely assembled end
+NA18570_hap2_interleaved_13630	NA18570_hap2	NA18570#2#CM087681.1	18	placed: completely assembled end
+NA18608_hap1_interleaved_13667	NA18608_hap1	NA18608#1#CM089843.1	20	placed: completely assembled end
+NA18608_hap1_interleaved_13713	NA18608_hap1	NA18608#1#JBHIJW010000048.1	29	placed: solved from fragments or no assembled telomere
+NA18608_hap2_interleaved_13724	NA18608_hap2	NA18608#2#CM089851.1	21	placed: completely assembled end
+NA18608_hap2_interleaved_13743	NA18608_hap2	NA18608#2#JBHIJX010000050.1	23	placed: completely assembled end
+NA18620_hap1_interleaved_13746	NA18620_hap1	NA18620#1#CM089823.1	22	placed: completely assembled end
+NA18620_hap1_interleaved_13747	NA18620_hap1	NA18620#1#JBHIJU010000007.1	21	placed: completely assembled end
+NA18620_hap2_interleaved_13791	NA18620_hap2	NA18620#2#CM089833.1	29	placed: completely assembled end
+NA18620_hap2_interleaved_13831	NA18620_hap2	NA18620#2#JBHIJV010000109.1	8	placed: solved from fragments or no assembled telomere
+NA18747_hap1_interleaved_13860	NA18747_hap1	NA18747#1#JBHDWE010000043.1	19	placed: completely assembled end
+NA18747_hap1_interleaved_13862	NA18747_hap1	NA18747#1#JBHDWE010000044.1	12	placed: solved from fragments or no assembled telomere
+NA18747_hap1_interleaved_13878	NA18747_hap1	NA18747#1#JBHDWE010000068.1	22	no allele model could take it
+NA18747_hap2_interleaved_13880	NA18747_hap2	NA18747#2#CM087245.1	5	placed: completely assembled end
+NA18747_hap2_interleaved_13881	NA18747_hap2	NA18747#2#JBHDWF010000001.1	13	placed: completely assembled end
+NA18879_hap1_interleaved_13915	NA18879_hap1	NA18879#1#CM099714.1	78	placed: completely assembled end
+NA18879_hap1_interleaved_13916	NA18879_hap1	NA18879#1#CM099718.1	24	placed: completely assembled end
+NA18879_hap2_interleaved_13973	NA18879_hap2	NA18879#2#CM099729.1	21	placed: completely assembled end
+NA18879_hap2_interleaved_13975	NA18879_hap2	NA18879#2#CM099733.1	21	placed: completely assembled end
+NA18906_mat_interleaved_14032	NA18906_mat	NA18906#2#JAHEON020000024.1	27	placed: solved from fragments or no assembled telomere
+NA18906_mat_interleaved_14036	NA18906_mat	NA18906#2#JAHEON020000035.1	32	placed: solved from fragments or no assembled telomere
+NA18906_mat_interleaved_14038	NA18906_mat	NA18906#2#JAHEON020000055.1	13	placed: solved from fragments or no assembled telomere
+NA18906_mat_interleaved_14042	NA18906_mat	NA18906#2#JAHEON020000069.1	27	placed: solved from fragments or no assembled telomere
+NA18906_pat_interleaved_14045	NA18906_pat	NA18906#1#CM091934.1	20	placed: completely assembled end
+NA18906_pat_interleaved_14047	NA18906_pat	NA18906#1#CM091938.1	60	placed: completely assembled end
+NA18940_hap1_interleaved_14081	NA18940_hap1	NA18940#1#JBKACK010000004.1	25	placed: solved from fragments or no assembled telomere
+NA18940_hap2_interleaved_14116	NA18940_hap2	NA18940#2#JBKACL010000004.1	25	placed: solved from fragments or no assembled telomere
+NA18943_hap1_interleaved_14121	NA18943_hap1	NA18943#1#CM101663.1	15	placed: completely assembled end
+NA18943_hap1_interleaved_14140	NA18943_hap1	NA18943#1#JBKACI010000004.1	14	placed: solved from fragments or no assembled telomere
+NA18943_hap1_interleaved_14152	NA18943_hap1	NA18943#1#JBKACI010000030.1	35	placed: solved from fragments or no assembled telomere
+NA18943_hap2_interleaved_14159	NA18943_hap2	NA18943#2#CM101687.1	26	placed: completely assembled end
+NA18943_hap2_interleaved_14161	NA18943_hap2	NA18943#2#CM101692.1	16	placed: completely assembled end
+NA18944_hap1_interleaved_14206	NA18944_hap1	NA18944#1#CM101649.1	18	placed: completely assembled end
+NA18944_hap1_interleaved_14221	NA18944_hap1	NA18944#1#JBKACG010000004.1	16	placed: solved from fragments or no assembled telomere
+NA18944_hap1_interleaved_14243	NA18944_hap1	NA18944#1#JBKACG010000053.1	15	placed: solved from fragments or no assembled telomere
+NA18944_hap2_interleaved_14256	NA18944_hap2	NA18944#2#JBKACH010000004.1	16	placed: solved from fragments or no assembled telomere
+NA18944_hap2_interleaved_14277	NA18944_hap2	NA18944#2#JBKACH010000029.1	11	no allele model could take it
+NA18945_hap1_interleaved_14287	NA18945_hap1	NA18945#1#CM101617.1	25	placed: completely assembled end
+NA18945_hap1_interleaved_14290	NA18945_hap1	NA18945#1#JBKACE010000003.1	6	placed: solved from fragments or no assembled telomere
+NA18945_hap1_interleaved_14291	NA18945_hap1	NA18945#1#JBKACE010000004.1	17	placed: solved from fragments or no assembled telomere
+NA18945_hap2_interleaved_14331	NA18945_hap2	NA18945#2#CM101632.1	13	placed: completely assembled end
+NA18945_hap2_interleaved_14339	NA18945_hap2	NA18945#2#JBKACF010000004.1	9	placed: solved from fragments or no assembled telomere
+NA18948_hap1_interleaved_14367	NA18948_hap1	NA18948#1#CM101598.1	21	placed: completely assembled end
+NA18948_hap1_interleaved_14368	NA18948_hap1	NA18948#1#CM101603.1	21	placed: completely assembled end
+NA18948_hap2_interleaved_14385	NA18948_hap2	NA18948#2#CM101587.1	20	placed: completely assembled end
+NA18948_hap2_interleaved_14395	NA18948_hap2	NA18948#2#JBKACD010000010.1	13	placed: solved from fragments or no assembled telomere
+NA18952_hap1_interleaved_14427	NA18952_hap1	NA18952#1#CM089788.1	8	placed: completely assembled end
+NA18952_hap1_interleaved_14440	NA18952_hap1	NA18952#1#JBHIJS010000037.1	10	placed: solved from fragments or no assembled telomere
+NA18952_hap1_interleaved_14441	NA18952_hap1	NA18952#1#JBHIJS010000056.1	9	placed: solved from fragments or no assembled telomere
+NA18952_hap2_interleaved_14472	NA18952_hap2	NA18952#2#JBHIJT010000003.1	13	placed: completely assembled end
+NA18952_hap2_interleaved_14487	NA18952_hap2	NA18952#2#JBHIJT010000031.1	19	placed: solved from fragments or no assembled telomere
+NA18959_hap1_interleaved_14515	NA18959_hap1	NA18959#1#JBKACA010000004.1	16	placed: solved from fragments or no assembled telomere
+NA18959_hap1_interleaved_14517	NA18959_hap1	NA18959#1#JBKACA010000010.1	5	placed: solved from fragments or no assembled telomere
+NA18959_hap1_interleaved_14531	NA18959_hap1	NA18959#1#JBKACA010000058.1	6	no allele model could take it
+NA18959_hap2_interleaved_14533	NA18959_hap2	NA18959#2#CM101577.1	6	placed: completely assembled end
+NA18959_hap2_interleaved_14557	NA18959_hap2	NA18959#2#JBKACB010000004.1	49	placed: solved from fragments or no assembled telomere
+NA18960_hap1_interleaved_14577	NA18960_hap1	NA18960#1#CM101529.1	12	placed: completely assembled end
+NA18960_hap1_interleaved_14599	NA18960_hap1	NA18960#1#JBKABY010000010.1	10	placed: solved from fragments or no assembled telomere
+NA18960_hap1_interleaved_14619	NA18960_hap1	NA18960#1#JBKABY010000041.1	32	no allele model could take it
+NA18960_hap2_interleaved_14620	NA18960_hap2	NA18960#2#CM101557.1	21	placed: completely assembled end
+NA18960_hap2_interleaved_14633	NA18960_hap2	NA18960#2#JBKABZ010000010.1	6	placed: solved from fragments or no assembled telomere
+NA18967_hap1_interleaved_14654	NA18967_hap1	NA18967#1#CM101496.1	18	placed: completely assembled end
+NA18967_hap1_interleaved_14672	NA18967_hap1	NA18967#1#JBKABW010000010.1	19	placed: solved from fragments or no assembled telomere
+NA18967_hap2_interleaved_14707	NA18967_hap2	NA18967#2#CM101516.1	16	placed: completely assembled end
+NA18967_hap2_interleaved_14712	NA18967_hap2	NA18967#2#JBKABX010000004.1	24	placed: solved from fragments or no assembled telomere
+NA18970_hap1_interleaved_14741	NA18970_hap1	NA18970#1#CM101471.1	45	placed: completely assembled end
+NA18970_hap1_interleaved_14755	NA18970_hap1	NA18970#1#JBKABU010000004.1	7	placed: solved from fragments or no assembled telomere
+NA18970_hap1_interleaved_14763	NA18970_hap1	NA18970#1#JBKABU010000047.1	20	placed: solved from fragments or no assembled telomere
+NA18970_hap2_interleaved_14772	NA18970_hap2	NA18970#2#CM101483.1	8	placed: completely assembled end
+NA18970_hap2_interleaved_14805	NA18970_hap2	NA18970#2#JBKABV010000004.1	11	placed: solved from fragments or no assembled telomere
+NA18970_hap2_interleaved_14818	NA18970_hap2	NA18970#2#JBKABV010000044.1	37	placed: solved from fragments or no assembled telomere
+NA18970_hap2_interleaved_14819	NA18970_hap2	NA18970#2#JBKABV010000053.1	18	placed: solved from fragments or no assembled telomere
+NA18971_hap1_interleaved_14820	NA18971_hap1	NA18971#1#CM087293.1	21	placed: completely assembled end
+NA18971_hap1_interleaved_14822	NA18971_hap1	NA18971#1#CM087296.1	8	placed: completely assembled end
+NA18971_hap2_interleaved_14866	NA18971_hap2	NA18971#2#CM087280.1	21	placed: completely assembled end
+NA18971_hap2_interleaved_14868	NA18971_hap2	NA18971#2#CM087284.1	19	placed: completely assembled end
+NA18974_hap1_interleaved_14890	NA18974_hap1	NA18974#1#CM089772.1	15	placed: completely assembled end
+NA18974_hap1_interleaved_14892	NA18974_hap1	NA18974#1#CM089776.1	18	placed: completely assembled end
+NA18974_hap2_interleaved_14922	NA18974_hap2	NA18974#2#CM089797.1	25	placed: completely assembled end
+NA18974_hap2_interleaved_14924	NA18974_hap2	NA18974#2#CM089800.1	12	placed: completely assembled end
+NA18976_hap1_interleaved_14951	NA18976_hap1	NA18976#1#CM089755.1	29	placed: completely assembled end
+NA18976_hap1_interleaved_14961	NA18976_hap1	NA18976#1#JBHIJO010000003.1	7	placed: completely assembled end
+NA18976_hap2_interleaved_14979	NA18976_hap2	NA18976#2#CM089764.1	28	placed: completely assembled end
+NA18976_hap2_interleaved_14999	NA18976_hap2	NA18976#2#JBHIJP010000003.1	14	placed: completely assembled end
+NA18982_hap1_interleaved_15019	NA18982_hap1	NA18982#1#CM101419.1	45	placed: solved from fragments or no assembled telomere
+NA18982_hap1_interleaved_15021	NA18982_hap1	NA18982#1#CM101423.1	7	placed: completely assembled end
+NA18982_hap2_interleaved_15069	NA18982_hap2	NA18982#2#CM101452.1	16	placed: completely assembled end
+NA18982_hap2_interleaved_15071	NA18982_hap2	NA18982#2#CM101456.1	23	placed: completely assembled end
+NA18983_hap1_interleaved_15112	NA18983_hap1	NA18983#1#CM087419.1	28	placed: completely assembled end
+NA18983_hap1_interleaved_15115	NA18983_hap1	NA18983#1#CM087423.1	17	placed: completely assembled end
+NA18983_hap2_interleaved_15146	NA18983_hap2	NA18983#2#CM087431.1	18	placed: completely assembled end
+NA18983_hap2_interleaved_15148	NA18983_hap2	NA18983#2#CM087435.1	17	placed: completely assembled end
+NA19036_hap1_interleaved_15194	NA19036_hap1	NA19036#1#CM089728.1	9	placed: solved from fragments or no assembled telomere
+NA19036_hap1_interleaved_15217	NA19036_hap1	NA19036#1#JBHIJM010000046.1	45	placed: solved from fragments or no assembled telomere
+NA19036_hap1_interleaved_15229	NA19036_hap1	NA19036#1#JBHIJM010000067.1	15	placed: solved from fragments or no assembled telomere
+NA19036_hap2_interleaved_15252	NA19036_hap2	NA19036#2#JBHIJN010000040.1	40	placed: solved from fragments or no assembled telomere
+NA19043_hap1_interleaved_15267	NA19043_hap1	NA19043#1#CM087049.1	45	placed: completely assembled end
+NA19043_hap1_interleaved_15279	NA19043_hap1	NA19043#1#JBHDVS010000008.1	32	placed: solved from fragments or no assembled telomere
+NA19043_hap1_interleaved_15305	NA19043_hap1	NA19043#1#JBHDVS010000059.1	19	placed: solved from fragments or no assembled telomere
+NA19043_hap1_interleaved_15306	NA19043_hap1	NA19043#1#JBHDVS010000070.1	21	placed: solved from fragments or no assembled telomere
+NA19043_hap2_interleaved_15307	NA19043_hap2	NA19043#2#CM087071.1	82	placed: solved from fragments or no assembled telomere
+NA19043_hap2_interleaved_15309	NA19043_hap2	NA19043#2#CM087075.1	48	placed: completely assembled end
+NA19043_hap2_interleaved_15320	NA19043_hap2	NA19043#2#JBHDVT010000029.1	26	no allele model could take it
+NA19087_hap1_interleaved_15341	NA19087_hap1	NA19087#1#CM087694.1	12	placed: completely assembled end
+NA19087_hap1_interleaved_15343	NA19087_hap1	NA19087#1#CM087700.1	17	placed: completely assembled end
+NA19087_hap2_interleaved_15377	NA19087_hap2	NA19087#2#CM087706.1	28	placed: completely assembled end
+NA19087_hap2_interleaved_15378	NA19087_hap2	NA19087#2#CM087711.1	15	placed: completely assembled end
+NA19159_hap1_interleaved_15424	NA19159_hap1	NA19159#1#CM099942.1	59	placed: completely assembled end
+NA19159_hap1_interleaved_15425	NA19159_hap1	NA19159#1#CM099947.1	15	placed: completely assembled end
+NA19159_hap2_interleaved_15468	NA19159_hap2	NA19159#2#CM099961.1	11	placed: completely assembled end
+NA19159_hap2_interleaved_15470	NA19159_hap2	NA19159#2#CM099966.1	27	placed: completely assembled end
+NA19159_hap2_interleaved_15490	NA19159_hap2	NA19159#2#JBJXQM010000027.1	20	no allele model could take it
+NA19185_hap1_interleaved_15503	NA19185_hap1	NA19185#1#CM087722.1	50	placed: completely assembled end
+NA19185_hap1_interleaved_15505	NA19185_hap1	NA19185#1#CM087728.1	15	placed: completely assembled end
+NA19185_hap1_interleaved_15506	NA19185_hap1	NA19185#1#CM087728.1	40	placed: completely assembled end
+NA19185_hap2_interleaved_15546	NA19185_hap2	NA19185#2#CM087744.1	24	placed: completely assembled end
+NA19185_hap2_interleaved_15564	NA19185_hap2	NA19185#2#JBHDXS010000035.1	41	placed: solved from fragments or no assembled telomere
+NA19240_mat_interleaved_15572	NA19240_mat	NA19240#2#CM099619.1	38	placed: completely assembled end
+NA19240_mat_interleaved_15580	NA19240_mat	NA19240#2#JAHEOL020000031.1	24	placed: solved from fragments or no assembled telomere
+NA19240_mat_interleaved_15595	NA19240_mat	NA19240#2#JAHEOL020000062.1	17	placed: solved from fragments or no assembled telomere
+NA19240_pat_interleaved_15603	NA19240_pat	NA19240#1#CM099581.1	38	placed: completely assembled end
+NA19240_pat_interleaved_15619	NA19240_pat	NA19240#1#JAHEOM020000034.1	19	placed: solved from fragments or no assembled telomere
+NA19240_pat_interleaved_15620	NA19240_pat	NA19240#1#JAHEOM020000037.1	21	placed: solved from fragments or no assembled telomere
+NA19240_pat_interleaved_15621	NA19240_pat	NA19240#1#JAHEOM020000043.1	8	placed: solved from fragments or no assembled telomere
+NA19338_hap1_interleaved_15629	NA19338_hap1	NA19338#1#CM087756.1	28	placed: completely assembled end
+NA19338_hap1_interleaved_15631	NA19338_hap1	NA19338#1#CM087762.1	23	placed: completely assembled end
+NA19338_hap1_interleaved_15661	NA19338_hap1	NA19338#1#JBHDXT010000039.1	17	no allele model could take it
+NA19338_hap2_interleaved_15673	NA19338_hap2	NA19338#2#CM087773.1	40	placed: completely assembled end
+NA19338_hap2_interleaved_15674	NA19338_hap2	NA19338#2#CM087773.1	9	placed: completely assembled end
+NA19338_hap2_interleaved_15676	NA19338_hap2	NA19338#2#CM087779.1	18	placed: completely assembled end
+NA19391_hap1_interleaved_15744	NA19391_hap1	NA19391#1#JBHDXV010000040.1	6	placed: solved from fragments or no assembled telomere
+NA19391_hap1_interleaved_15746	NA19391_hap1	NA19391#1#JBHDXV010000051.1	13	placed: completely assembled end
+NA19391_hap1_interleaved_15750	NA19391_hap1	NA19391#1#JBHDXV010000057.1	22	placed: solved from fragments or no assembled telomere
+NA19391_hap2_interleaved_15766	NA19391_hap2	NA19391#2#CM087802.1	29	placed: completely assembled end
+NA19391_hap2_interleaved_15787	NA19391_hap2	NA19391#2#JBHDXW010000028.1	7	placed: solved from fragments or no assembled telomere
+NA19443_hap1_interleaved_15810	NA19443_hap1	NA19443#1#CM089450.1	60	placed: completely assembled end
+NA19443_hap1_interleaved_15839	NA19443_hap1	NA19443#1#JBHIIQ010000050.1	9	placed: solved from fragments or no assembled telomere
+NA19443_hap1_interleaved_15854	NA19443_hap1	NA19443#1#JBHIIQ010000095.1	13	placed: solved from fragments or no assembled telomere
+NA19443_hap2_interleaved_15865	NA19443_hap2	NA19443#2#JBHIIR010000002.1	21	placed: solved from fragments or no assembled telomere
+NA19443_hap2_interleaved_15879	NA19443_hap2	NA19443#2#JBHIIR010000051.1	23	placed: solved from fragments or no assembled telomere
+NA19443_hap2_interleaved_15880	NA19443_hap2	NA19443#2#JBHIIR010000056.1	22	no allele model could take it
+NA19443_hap2_interleaved_15881	NA19443_hap2	NA19443#2#JBHIIR010000057.1	17	no allele model could take it
+NA19468_hap1_interleaved_15882	NA19468_hap1	NA19468#1#CM087822.1	34	placed: completely assembled end
+NA19468_hap1_interleaved_15900	NA19468_hap1	NA19468#1#JBHDXX010000005.1	24	placed: solved from fragments or no assembled telomere
+NA19468_hap1_interleaved_15911	NA19468_hap1	NA19468#1#JBHDXX010000044.1	23	no allele model could take it
+NA19468_hap1_interleaved_15922	NA19468_hap1	NA19468#1#JBHDXX010000078.1	12	no allele model could take it
+NA19468_hap2_interleaved_15924	NA19468_hap2	NA19468#2#CM087837.1	11	placed: completely assembled end
+NA19468_hap2_interleaved_15925	NA19468_hap2	NA19468#2#CM087837.1	12	placed: completely assembled end
+NA19468_hap2_interleaved_15954	NA19468_hap2	NA19468#2#JBHDXY010000006.1	19	placed: solved from fragments or no assembled telomere
+NA19468_hap2_interleaved_15968	NA19468_hap2	NA19468#2#JBHDXY010000029.1	25	no allele model could take it
+NA19468_hap2_interleaved_15977	NA19468_hap2	NA19468#2#JBHDXY010000062.1	18	no allele model could take it
+NA19682_hap1_interleaved_15996	NA19682_hap1	NA19682#1#JBIRDJ010000006.1	41	placed: completely assembled end
+NA19682_hap1_interleaved_16004	NA19682_hap1	NA19682#1#JBIRDJ010000016.1	33	placed: solved from fragments or no assembled telomere
+NA19682_hap1_interleaved_16014	NA19682_hap1	NA19682#1#JBIRDJ010000023.1	12	placed: solved from fragments or no assembled telomere
+NA19682_hap2_interleaved_16024	NA19682_hap2	NA19682#2#JBIRDK010000012.1	10	placed: solved from fragments or no assembled telomere
+NA19682_hap2_interleaved_16042	NA19682_hap2	NA19682#2#JBIRDK010000036.1	25	no allele model could take it
+NA19682_hap2_interleaved_16043	NA19682_hap2	NA19682#2#JBIRDK010000044.1	38	placed: solved from fragments or no assembled telomere
+NA19700_hap1_interleaved_16071	NA19700_hap1	NA19700#1#CM089619.1	24	placed: completely assembled end
+NA19700_hap1_interleaved_16072	NA19700_hap1	NA19700#1#CM089625.1	32	placed: completely assembled end
+NA19700_hap2_interleaved_16124	NA19700_hap2	NA19700#2#CM089636.1	20	placed: completely assembled end
+NA19700_hap2_interleaved_16125	NA19700_hap2	NA19700#2#CM089642.1	44	placed: completely assembled end
+NA19776_hap1_interleaved_16151	NA19776_hap1	NA19776#1#CM094010.1	22	placed: completely assembled end
+NA19776_hap1_interleaved_16153	NA19776_hap1	NA19776#1#JBIRDB010000002.1	8	placed: solved from fragments or no assembled telomere
+NA19776_hap2_interleaved_16185	NA19776_hap2	NA19776#2#CM094047.1	23	placed: completely assembled end
+NA19776_hap2_interleaved_16186	NA19776_hap2	NA19776#2#CM094053.1	22	placed: completely assembled end
+NA19835_hap1_interleaved_16232	NA19835_hap1	NA19835#1#CM094024.1	19	placed: completely assembled end
+NA19835_hap1_interleaved_16235	NA19835_hap1	NA19835#1#JBIRCZ010000011.1	12	placed: solved from fragments or no assembled telomere
+NA19835_hap1_interleaved_16244	NA19835_hap1	NA19835#1#JBIRCZ010000024.1	5	placed: solved from fragments or no assembled telomere
+NA19835_hap2_interleaved_16263	NA19835_hap2	NA19835#2#CM094038.1	34	placed: completely assembled end
+NA19835_hap2_interleaved_16298	NA19835_hap2	NA19835#2#JBIRDA010000057.1	19	placed: completely assembled end
+NA19835_hap2_interleaved_16299	NA19835_hap2	NA19835#2#JBIRDA010000057.1	28	placed: completely assembled end
+NA19909_hap1_interleaved_16300	NA19909_hap1	NA19909#1#CM094123.1	7	placed: completely assembled end
+NA19909_hap1_interleaved_16313	NA19909_hap1	NA19909#1#JBIRDH010000035.1	46	placed: completely assembled end
+NA19909_hap2_interleaved_16337	NA19909_hap2	NA19909#2#CM094133.1	42	placed: completely assembled end
+NA19909_hap2_interleaved_16338	NA19909_hap2	NA19909#2#CM094136.1	56	placed: completely assembled end
+NA20129_mat_interleaved_16371	NA20129_mat	NA20129#2#CM092119.1	28	placed: completely assembled end
+NA20129_mat_interleaved_16405	NA20129_mat	NA20129#2#JAHEPD020000053.1	24	placed: solved from fragments or no assembled telomere
+NA20129_mat_interleaved_16410	NA20129_mat	NA20129#2#JAHEPD020000084.1	12	placed: solved from fragments or no assembled telomere
+NA20129_pat_interleaved_16420	NA20129_pat	NA20129#1#CM092136.1	22	placed: completely assembled end
+NA20129_pat_interleaved_16453	NA20129_pat	NA20129#1#JAHEPE020000063.1	42	placed: completely assembled end
+NA20129_pat_interleaved_16454	NA20129_pat	NA20129#1#JAHEPE020000087.1	16	no allele model could take it
+NA20282_hap1_interleaved_16464	NA20282_hap1	NA20282#1#JBIRDT010000006.1	43	placed: solved from fragments or no assembled telomere
+NA20282_hap1_interleaved_16482	NA20282_hap1	NA20282#1#JBIRDT010000040.1	28	placed: solved from fragments or no assembled telomere
+NA20282_hap1_interleaved_16490	NA20282_hap1	NA20282#1#JBIRDT010000070.1	7	placed: solved from fragments or no assembled telomere
+NA20282_hap1_interleaved_16491	NA20282_hap1	NA20282#1#JBIRDT010000074.1	18	placed: solved from fragments or no assembled telomere
+NA20282_hap2_interleaved_16493	NA20282_hap2	NA20282#2#CM094283.1	23	placed: completely assembled end
+NA20282_hap2_interleaved_16513	NA20282_hap2	NA20282#2#JBIRDU010000042.1	21	placed: completely assembled end
+NA20346_hap1_interleaved_16536	NA20346_hap1	NA20346#1#CM094253.1	17	placed: completely assembled end
+NA20346_hap1_interleaved_16552	NA20346_hap1	NA20346#1#JBIRDR010000034.1	6	placed: solved from fragments or no assembled telomere
+NA20346_hap1_interleaved_16570	NA20346_hap1	NA20346#1#JBIRDR010000066.1	11	placed: solved from fragments or no assembled telomere
+NA20346_hap2_interleaved_16589	NA20346_hap2	NA20346#2#CM094265.1	16	placed: completely assembled end
+NA20346_hap2_interleaved_16595	NA20346_hap2	NA20346#2#JBIRDS010000002.1	21	placed: completely assembled end
+NA20346_hap2_interleaved_16596	NA20346_hap2	NA20346#2#JBIRDS010000002.1	10	placed: completely assembled end
+NA20503_hap1_interleaved_16621	NA20503_hap1	NA20503#1#CM102457.1	30	placed: completely assembled end
+NA20503_hap1_interleaved_16623	NA20503_hap1	NA20503#1#CM102463.1	21	placed: completely assembled end
+NA20503_hap2_interleaved_16652	NA20503_hap2	NA20503#2#CM102480.1	15	placed: completely assembled end
+NA20752_hap1_interleaved_16689	NA20752_hap1	NA20752#1#CM099768.1	30	placed: completely assembled end
+NA20752_hap1_interleaved_16711	NA20752_hap1	NA20752#1#JBJUVQ010000008.1	13	placed: solved from fragments or no assembled telomere
+NA20752_hap2_interleaved_16728	NA20752_hap2	NA20752#2#CM099781.1	17	placed: completely assembled end
+NA20752_hap2_interleaved_16729	NA20752_hap2	NA20752#2#CM099786.1	20	placed: completely assembled end
+NA20762_hap1_interleaved_16779	NA20762_hap1	NA20762#1#CM102510.1	10	placed: completely assembled end
+NA20762_hap1_interleaved_16781	NA20762_hap1	NA20762#1#CM102516.1	31	placed: completely assembled end
+NA20762_hap2_interleaved_16824	NA20762_hap2	NA20762#2#JBKOQX010000012.1	49	placed: completely assembled end
+NA20762_hap2_interleaved_16831	NA20762_hap2	NA20762#2#JBKOQX010000029.1	7	placed: solved from fragments or no assembled telomere
+NA20762_hap2_interleaved_16832	NA20762_hap2	NA20762#2#JBKOQX010000033.1	31	no allele model could take it
+NA20799_hap1_interleaved_16841	NA20799_hap1	NA20799#1#CM098686.1	10	placed: completely assembled end
+NA20799_hap1_interleaved_16872	NA20799_hap1	NA20799#1#JBJKOE010000051.1	12	no allele model could take it
+NA20799_hap1_interleaved_16873	NA20799_hap1	NA20799#1#JBJKOE010000058.1	34	placed: solved from fragments or no assembled telomere
+NA20799_hap1_interleaved_16882	NA20799_hap1	NA20799#1#JBJKOE010000076.1	29	no allele model could take it
+NA20799_hap2_interleaved_16891	NA20799_hap2	NA20799#2#CM098715.1	7	placed: completely assembled end
+NA20799_hap2_interleaved_16893	NA20799_hap2	NA20799#2#CM098721.1	31	placed: completely assembled end
+NA20799_hap2_interleaved_16919	NA20799_hap2	NA20799#2#JBJKOF010000052.1	11	no allele model could take it
+NA20799_hap2_interleaved_16920	NA20799_hap2	NA20799#2#JBJKOF010000064.1	25	no allele model could take it
+NA20805_hap1_interleaved_16930	NA20805_hap1	NA20805#1#CM091890.1	24	placed: completely assembled end
+NA20805_hap1_interleaved_16931	NA20805_hap1	NA20805#1#JBIEBZ010000005.1	35	placed: solved from fragments or no assembled telomere
+NA20805_hap1_interleaved_16962	NA20805_hap1	NA20805#1#JBIEBZ010000064.1	15	placed: solved from fragments or no assembled telomere
+NA20805_hap2_interleaved_16963	NA20805_hap2	NA20805#2#CM091897.1	48	placed: completely assembled end
+NA20805_hap2_interleaved_16964	NA20805_hap2	NA20805#2#CM091902.1	14	placed: completely assembled end
+NA20806_hap1_interleaved_17004	NA20806_hap1	NA20806#1#CM102440.1	18	placed: completely assembled end
+NA20806_hap1_interleaved_17005	NA20806_hap1	NA20806#1#CM102446.1	29	placed: completely assembled end
+NA20806_hap2_interleaved_17042	NA20806_hap2	NA20806#2#CM102494.1	43	placed: completely assembled end
+NA20806_hap2_interleaved_17080	NA20806_hap2	NA20806#2#JBKOQV010000023.1	5	placed: solved from fragments or no assembled telomere
+NA20809_hap1_interleaved_17100	NA20809_hap1	NA20809#1#JBIRDZ010000006.1	38	placed: solved from fragments or no assembled telomere
+NA20809_hap2_interleaved_17151	NA20809_hap2	NA20809#2#JBIREA010000027.1	39	placed: completely assembled end
+NA20809_hap2_interleaved_17152	NA20809_hap2	NA20809#2#JBIREA010000042.1	16	no allele model could take it
+NA20809_hap2_interleaved_17153	NA20809_hap2	NA20809#2#JBIREA010000048.1	29	placed: completely assembled end
+NA20809_hap2_interleaved_17171	NA20809_hap2	NA20809#2#JBIREA010000093.1	29	no allele model could take it
+NA20827_hap1_interleaved_17180	NA20827_hap1	NA20827#1#CM102542.1	12	placed: completely assembled end
+NA20827_hap1_interleaved_17181	NA20827_hap1	NA20827#1#CM102542.1	31	placed: completely assembled end
+NA20827_hap1_interleaved_17183	NA20827_hap1	NA20827#1#CM102548.1	8	placed: completely assembled end
+NA20827_hap2_interleaved_17214	NA20827_hap2	NA20827#2#CM102562.1	8	placed: completely assembled end
+NA20827_hap2_interleaved_17216	NA20827_hap2	NA20827#2#CM102568.1	8	placed: completely assembled end
+NA20850_hap1_interleaved_17252	NA20850_hap1	NA20850#1#CM094291.1	48	placed: completely assembled end
+NA20850_hap1_interleaved_17262	NA20850_hap1	NA20850#1#JBIRDV010000014.1	38	placed: solved from fragments or no assembled telomere
+NA20850_hap2_interleaved_17297	NA20850_hap2	NA20850#2#CM094305.1	19	placed: completely assembled end
+NA20850_hap2_interleaved_17299	NA20850_hap2	NA20850#2#CM094309.1	47	placed: completely assembled end
+NA20870_hap1_interleaved_17329	NA20870_hap1	NA20870#1#CM089701.1	18	placed: completely assembled end
+NA20870_hap1_interleaved_17340	NA20870_hap1	NA20870#1#JBHIJK010000007.1	30	placed: completely assembled end
+NA20870_hap2_interleaved_17391	NA20870_hap2	NA20870#2#JBHIJL010000044.1	41	placed: completely assembled end
+NA20870_hap2_interleaved_17400	NA20870_hap2	NA20870#2#JBHIJL010000071.1	9	no allele model could take it
+NA20905_hap1_interleaved_17402	NA20905_hap1	NA20905#1#CM087477.1	12	placed: completely assembled end
+NA20905_hap1_interleaved_17403	NA20905_hap1	NA20905#1#JBHDWY010000002.1	33	placed: completely assembled end
+NA20905_hap2_interleaved_17429	NA20905_hap2	NA20905#2#CM087511.1	11	placed: completely assembled end
+NA20905_hap2_interleaved_17453	NA20905_hap2	NA20905#2#JBHDWZ010000009.1	14	placed: completely assembled end
+NA21093_hap1_interleaved_17475	NA21093_hap1	NA21093#1#CM089601.1	65	placed: completely assembled end
+NA21093_hap1_interleaved_17482	NA21093_hap1	NA21093#1#JBHIJC010000008.1	50	placed: completely assembled end
+NA21093_hap2_interleaved_17505	NA21093_hap2	NA21093#2#CM089611.1	65	placed: completely assembled end
+NA21093_hap2_interleaved_17509	NA21093_hap2	NA21093#2#JBHIJD010000005.1	43	placed: completely assembled end
+NA21102_hap1_interleaved_17546	NA21102_hap1	NA21102#1#CM094425.1	26	placed: completely assembled end
+NA21102_hap1_interleaved_17564	NA21102_hap1	NA21102#1#JBIREH010000049.1	45	placed: solved from fragments or no assembled telomere
+NA21102_hap2_interleaved_17573	NA21102_hap2	NA21102#2#CM094446.1	19	placed: completely assembled end
+NA21102_hap2_interleaved_17602	NA21102_hap2	NA21102#2#JBIREI010000042.1	21	placed: completely assembled end
+NA21106_hap1_interleaved_17614	NA21106_hap1	NA21106#1#CM089560.1	22	placed: completely assembled end
+NA21106_hap1_interleaved_17631	NA21106_hap1	NA21106#1#JBHIJA010000040.1	22	placed: completely assembled end
+NA21106_hap2_interleaved_17644	NA21106_hap2	NA21106#2#CM089591.1	15	placed: completely assembled end
+NA21106_hap2_interleaved_17645	NA21106_hap2	NA21106#2#JBHIJB010000002.1	14	placed: completely assembled end
+NA21110_hap1_interleaved_17682	NA21110_hap1	NA21110#1#CM089665.1	13	placed: completely assembled end
+NA21110_hap1_interleaved_17683	NA21110_hap1	NA21110#1#CM089669.1	36	placed: completely assembled end
+NA21110_hap2_interleaved_17708	NA21110_hap2	NA21110#2#CM089681.1	29	placed: completely assembled end
+NA21110_hap2_interleaved_17710	NA21110_hap2	NA21110#2#CM089685.1	22	placed: completely assembled end
+NA21144_hap1_interleaved_17759	NA21144_hap1	NA21144#1#CM094093.1	13	placed: completely assembled end
+NA21144_hap1_interleaved_17760	NA21144_hap1	NA21144#1#CM094098.1	17	placed: completely assembled end
+NA21144_hap2_interleaved_17792	NA21144_hap2	NA21144#2#CM094109.1	24	placed: solved from fragments or no assembled telomere
+NA21144_hap2_interleaved_17793	NA21144_hap2	NA21144#2#CM094114.1	37	placed: completely assembled end
+NA21309_mat_interleaved_17828	NA21309_mat	NA21309#2#CM092098.1	35	placed: completely assembled end
+NA21309_mat_interleaved_17829	NA21309_mat	NA21309#2#JAHEPB020000002.1	10	placed: solved from fragments or no assembled telomere
+NA21309_mat_interleaved_17856	NA21309_mat	NA21309#2#JAHEPB020000078.1	7	placed: solved from fragments or no assembled telomere
+NA21309_pat_interleaved_17865	NA21309_pat	NA21309#1#CM092107.1	18	placed: completely assembled end
+NA21309_pat_interleaved_17866	NA21309_pat	NA21309#1#CM092113.1	23	placed: completely assembled end
+NA21309_pat_interleaved_17886	NA21309_pat	NA21309#1#JAHEPC020000068.1	22	no allele model could take it
+NA21309_pat_interleaved_17887	NA21309_pat	NA21309#1#JAHEPC020000089.1	19	no allele model could take it
+hg002v1.1_mat_interleaved_17932	hg002v1.1_mat	HG002#2#chr10	33	placed: completely assembled end
+hg002v1.1_mat_interleaved_17952	hg002v1.1_mat	HG002#2#chr4	43	placed: completely assembled end
+hg002v1.1_pat_interleaved_17962	hg002v1.1_pat	HG002#1#chr10	18	placed: completely assembled end
+hg002v1.1_pat_interleaved_18001	hg002v1.1_pat	HG002#1#chr4	28	placed: completely assembled end

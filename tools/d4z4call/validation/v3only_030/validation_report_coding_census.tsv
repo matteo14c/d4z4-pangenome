@@ -1,0 +1,135 @@
+check	scope	n_compared	n_identical	n_mismatch	expected	observed	example
+file md5 orfs.tsv = orf_per_label	per label	464	464	0			
+file md5 orf_contexts.fa = orf_per_label	per label	464	464	0			
+file md5 orf_proteins.fa = orf_per_label	per label	464	464	0			
+file md5 orf_vs_dux4.tsv = orf_per_label	per label	464	464	0			
+ORF ids (dux4_id) present in both	all ORFs	198526	198526	0			
+orfs.tsv column context_downstream_bp	all ORFs	198526	198526	0			
+orfs.tsv column context_end	all ORFs	198526	198526	0			
+orfs.tsv column context_length	all ORFs	198526	198526	0			
+orfs.tsv column context_start	all ORFs	198526	198526	0			
+orfs.tsv column context_upstream_bp	all ORFs	198526	198526	0			
+orfs.tsv column contig	all ORFs	198526	198526	0			
+orfs.tsv column dux4_aln_len	all ORFs	198526	198526	0			
+orfs.tsv column dux4_hit_end	all ORFs	198526	198526	0			
+orfs.tsv column dux4_hit_start	all ORFs	198526	198526	0			
+orfs.tsv column dux4_pid	all ORFs	198526	198526	0			
+orfs.tsv column dux4_qend	all ORFs	198526	198526	0			
+orfs.tsv column dux4_qstart	all ORFs	198526	198526	0			
+orfs.tsv column dux4_to_plam_dist	all ORFs	198526	198526	0			
+orfs.tsv column element_class	all ORFs	198526	198526	0			
+orfs.tsv column element_id	all ORFs	198526	198526	0			
+orfs.tsv column element_length	all ORFs	198526	198526	0			
+orfs.tsv column haplotype	all ORFs	198526	198526	0			
+orfs.tsv column label	all ORFs	198526	198526	0			
+orfs.tsv column orf_nt_len	all ORFs	198526	198526	0			
+orfs.tsv column orf_status	all ORFs	198526	198526	0			
+orfs.tsv column plam_end	all ORFs	198526	198526	0			
+orfs.tsv column plam_present	all ORFs	198526	198526	0			
+orfs.tsv column plam_start	all ORFs	198526	198526	0			
+orfs.tsv column polyA_motif	all ORFs	198526	198526	0			
+orfs.tsv column polyAplam	all ORFs	198526	198526	0			
+orfs.tsv column projected_atg	all ORFs	198526	198526	0			
+orfs.tsv column projected_cds_end	all ORFs	198526	198526	0			
+orfs.tsv column protein_aa_len	all ORFs	198526	198526	0			
+orfs.tsv column sample_id	all ORFs	198526	198526	0			
+orfs.tsv column start_codon	all ORFs	198526	198526	0			
+orfs.tsv column strand	all ORFs	198526	198526	0			
+orfs.tsv column valid_protein	all ORFs	198526	198526	0			
+copies (element_id) present in both	pas_per_label	242963	242963	0			
+PAS window column stop_genomic_pos	all copies	242963	242963	0			
+PAS window column window_genomic_start	all copies	242963	242963	0			
+PAS window column window_genomic_end	all copies	242963	242963	0			
+PAS window column window_len_scanned	all copies	242963	242963	0			
+PAS window column contig_stop1000_polyA_valid	all copies	242963	242963	0			
+PAS window column contig_stop1000_polyA_motif	all copies	242963	242963	0			
+PAS window column contig_stop1000_polyA_pos_in_window	all copies	242963	242963	0			
+PAS window column contig_stop1000_polyA_dist_from_stop	all copies	242963	242963	0			
+PAS window column contig_stop1000_polyA_genomic_start	all copies	242963	242963	0			
+PAS window column contig_stop1000_polyA_genomic_end	all copies	242963	242963	0			
+PAS window column contig_stop1000_pas_canonical_count	all copies	242963	242963	0			
+PAS window column contig_stop1000_pas_canonical_hits	all copies	242963	242963	0			
+PAS window column contig_stop1000_pas_alternative_count	all copies	242963	242963	0			
+PAS window column contig_stop1000_pas_alternative_hits	all copies	242963	242963	0			
+PAS window column contig_stop1000_pas_weak_count	all copies	242963	242963	0			
+PAS window column contig_stop1000_pas_weak_hits	all copies	242963	242963	0			
+116 evidence column any_recognized_pas_candidate	all copies	242963	242963	0			
+116 evidence column both_reference_homeobox_spans_fully_covered	all copies	242963	242963	0			
+116 evidence column dux4_fl_best_alignment_length_aa	all copies	242963	242963	0			
+116 evidence column dux4_fl_best_bitscore	all copies	242963	242963	0			
+116 evidence column dux4_fl_best_evalue	all copies	242963	242963	0			
+116 evidence column dux4_fl_best_orf_alignment_aa	all copies	242963	242963	0			
+116 evidence column dux4_fl_best_pident	all copies	242963	242963	0			
+116 evidence column dux4_fl_best_reference_alignment_aa	all copies	242963	242963	0			
+116 evidence column hd1_reference_aa_covered	all copies	242963	242963	0			
+116 evidence column hd1_reference_coverage_pct	all copies	242963	242963	0			
+116 evidence column hd1_reference_interval_aa	all copies	242963	242963	0			
+116 evidence column hd1_reference_span_fully_covered	all copies	242963	242963	0			
+116 evidence column hd2_reference_aa_covered	all copies	242963	242963	0			
+116 evidence column hd2_reference_coverage_pct	all copies	242963	242963	0			
+116 evidence column hd2_reference_interval_aa	all copies	242963	242963	0			
+116 evidence column hd2_reference_span_fully_covered	all copies	242963	242963	0			
+116 evidence column label	all copies	242963	242963	0			
+116 evidence column n_projected_orfs	all copies	242963	242963	0			
+116 evidence column pas_alternative_count	all copies	242963	242963	0			
+116 evidence column pas_alternative_hits	all copies	242963	242963	0			
+116 evidence column pas_canonical_count	all copies	242963	242963	0			
+116 evidence column pas_canonical_hits	all copies	242963	242963	0			
+116 evidence column pas_weak_count	all copies	242963	242963	0			
+116 evidence column pas_weak_hits	all copies	242963	242963	0			
+116 evidence column selected_orf_id	all copies	242963	242963	0			
+116 evidence column selected_orf_protein_length_aa	all copies	242963	242963	0			
+116 evidence column selected_orf_start_codon	all copies	242963	242963	0			
+116 evidence column selected_orf_status	all copies	242963	242963	0			
+116 evidence column selected_orf_stop_found	all copies	242963	242963	0			
+catalogue copies present in both	labels of the run	242963	242963	0			
+catalogue column selected_orf_id	all copies	242963	242963	0			
+catalogue column selected_orf_status	all copies	242963	242963	0			
+catalogue column selected_orf_protein_length_aa	all copies	242963	242963	0			
+catalogue column hd1_reference_aa_covered	all copies	242963	242963	0			
+catalogue column hd2_reference_aa_covered	all copies	242963	242963	0			
+catalogue column both_reference_homeobox_spans_fully_covered	all copies	242963	242963	0			
+catalogue column pas_canonical_hits	all copies	242963	242963	0			
+catalogue column pas_alternative_hits	all copies	242963	242963	0			
+catalogue column pas_weak_hits	all copies	242963	242963	0			
+catalogue column pas_canonical_count	all copies	242963	242963	0			
+catalogue column pas_alternative_count	all copies	242963	242963	0			
+HD-complete copies (116 both spans) = k7_hd_complete_elements	per element	59821	59821	0			
+k7 pass_disjoint_projected	HD-complete copies	59821	59821	0			
+k7 cterm_327_424_aa_covered	HD-complete copies	59821	59821	0			
+k7 cterm_405_424_aa_covered	HD-complete copies	59821	59821	0			
+k7 orf_len_aa	HD-complete copies	59821	59821	0			
+k7 selected_orf_id	HD-complete copies	59821	59821	0			
+strong-or-alternative candidates = k7_candidates_2033	per element	2033	2033	0			
+k7_candidates_2033 orf_len_aa	2,033 candidates	2033	2033	0			
+k7_candidates_2033 orf_class	2,033 candidates	2033	2033	0			
+k7_candidates_2033 pas_tier	2,033 candidates	2033	2033	0			
+k7_candidates_2033 pas_position	2,033 candidates	2033	2033	0			
+k7_candidates_2033 top_hexamer	2,033 candidates	2033	2033	0			
+k7_candidates_2033 cterm_full	2,033 candidates	2033	2033	0			
+full-length strong-tier set = TableS_fulllength_strong_tier_elements	per element	234	234	0			
+TableS_fulllength orf_len_aa	full-length strong-tier	234	234	0			
+TableS_fulllength orf_class	full-length strong-tier	234	234	0			
+TableS_fulllength pas_tier	full-length strong-tier	234	234	0			
+TableS_fulllength pas_position	full-length strong-tier	234	234	0			
+TableS_fulllength top_hexamer	full-length strong-tier	234	234	0			
+funnel copies	T2T-inclusive			0	242963	242963	
+funnel funnel_two_homeodomains	T2T-inclusive			0	42450	42450	
+funnel funnel_strong_or_alternative	T2T-inclusive			0	2033	2033	
+funnel funnel_strong	T2T-inclusive			0	978	978	
+funnel funnel_orf_ge403	T2T-inclusive			0	235	235	
+funnel funnel_full_length	T2T-inclusive			0	234	234	
+funnel copies	HPRC-only			0	242440	242440	
+funnel funnel_two_homeodomains	HPRC-only			0	42351	42351	
+funnel funnel_strong_or_alternative	HPRC-only			0	2029	2029	
+funnel funnel_strong	HPRC-only					975	
+funnel funnel_orf_ge403	HPRC-only					234	
+funnel funnel_full_length	HPRC-only			0	233	233	
+funnel copies	T2T-CHM13			0	523	523	
+funnel funnel_two_homeodomains	T2T-CHM13					99	
+funnel funnel_strong_or_alternative	T2T-CHM13					4	
+funnel funnel_strong	T2T-CHM13					3	
+funnel funnel_orf_ge403	T2T-CHM13					1	
+funnel funnel_full_length	T2T-CHM13			0	1	1	
+hexamer offsets of the full-length set	T2T-inclusive			0	766 x230; 753 x3; 989 x1	766 x230; 753 x3; 989 x1	
+Data S18 pas_strong per position (strong-tier set joined to published placement)	14 positions	14	14	0			

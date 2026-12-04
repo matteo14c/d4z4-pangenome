@@ -1,0 +1,19 @@
+genome	class	loci
+T2T-CHM13	NOR-bearing short arms	288
+HG002 maternal	NOR-bearing short arms	273
+Pan troglodytes hap2	NOR-bearing short arms	54
+T2T-CHM13	acrocentric homolog without 45S	0
+HG002 maternal	acrocentric homolog without 45S	0
+Pan troglodytes hap2	acrocentric homolog without 45S	40
+T2T-CHM13	chr1	47
+HG002 maternal	chr1	58
+Pan troglodytes hap2	chr1	0
+T2T-CHM13	other chromosomes	7
+HG002 maternal	other chromosomes	30
+Pan troglodytes hap2	other chromosomes	4
+T2T-CHM13	4q35 and 10q26 arrays	66
+HG002 maternal	4q35 and 10q26 arrays	76
+Pan troglodytes hap2	4q35 and 10q26 arrays	270
+T2T-CHM13	hsa3-homolog juxtaposed array	0
+HG002 maternal	hsa3-homolog juxtaposed array	0
+Pan troglodytes hap2	hsa3-homolog juxtaposed array	53

@@ -1,0 +1,26 @@
+label	species	hap	clade	species_order	y_label	row
+T2T	Homo sapiens	T2T-CHM13	Hominini	0	Homo sapiens (T2T-CHM13)	0
+mPanTro3_hap1	Pan troglodytes	hap1	Hominini	1	Pan troglodytes (hap1)	1
+mPanTro3_hap2	Pan troglodytes	hap2	Hominini	1	Pan troglodytes (hap2)	2
+mPanPan1_mat	Pan paniscus	mat	Hominini	2	Pan paniscus (mat)	3
+mPanPan1_pat	Pan paniscus	pat	Hominini	2	Pan paniscus (pat)	4
+mGorGor1_mat	Gorilla gorilla	mat	Gorillini	3	Gorilla gorilla (mat)	5
+mGorGor1_pat	Gorilla gorilla	pat	Gorillini	3	Gorilla gorilla (pat)	6
+mGorBerIgicumbi_hap1	Gorilla beringei	hap1	Gorillini	4	Gorilla beringei (hap1)	7
+mGorBerIgicumbi_hap2	Gorilla beringei	hap2	Gorillini	4	Gorilla beringei (hap2)	8
+mPonAbe1_hap1	Pongo abelii	hap1	Ponginae	5	Pongo abelii (hap1)	9
+mPonAbe1_hap2	Pongo abelii	hap2	Ponginae	5	Pongo abelii (hap2)	10
+mPonPyg2_hap1	Pongo pygmaeus	hap1	Ponginae	6	Pongo pygmaeus (hap1)	11
+mPonPyg2_hap2	Pongo pygmaeus	hap2	Ponginae	6	Pongo pygmaeus (hap2)	12
+mSymSyn1_hap1	Symphalangus syndactylus	hap1	Hylobatidae	7	Symphalangus syndactylus (hap1)	13
+mSymSyn1_hap2	Symphalangus syndactylus	hap2	Hylobatidae	7	Symphalangus syndactylus (hap2)	14
+mMacMul8_hap	Macaca mulatta	hap	Cercopithecidae	8	Macaca mulatta (hap)	15
+mMacFas8_hap	Macaca fascicularis	hap	Cercopithecidae	9	Macaca fascicularis (hap)	16
+mMacNem1_hap1	Macaca nemestrina	hap1	Cercopithecidae	10	Macaca nemestrina (hap1)	17
+mMacNem1_hap2	Macaca nemestrina	hap2	Cercopithecidae	10	Macaca nemestrina (hap2)	18
+mCalJac1_mat	Callithrix jacchus	mat	Platyrrhini	11	Callithrix jacchus (mat)	19
+mCalJac1_pat	Callithrix jacchus	pat	Platyrrhini	11	Callithrix jacchus (pat)	20
+mMicMurInina_mat	Microcebus murinus	mat	Strepsirrhini	12	Microcebus murinus (mat)	21
+mMicMurInina_pat	Microcebus murinus	pat	Strepsirrhini	12	Microcebus murinus (pat)	22
+mLemCat1_pri	Lemur catta	pri	Strepsirrhini	13	Lemur catta (pri)	23
+mCynVol1_pri	Cynocephalus volans	pri	Dermoptera	14	Cynocephalus volans (pri)	24

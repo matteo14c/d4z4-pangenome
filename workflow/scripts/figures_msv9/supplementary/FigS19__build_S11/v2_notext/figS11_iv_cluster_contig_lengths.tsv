@@ -1,0 +1,153 @@
+organism	label	contig	contig_bp	source	clusters	units	y_label	clade	row
+Homo_sapiens	T2T	CHM13#0#chr21	45090682	.fai (results/fai)	1	56	Homo sapiens (T2T-CHM13)	Hominini	0
+Homo_sapiens	T2T	CHM13#0#chr22	51324926	.fai (results/fai)	1	21	Homo sapiens (T2T-CHM13)	Hominini	0
+Homo_sapiens	T2T	CHM13#0#chr15	99753195	.fai (results/fai)	2	51	Homo sapiens (T2T-CHM13)	Hominini	0
+Homo_sapiens	T2T	CHM13#0#chr14	101161492	.fai (results/fai)	1	16	Homo sapiens (T2T-CHM13)	Hominini	0
+Homo_sapiens	T2T	CHM13#0#chr13	113566686	.fai (results/fai)	1	76	Homo sapiens (T2T-CHM13)	Hominini	0
+Pan_troglodytes	mPanTro3_hap1	chr22_hap1_hsa21	51350302	.fai (greatApes)	2	3	Pan troglodytes (hap1)	Hominini	1
+Pan_troglodytes	mPanTro3_hap1	chr23_hap1_hsa22	59520411	.fai (greatApes)	2	4	Pan troglodytes (hap1)	Hominini	1
+Pan_troglodytes	mPanTro3_hap1	chr17_hap1_hsa18	90695042	.fai (greatApes)	2	15	Pan troglodytes (hap1)	Hominini	1
+Pan_troglodytes	mPanTro3_hap1	chr15_hap1_hsa14	104701121	.fai (greatApes)	2	8	Pan troglodytes (hap1)	Hominini	1
+Pan_troglodytes	mPanTro3_hap1	chr14_hap1_hsa13	120149342	.fai (greatApes)	2	8	Pan troglodytes (hap1)	Hominini	1
+Pan_troglodytes	mPanTro3_hap2	chrY_hap2_hsaY	36447294	.fai (greatApes)	1	1	Pan troglodytes (hap2)	Hominini	2
+Pan_troglodytes	mPanTro3_hap2	chr22_hap2_hsa21	49554819	.fai (greatApes)	2	8	Pan troglodytes (hap2)	Hominini	2
+Pan_troglodytes	mPanTro3_hap2	chr23_hap2_hsa22	55318256	.fai (greatApes)	2	14	Pan troglodytes (hap2)	Hominini	2
+Pan_troglodytes	mPanTro3_hap2	chr17_hap2_hsa18	91956294	.fai (greatApes)	2	4	Pan troglodytes (hap2)	Hominini	2
+Pan_troglodytes	mPanTro3_hap2	chr15_hap2_hsa14	102708101	.fai (greatApes)	2	11	Pan troglodytes (hap2)	Hominini	2
+Pan_troglodytes	mPanTro3_hap2	chr14_hap2_hsa13	117995886	.fai (greatApes)	2	6	Pan troglodytes (hap2)	Hominini	2
+Pan_paniscus	mPanPan1_mat	chr23_mat_hsa22	69178672	.fai (greatApes)	2	11	Pan paniscus (mat)	Hominini	3
+Pan_paniscus	mPanPan1_mat	chr17_mat_hsa18	98270466	.fai (greatApes)	2	8	Pan paniscus (mat)	Hominini	3
+Pan_paniscus	mPanPan1_mat	chr15_mat_hsa14	108452746	.fai (greatApes)	2	7	Pan paniscus (mat)	Hominini	3
+Pan_paniscus	mPanPan1_mat	chr14_mat_hsa13	118002861	.fai (greatApes)	2	7	Pan paniscus (mat)	Hominini	3
+Pan_paniscus	mPanPan1_pat	chrY_pat_hsaY	46954669	.fai (greatApes)	1	1	Pan paniscus (pat)	Hominini	4
+Pan_paniscus	mPanPan1_pat	chr22_pat_hsa21	48483276	.fai (greatApes)	2	3	Pan paniscus (pat)	Hominini	4
+Pan_paniscus	mPanPan1_pat	chr23_pat_hsa22	65052380	.fai (greatApes)	2	3	Pan paniscus (pat)	Hominini	4
+Pan_paniscus	mPanPan1_pat	chr17_pat_hsa18	99274086	.fai (greatApes)	2	11	Pan paniscus (pat)	Hominini	4
+Pan_paniscus	mPanPan1_pat	chr15_pat_hsa14	110969798	.fai (greatApes)	2	6	Pan paniscus (pat)	Hominini	4
+Pan_paniscus	mPanPan1_pat	chr14_pat_hsa13	116126430	.fai (greatApes)	2	4	Pan paniscus (pat)	Hominini	4
+Gorilla_gorilla_gorilla	mGorGor1_mat	chr23_mat_hsa22	54769797	.fai (greatApes)	3	5	Gorilla gorilla (mat)	Gorillini	5
+Gorilla_gorilla_gorilla	mGorGor1_mat	chr22_mat_hsa21	59507314	.fai (greatApes)	2	11	Gorilla gorilla (mat)	Gorillini	5
+Gorilla_gorilla_gorilla	mGorGor1_pat	chr22_pat_hsa21	58627414	.fai (greatApes)	2	5	Gorilla gorilla (pat)	Gorillini	6
+Gorilla_gorilla_gorilla	mGorGor1_pat	chr23_pat_hsa22	58753399	.fai (greatApes)	3	6	Gorilla gorilla (pat)	Gorillini	6
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000970.1	24447	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000865.1	26607	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000964.1	27250	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000827.1	34029	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000939.1	45075	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000830.1	47019	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000914.1	52084	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000780.1	53807	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000870.1	54297	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000727.1	60638	computed from FASTA	1	2	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000629.1	60662	computed from FASTA	1	1	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000872.1	66128	computed from FASTA	1	2	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000838.1	70224	computed from FASTA	1	2	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000486.1	85493	computed from FASTA	1	3	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000815.1	95181	computed from FASTA	1	3	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000781.1	97047	computed from FASTA	1	2	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000653.1	122150	computed from FASTA	1	3	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000234.1	263935	computed from FASTA	1	7	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000402.1	452122	computed from FASTA	1	3	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000144.1	1712336	computed from FASTA	1	5	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap1	JBMMNA010000167.1	5866869	computed from FASTA	1	2	Gorilla beringei (hap1)	Gorillini	7
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap2	JBMMNB010000478.1	58223	computed from FASTA	1	1	Gorilla beringei (hap2)	Gorillini	8
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap2	JBMMNB010000445.1	70961	computed from FASTA	1	2	Gorilla beringei (hap2)	Gorillini	8
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap2	JBMMNB010000489.1	134699	computed from FASTA	1	4	Gorilla beringei (hap2)	Gorillini	8
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap2	JBMMNB010000082.1	393145	computed from FASTA	1	10	Gorilla beringei (hap2)	Gorillini	8
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap2	JBMMNB010000233.1	1046720	computed from FASTA	1	1	Gorilla beringei (hap2)	Gorillini	8
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap2	JBMMNB010000139.1	1332506	computed from FASTA	1	1	Gorilla beringei (hap2)	Gorillini	8
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap2	JBMMNB010000270.1	1396138	computed from FASTA	1	3	Gorilla beringei (hap2)	Gorillini	8
+Gorilla_beringei_beringei	mGorBerIgicumbi_hap2	JBMMNB010000104.1	4937137	computed from FASTA	2	2	Gorilla beringei (hap2)	Gorillini	8
+Pongo_abelii	mPonAbe1_hap1	chr22_hap1_hsa21	57143103	.fai (greatApes)	3	16	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap1	chr23_hap1_hsa22	57593421	.fai (greatApes)	2	17	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap1	chr17_hap1_hsa18	95460129	.fai (greatApes)	3	3	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap1	chr16_hap1_hsa15	105333845	.fai (greatApes)	2	8	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap1	chr15_hap1_hsa14	111741659	.fai (greatApes)	3	12	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap1	chr14_hap1_hsa13	120579848	.fai (greatApes)	2	4	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap1	chr13_hap1_hsa9	129618170	.fai (greatApes)	1	2	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap1	chr12_hap1_hsa2a	133183124	.fai (greatApes)	3	8	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap1	chr11_hap1_hsa2b	146197178	.fai (greatApes)	1	4	Pongo abelii (hap1)	Ponginae	9
+Pongo_abelii	mPonAbe1_hap2	chr23_hap2_hsa22	54011003	.fai (greatApes)	2	6	Pongo abelii (hap2)	Ponginae	10
+Pongo_abelii	mPonAbe1_hap2	chr22_hap2_hsa21	54334173	.fai (greatApes)	2	3	Pongo abelii (hap2)	Ponginae	10
+Pongo_abelii	mPonAbe1_hap2	chrY_hap2_hsaY	67827326	.fai (greatApes)	1	3	Pongo abelii (hap2)	Ponginae	10
+Pongo_abelii	mPonAbe1_hap2	chr17_hap2_hsa18	90163724	.fai (greatApes)	3	3	Pongo abelii (hap2)	Ponginae	10
+Pongo_abelii	mPonAbe1_hap2	chr15_hap2_hsa14	103738455	.fai (greatApes)	2	3	Pongo abelii (hap2)	Ponginae	10
+Pongo_abelii	mPonAbe1_hap2	chr16_hap2_hsa15	105127583	.fai (greatApes)	2	5	Pongo abelii (hap2)	Ponginae	10
+Pongo_abelii	mPonAbe1_hap2	chr13_hap2_hsa9	124957153	.fai (greatApes)	1	2	Pongo abelii (hap2)	Ponginae	10
+Pongo_abelii	mPonAbe1_hap2	chr12_hap2_hsa2a	131851162	.fai (greatApes)	2	2	Pongo abelii (hap2)	Ponginae	10
+Pongo_abelii	mPonAbe1_hap2	chr11_hap2_hsa2b	145714809	.fai (greatApes)	2	5	Pongo abelii (hap2)	Ponginae	10
+Pongo_pygmaeus	mPonPyg2_hap1	chr22_hap1_hsa21	59678711	.fai (greatApes)	1	1	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr23_hap1_hsa22	62059721	.fai (greatApes)	2	5	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr17_hap1_hsa18	95557242	.fai (greatApes)	2	2	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr19_hap1_hsa17	101496854	.fai (greatApes)	1	1	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr15_hap1_hsa14	106409199	.fai (greatApes)	2	3	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr16_hap1_hsa15	107891546	.fai (greatApes)	1	2	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr14_hap1_hsa13	124308952	.fai (greatApes)	2	3	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr13_hap1_hsa9	128999004	.fai (greatApes)	2	2	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr12_hap1_hsa2a	134313182	.fai (greatApes)	3	11	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap1	chr11_hap1_hsa2b	143261986	.fai (greatApes)	2	7	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo_pygmaeus	mPonPyg2_hap2	chrY_hap2_hsaY	49419398	.fai (greatApes)	1	1	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr23_hap2_hsa22	53688005	.fai (greatApes)	3	4	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr22_hap2_hsa21	58899425	.fai (greatApes)	1	1	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr19_hap2_hsa17	97885731	.fai (greatApes)	1	1	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr17_hap2_hsa18	98348472	.fai (greatApes)	4	9	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr15_hap2_hsa14	107060260	.fai (greatApes)	3	9	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr16_hap2_hsa15	109691975	.fai (greatApes)	2	3	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr14_hap2_hsa13	121934749	.fai (greatApes)	3	4	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr13_hap2_hsa9	129318742	.fai (greatApes)	2	2	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr12_hap2_hsa2a	137696483	.fai (greatApes)	2	8	Pongo pygmaeus (hap2)	Ponginae	12
+Pongo_pygmaeus	mPonPyg2_hap2	chr11_hap2_hsa2b	141980120	.fai (greatApes)	2	2	Pongo pygmaeus (hap2)	Ponginae	12
+Symphalangus_syndactylus	mSymSyn1_hap1	chr21_hap1	95096135	.fai (greatApes)	2	5	Symphalangus syndactylus (hap1)	Hylobatidae	13
+Symphalangus_syndactylus	mSymSyn1_hap2	chrY_hap2	29938336	.fai (greatApes)	1	16	Symphalangus syndactylus (hap2)	Hylobatidae	14
+Symphalangus_syndactylus	mSymSyn1_hap2	chr21_hap2	96803676	.fai (greatApes)	2	9	Symphalangus syndactylus (hap2)	Hylobatidae	14
+Macaca_mulatta	mMacMul8_hap	CM111678.2	85570776	computed from FASTA	1	1	Macaca mulatta (hap)	Cercopithecidae	15
+Macaca_mulatta	mMacMul8_hap	CM111668.2	117198467	computed from FASTA	1	127	Macaca mulatta (hap)	Cercopithecidae	15
+Macaca_fascicularis	mMacFas8_hap	CP141342.1	86056530	computed from FASTA	1	1	Macaca fascicularis (hap)	Cercopithecidae	16
+Macaca_fascicularis	mMacFas8_hap	CP141352.1	120451489	computed from FASTA	1	111	Macaca fascicularis (hap)	Cercopithecidae	16
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_686	16578	.fai (greatApes)	1	1	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_684	17051	.fai (greatApes)	1	1	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_682	17573	.fai (greatApes)	1	1	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_681	17776	.fai (greatApes)	1	1	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_532	56602	.fai (greatApes)	1	1	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_517	80670	.fai (greatApes)	1	2	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_156	81438	.fai (greatApes)	1	2	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_476	160670	.fai (greatApes)	1	4	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_120	184957	.fai (greatApes)	1	3	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_97	237873	.fai (greatApes)	1	6	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	Scaffold_94	253216	.fai (greatApes)	1	6	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	SUPER_18	88956647	.fai (greatApes)	1	1	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap1	SUPER_15	118469430	.fai (greatApes)	1	10	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca_nemestrina	mMacNem1_hap2	Scaffold_917	76598	.fai (greatApes)	1	2	Macaca nemestrina (hap2)	Cercopithecidae	18
+Macaca_nemestrina	mMacNem1_hap2	Scaffold_289	99483	.fai (greatApes)	1	2	Macaca nemestrina (hap2)	Cercopithecidae	18
+Macaca_nemestrina	mMacNem1_hap2	Scaffold_258	197705	.fai (greatApes)	1	4	Macaca nemestrina (hap2)	Cercopithecidae	18
+Macaca_nemestrina	mMacNem1_hap2	Scaffold_236	285678	.fai (greatApes)	1	7	Macaca nemestrina (hap2)	Cercopithecidae	18
+Macaca_nemestrina	mMacNem1_hap2	SUPER_18	89868843	.fai (greatApes)	1	1	Macaca nemestrina (hap2)	Cercopithecidae	18
+Macaca_nemestrina	mMacNem1_hap2	SUPER_15	120754348	.fai (greatApes)	1	10	Macaca nemestrina (hap2)	Cercopithecidae	18
+Callithrix_jacchus	mCalJac1_mat	mat_scaffold_152_arrow_ctg1	76913	.fai (greatApes)	1	1	Callithrix jacchus (mat)	Platyrrhini	19
+Callithrix_jacchus	mCalJac1_mat	mat_scaffold_73_arrow_ctg1	155313	.fai (greatApes)	2	3	Callithrix jacchus (mat)	Platyrrhini	19
+Callithrix_jacchus	mCalJac1_mat	mat_scaffold_45_arrow_ctg1	566781	.fai (greatApes)	1	1	Callithrix jacchus (mat)	Platyrrhini	19
+Callithrix_jacchus	mCalJac1_pat	JAALXR020000316.1	36895	.fai (greatApes)	1	1	Callithrix jacchus (pat)	Platyrrhini	20
+Callithrix_jacchus	mCalJac1_pat	JAALXR020000958.1	1080123	.fai (greatApes)	2	3	Callithrix jacchus (pat)	Platyrrhini	20
+Microcebus_murinus	mMicMurInina_mat	JBBJCL020000057.1	353953	computed from FASTA	1	8	Microcebus murinus (mat)	Strepsirrhini	21
+Microcebus_murinus	mMicMurInina_mat	JBBJCL020000037.1	1427378	computed from FASTA	1	2	Microcebus murinus (mat)	Strepsirrhini	21
+Microcebus_murinus	mMicMurInina_mat	CM116290.1	46402064	computed from FASTA	1	2	Microcebus murinus (mat)	Strepsirrhini	21
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000217.1	40788	computed from FASTA	1	1	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000209.1	44850	computed from FASTA	1	1	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000185.1	59320	computed from FASTA	1	1	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000167.1	66709	computed from FASTA	1	1	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000134.1	123769	computed from FASTA	1	2	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000117.1	173677	computed from FASTA	1	3	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000090.1	260604	computed from FASTA	1	5	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000060.1	701502	computed from FASTA	1	1	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000056.1	776735	computed from FASTA	1	3	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000042.1	1412975	computed from FASTA	1	1	Microcebus murinus (pat)	Strepsirrhini	22
+Microcebus_murinus	mMicMurInina_pat	JBBJCM020000041.1	1545953	computed from FASTA	1	4	Microcebus murinus (pat)	Strepsirrhini	22
+Lemur_catta	mLemCat1_pri	scaffold_228_ctg1	18533	.fai (greatApes)	1	1	Lemur catta (pri)	Strepsirrhini	23
+Lemur_catta	mLemCat1_pri	scaffold_224_ctg1	22056	.fai (greatApes)	1	1	Lemur catta (pri)	Strepsirrhini	23
+Lemur_catta	mLemCat1_pri	scaffold_204_ctg1	30408	.fai (greatApes)	1	1	Lemur catta (pri)	Strepsirrhini	23
+Lemur_catta	mLemCat1_pri	scaffold_203_ctg1	30513	.fai (greatApes)	1	1	Lemur catta (pri)	Strepsirrhini	23
+Lemur_catta	mLemCat1_pri	SUPER_Y	6804709	.fai (greatApes)	4	4	Lemur catta (pri)	Strepsirrhini	23
+Lemur_catta	mLemCat1_pri	SUPER_25	14521788	.fai (greatApes)	2	3	Lemur catta (pri)	Strepsirrhini	23
+Lemur_catta	mLemCat1_pri	SUPER_20	34904378	.fai (greatApes)	1	10	Lemur catta (pri)	Strepsirrhini	23
+Lemur_catta	mLemCat1_pri	SUPER_18	49360328	.fai (greatApes)	1	1	Lemur catta (pri)	Strepsirrhini	23
+Cynocephalus_volans	mCynVol1_pri	SUPER_18	19827900	computed from FASTA	1	1	Cynocephalus volans (pri)	Dermoptera	24

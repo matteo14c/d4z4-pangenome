@@ -1,0 +1,123 @@
+stage	check	compared	identical	only_run	only_published	examples	all_identical
+1 BLAST + extraction	elements: rows	2348	2348	0	0		True
+1 BLAST + extraction	elements: length	2348	2348	0	0		True
+1 BLAST + extraction	elements: ref_start	2348	2348	0	0		True
+1 BLAST + extraction	elements: ref_end	2348	2348	0	0		True
+1 BLAST + extraction	terminal probes: rows	2348	2348	0	0		True
+1 BLAST + extraction	terminal probes: qA_present	2348	2348	0	0		True
+1 BLAST + extraction	terminal probes: qB_present	2348	2348	0	0		True
+1 BLAST + extraction	pLAM PAS: rows	2348	2348	0	0		True
+1 BLAST + extraction	pLAM PAS: plam_present	2348	2348	0	0		True
+1 BLAST + extraction	pLAM PAS: plam_repeat_rel_start	2348	2348	0	0		True
+1 BLAST + extraction	pLAM PAS: plam_repeat_rel_end	2348	2348	0	0		True
+1 BLAST + extraction	pLAM PAS: plam_polyA_valid	2348	2348	0	0		True
+1 BLAST + extraction	pLAM PAS: plam_polyA_motif	2348	2348	0	0		True
+1 BLAST + extraction	pLAM PAS: plam_polyA_pos	2348	2348	0	0		True
+2 NUCmer genotyping	marker profiles: rows	2348	2348	0	0		True
+2 NUCmer genotyping	marker profiles: variant_list	2348	2348	0	0		True
+3 classifier v3	core copies: rows	1637	1637	0	0		True
+3 classifier v3	core copies: lineage	1637	1637	0	0		True
+3 classifier v3	core copies: conditional_sublineage_assignments	1637	1637	0	0		True
+4 arrays	catalog arrays: rows	155	155	0	0		True
+4 arrays	catalog arrays: end	155	155	0	0		True
+4 arrays	catalog arrays: n_copies	155	155	0	0		True
+4 arrays	catalog arrays: architecture	155	155	0	0		True
+4 arrays	catalog arrays: frac_abutting	155	155	0	0		True
+4 arrays	catalog arrays: intervening_bp	155	155	0	0		True
+4 arrays	catalog arrays: dominant_lineage	155	155	0	0		True
+5 upstream probe	probe loci: rows	8	8	0	0		True
+5 upstream probe	probe loci: pident	8	8	0	0		True
+5 upstream probe	probe loci: merged_coverage	8	8	0	0		True
+5 upstream probe	probe loci: number_of_hsps	8	8	0	0		True
+6 terminal layer	terminal arrays: rows	10	10	0	0		True
+6 terminal layer	terminal arrays: sample_id	10	10	0	0		True
+6 terminal layer	terminal arrays: haplotype	10	10	0	0		True
+6 terminal layer	terminal arrays: contig	10	10	0	0		True
+6 terminal layer	terminal arrays: start	10	10	0	0		True
+6 terminal layer	terminal arrays: end	10	10	0	0		True
+6 terminal layer	terminal arrays: L01_repeat_count	10	10	0	0		True
+6 terminal layer	terminal arrays: all_phase0_repeat_count	10	10	0	0		True
+6 terminal layer	terminal arrays: plam_polyA_valid_repeat_count	10	10	0	0		True
+6 terminal layer	terminal arrays: plam_polyA_valid_element_ids	10	10	0	0		True
+6 terminal layer	terminal arrays: chr4_votes	10	10	0	0		True
+6 terminal layer	terminal arrays: chr10_votes	10	10	0	0		True
+6 terminal layer	terminal arrays: unassigned_L01_repeats	10	10	0	0		True
+6 terminal layer	terminal arrays: majority_call	10	10	0	0		True
+6 terminal layer	terminal arrays: possible_mosaic	10	10	0	0		True
+6 terminal layer	terminal arrays: resolution_reason	10	10	0	0		True
+6 terminal layer	terminal arrays: repeat_num_majority_rule	10	10	0	0		True
+6 terminal layer	terminal arrays: clen	10	10	0	0		True
+6 terminal layer	terminal arrays: locus	10	10	0	0		True
+6 terminal layer	terminal arrays: qA	10	10	0	0		True
+6 terminal layer	terminal arrays: qB	10	10	0	0		True
+6 terminal layer	terminal arrays: prox	10	10	0	0		True
+6 terminal layer	terminal arrays: type	10	10	0	0		True
+6 terminal layer	terminal arrays: place	10	10	0	0		True
+6 terminal layer	terminal arrays: lab	10	10	0	0		True
+6 terminal layer	terminal arrays: dist_end	10	10	0	0		True
+6 terminal layer	terminal arrays: both_probes	10	10	0	0		True
+6 terminal layer	terminal arrays: probe_gap_bp	10	10	0	0		True
+6 terminal layer	terminal arrays: call	10	10	0	0		True
+6 terminal layer	terminal arrays: proximal_marker	10	10	0	0		True
+6 terminal layer	terminal arrays: distal_end	10	10	0	0		True
+6 terminal layer	terminal arrays: placed_by_topology	10	10	0	0		True
+6 terminal layer	terminal contigs: rows	9	9	0	0		True
+6 terminal layer	terminal contigs: lab	9	9	0	0		True
+6 terminal layer	terminal contigs: contig_Mb	9	9	0	0		True
+6 terminal layer	terminal contigs: orientation_from	9	9	0	0		True
+6 terminal layer	terminal contigs: n_arrays	9	9	0	0		True
+6 terminal layer	terminal contigs: marker_order	9	9	0	0		True
+6 terminal layer	terminal contigs: type_order	9	9	0	0		True
+6 terminal layer	terminal contigs: units_order	9	9	0	0		True
+6 terminal layer	terminal contigs: spacers_kb	9	9	0	0		True
+6 terminal layer	terminal contigs: distal_array_to_contig_end_kb	9	9	0	0		True
+6 terminal layer	terminal contigs: telomere_bp_distal_end	9	9	0	0		True
+6 terminal layer	terminal contigs: telomere_bp_proximal_end	9	9	0	0		True
+6 terminal layer	terminal contigs: telomere_offset_bp_distal_end	9	9	0	0		True
+6 terminal layer	terminal contigs: telomere_offset_bp_proximal_end	9	9	0	0		True
+6 terminal layer	terminal contigs: proximal_marker	9	9	0	0		True
+6 terminal layer	terminal contigs: distal_end	9	9	0	0		True
+6 terminal layer	terminal contigs: place	9	9	0	0		True
+6 terminal layer	terminal contigs: interstitial_copies	9	9	0	0		True
+6 terminal layer	terminal contigs: contiguous_old	9	9	0	0		True
+6 terminal layer	terminal contigs: telomere	9	9	0	0		True
+6 terminal layer	terminal contigs: complete	9	9	0	0		True
+6 terminal layer	terminal contigs: strict	9	9	0	0		True
+6 terminal layer	terminal contigs: configuration	9	9	0	0		True
+6 terminal layer	terminal contigs: model	9	9	0	0		True
+6 terminal layer	terminal contigs: note	9	9	0	0		True
+7 solve	placed ends: rows	8	8	0	0		True
+7 solve	placed ends: classes	8	8	0	0		True
+7 solve	placed ends: status	8	8	0	0		True
+7 solve	placed ends: direct_evidence	8	8	0	0		True
+7 solve	placed ends: loci_occupied_in_all_assignments	8	8	0	0		True
+7 solve	placed ends: ends_in_haplotype	8	8	0	0		True
+7 solve	placed ends: placement	8	8	0	0		True
+7 solve	placed ends: placement_layer	8	8	0	0		True
+7 solve	placed ends: elimination_support	8	8	0	0		True
+7 solve	placed ends: slot_conflict	8	8	0	0		True
+7 solve	placed ends: unit_size	8	8	0	0		True
+7 solve	placed ends: span_bp	8	8	0	0		True
+7 solve	placed ends: n_elements	8	8	0	0		True
+7 solve	placed ends: complete_ge3100	8	8	0	0		True
+7 solve	placed ends: partial_lt3100	8	8	0	0		True
+7 solve	placed ends: merges_3100	8	8	0	0		True
+7 solve	placed ends: units_3100	8	8	0	0		True
+7 solve	placed ends: complete_ge2500	8	8	0	0		True
+7 solve	placed ends: partial_lt2500	8	8	0	0		True
+7 solve	placed ends: merges_2500	8	8	0	0		True
+7 solve	placed ends: units_2500	8	8	0	0		True
+7 solve	placed ends: unit_size_is_lower_bound	8	8	0	0		True
+7 solve	4q35 ends: distal type and pLAM PAS: rows	4	4	0	0		True
+7 solve	4q35 ends: distal type and pLAM PAS: distal_type	4	4	0	0		True
+7 solve	4q35 ends: distal type and pLAM PAS: pas	4	4	0	0		True
+7 solve	haplotype status: rows	4	4	0	0		True
+7 solve	haplotype status: n_optimal	4	4	0	0		True
+7 solve	haplotype status: unassigned_in_best	4	4	0	0		True
+7 solve	haplotype status: solved	4	4	0	0		True
+7 solve	haplotype status: slots_with_allele	4	4	0	0		True
+7 solve	haplotype status: extra_material_contigs	4	4	0	0		True
+7 solve	haplotype status: haplotype_status	4	4	0	0		True
+7 solve	unsolved material: rows	1	1	0	0		True
+7 solve	unsolved material: cls	1	1	0	0		True
+7 solve	unsolved material: reason	1	1	0	0		True

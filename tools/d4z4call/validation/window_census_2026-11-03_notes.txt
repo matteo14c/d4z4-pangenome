@@ -1,0 +1,4 @@
+state	2026-11-03
+window_reference	/home/mchiara/frg2/d4z4_private/_stage_/d4z4call_window_reference_2026-12-03/window
+T2 columns not produced by the port	haplotype,census,macro_population,structure_class_v3,structure_class_unit_order,typed_units_4,typed_units_10,proximal_unit_type,old_window_label
+T3 columns not produced by the port	haplotype,census,macro_population

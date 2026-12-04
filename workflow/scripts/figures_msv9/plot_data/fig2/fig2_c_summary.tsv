@@ -1,0 +1,4 @@
+class	n	median	q1	q3	min	max
+juxtaposed	463	53.0	41.0	70.0	15	163
+interleaved	463	400.0	347.0	443.0	177	632
+dispersed	463	70.0	62.0	80.0	38	126

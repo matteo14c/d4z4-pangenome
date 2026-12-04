@@ -1,0 +1,262 @@
+target	column	compared	identical	raw_text_identical	differing
+T5 model/composition	(rows)	920	920	920	0
+T5 model/composition	model	920	920	920	0
+T5 model/composition	composition	920	920	920	0
+T1 locus markers	(rows)	941	941	941	0
+T1 locus markers	window_bp	941	941	941	0
+T1 locus markers	probe_aligned	941	941	941	0
+T1 locus markers	primer_hits	941	941	941	0
+T1 locus markers	sslp_status	941	941	941	0
+T1 locus markers	amp_seq	941	941	941	0
+T1 locus markers	amp_len	941	941	941	0
+T1 locus markers	primer_mismatches	941	941	941	0
+T1 locus markers	ins8	941	941	941	0
+T1 locus markers	sslp_size	941	941	941	0
+T1 locus markers	CA1	941	941	941	0
+T1 locus markers	s1571	941	941	941	0
+T1 locus markers	CA2	941	941	941	0
+T1 locus markers	s1595	941	941	941	0
+T1 locus markers	CT1	941	941	941	0
+T1 locus markers	CT2	941	941	941	0
+T1 locus markers	CT3	941	941	941	0
+T1 locus markers	spacer_1635	941	941	941	0
+T1 locus markers	parse	941	941	941	0
+T1 locus markers	D4F104S1	941	941	941	0
+T1 locus markers	D4F104S1_observed	941	941	941	0
+T2 impl1 labels_per_end	(rows)	920	920	920	0
+T2 impl1 labels_per_end	individual	920	920	920	0
+T2 impl1 labels_per_end	config	920	920	920	0
+T2 impl1 labels_per_end	composition	920	920	920	0
+T2 impl1 labels_per_end	model	920	920	920	0
+T2 impl1 labels_per_end	structure_class	920	920	920	0
+T2 impl1 labels_per_end	B1	920	920	920	0
+T2 impl1 labels_per_end	B1_anchor	920	920	920	0
+T2 impl1 labels_per_end	X1	920	920	920	0
+T2 impl1 labels_per_end	nBpos	920	920	920	0
+T2 impl1 labels_per_end	nBneg	920	920	920	0
+T2 impl1 labels_per_end	nXpos	920	920	920	0
+T2 impl1 labels_per_end	nXneg	920	920	920	0
+T2 impl1 labels_per_end	n_elements	920	920	920	0
+T2 impl1 labels_per_end	distal_type	920	920	920	0
+T2 impl1 labels_per_end	pas	920	920	920	0
+T2 impl1 labels_per_end	distal_qA_hits	920	920	920	0
+T2 impl1 labels_per_end	distal_qB_hits	920	920	920	0
+T2 impl1 labels_per_end	distal_variant	920	920	920	0
+T2 impl1 labels_per_end	prox_contig	920	920	920	0
+T2 impl1 labels_per_end	window_locus	920	920	920	0
+T2 impl1 labels_per_end	probe_loci_on_contig	920	920	920	0
+T2 impl1 labels_per_end	window_bp	920	920	920	0
+T2 impl1 labels_per_end	probe_aligned	920	920	920	0
+T2 impl1 labels_per_end	primer_hits	920	920	920	0
+T2 impl1 labels_per_end	primer_mismatches	920	920	920	0
+T2 impl1 labels_per_end	sslp_status	920	920	920	0
+T2 impl1 labels_per_end	amp_len	920	920	920	0
+T2 impl1 labels_per_end	ins8	920	920	920	0
+T2 impl1 labels_per_end	sslp_size	920	920	920	0
+T2 impl1 labels_per_end	sslp_composition	920	920	920	0
+T2 impl1 labels_per_end	D4F104S1	920	920	920	0
+T2 impl1 labels_per_end	D4F104S1_observed	920	920	920	0
+T2 impl1 labels_per_end	scorability	920	920	920	0
+T2 impl1 labels_per_end	name_note	920	920	920	0
+T2 impl1 labels_per_end	name_by_rule	920	920	920	0
+T2 impl1 labels_per_end	label_status	920	920	920	0
+T2 impl1 labels_per_end	published_label	920	920	920	0
+T2 impl1 labels_per_end	nearest_published	920	920	920	0
+T2 impl1 labels_per_end	nearest_differences	920	920	920	0
+T2 impl1 labels_per_end	sequence_tier	920	920	920	0
+T2 impl1 labels_per_end	sequence_differences	920	920	920	0
+T2 impl1 labels_per_end	window_scorable	920	920	920	0
+T2 impl1 labels_per_end	window_reading	920	920	920	0
+T2 impl1 labels_per_end	window_reading_rows	920	920	920	0
+T2 impl1 labels_per_end	window_shared_both_chromosomes	920	920	920	0
+T2 impl1 labels_per_end	pattern_id	920	920	920	0
+T2 impl1 labels_per_end	pattern_key	920	920	920	0
+T2 impl1 labels_per_end	amp_seq	920	920	920	0
+T2 impl1, frozen pattern table	(rows)	920	920	920	0
+T2 impl1, frozen pattern table	individual	920	920	920	0
+T2 impl1, frozen pattern table	config	920	920	920	0
+T2 impl1, frozen pattern table	composition	920	920	920	0
+T2 impl1, frozen pattern table	model	920	920	920	0
+T2 impl1, frozen pattern table	structure_class	920	920	920	0
+T2 impl1, frozen pattern table	B1	920	920	920	0
+T2 impl1, frozen pattern table	B1_anchor	920	920	920	0
+T2 impl1, frozen pattern table	X1	920	920	920	0
+T2 impl1, frozen pattern table	nBpos	920	920	920	0
+T2 impl1, frozen pattern table	nBneg	920	920	920	0
+T2 impl1, frozen pattern table	nXpos	920	920	920	0
+T2 impl1, frozen pattern table	nXneg	920	920	920	0
+T2 impl1, frozen pattern table	n_elements	920	920	920	0
+T2 impl1, frozen pattern table	distal_type	920	920	920	0
+T2 impl1, frozen pattern table	pas	920	920	920	0
+T2 impl1, frozen pattern table	distal_qA_hits	920	920	920	0
+T2 impl1, frozen pattern table	distal_qB_hits	920	920	920	0
+T2 impl1, frozen pattern table	distal_variant	920	920	920	0
+T2 impl1, frozen pattern table	prox_contig	920	920	920	0
+T2 impl1, frozen pattern table	window_locus	920	920	920	0
+T2 impl1, frozen pattern table	probe_loci_on_contig	920	920	920	0
+T2 impl1, frozen pattern table	window_bp	920	920	920	0
+T2 impl1, frozen pattern table	probe_aligned	920	920	920	0
+T2 impl1, frozen pattern table	primer_hits	920	920	920	0
+T2 impl1, frozen pattern table	primer_mismatches	920	920	920	0
+T2 impl1, frozen pattern table	sslp_status	920	920	920	0
+T2 impl1, frozen pattern table	amp_len	920	920	920	0
+T2 impl1, frozen pattern table	ins8	920	920	920	0
+T2 impl1, frozen pattern table	sslp_size	920	920	920	0
+T2 impl1, frozen pattern table	sslp_composition	920	920	920	0
+T2 impl1, frozen pattern table	D4F104S1	920	920	920	0
+T2 impl1, frozen pattern table	D4F104S1_observed	920	920	920	0
+T2 impl1, frozen pattern table	scorability	920	920	920	0
+T2 impl1, frozen pattern table	name_note	920	920	920	0
+T2 impl1, frozen pattern table	name_by_rule	920	920	920	0
+T2 impl1, frozen pattern table	label_status	920	920	920	0
+T2 impl1, frozen pattern table	published_label	920	920	920	0
+T2 impl1, frozen pattern table	nearest_published	920	920	920	0
+T2 impl1, frozen pattern table	nearest_differences	920	920	920	0
+T2 impl1, frozen pattern table	sequence_tier	920	920	920	0
+T2 impl1, frozen pattern table	sequence_differences	920	920	920	0
+T2 impl1, frozen pattern table	window_scorable	920	920	920	0
+T2 impl1, frozen pattern table	window_reading	920	920	920	0
+T2 impl1, frozen pattern table	window_reading_rows	920	920	920	0
+T2 impl1, frozen pattern table	window_shared_both_chromosomes	920	920	920	0
+T2 impl1, frozen pattern table	pattern_id	920	920	920	0
+T2 impl1, frozen pattern table	pattern_key	920	920	920	0
+T2 impl1, frozen pattern table	amp_seq	920	920	920	0
+T2 impl1, ported model/composition	(rows)	920	920	920	0
+T2 impl1, ported model/composition	individual	920	920	920	0
+T2 impl1, ported model/composition	config	920	920	920	0
+T2 impl1, ported model/composition	composition	920	920	920	0
+T2 impl1, ported model/composition	model	920	920	920	0
+T2 impl1, ported model/composition	structure_class	920	920	920	0
+T2 impl1, ported model/composition	B1	920	920	920	0
+T2 impl1, ported model/composition	B1_anchor	920	920	920	0
+T2 impl1, ported model/composition	X1	920	920	920	0
+T2 impl1, ported model/composition	nBpos	920	920	920	0
+T2 impl1, ported model/composition	nBneg	920	920	920	0
+T2 impl1, ported model/composition	nXpos	920	920	920	0
+T2 impl1, ported model/composition	nXneg	920	920	920	0
+T2 impl1, ported model/composition	n_elements	920	920	920	0
+T2 impl1, ported model/composition	distal_type	920	920	920	0
+T2 impl1, ported model/composition	pas	920	920	920	0
+T2 impl1, ported model/composition	distal_qA_hits	920	920	920	0
+T2 impl1, ported model/composition	distal_qB_hits	920	920	920	0
+T2 impl1, ported model/composition	distal_variant	920	920	920	0
+T2 impl1, ported model/composition	prox_contig	920	920	920	0
+T2 impl1, ported model/composition	window_locus	920	920	920	0
+T2 impl1, ported model/composition	probe_loci_on_contig	920	920	920	0
+T2 impl1, ported model/composition	window_bp	920	920	920	0
+T2 impl1, ported model/composition	probe_aligned	920	920	920	0
+T2 impl1, ported model/composition	primer_hits	920	920	920	0
+T2 impl1, ported model/composition	primer_mismatches	920	920	920	0
+T2 impl1, ported model/composition	sslp_status	920	920	920	0
+T2 impl1, ported model/composition	amp_len	920	920	920	0
+T2 impl1, ported model/composition	ins8	920	920	920	0
+T2 impl1, ported model/composition	sslp_size	920	920	920	0
+T2 impl1, ported model/composition	sslp_composition	920	920	920	0
+T2 impl1, ported model/composition	D4F104S1	920	920	920	0
+T2 impl1, ported model/composition	D4F104S1_observed	920	920	920	0
+T2 impl1, ported model/composition	scorability	920	920	920	0
+T2 impl1, ported model/composition	name_note	920	920	920	0
+T2 impl1, ported model/composition	name_by_rule	920	920	920	0
+T2 impl1, ported model/composition	label_status	920	920	920	0
+T2 impl1, ported model/composition	published_label	920	920	920	0
+T2 impl1, ported model/composition	nearest_published	920	920	920	0
+T2 impl1, ported model/composition	nearest_differences	920	920	920	0
+T2 impl1, ported model/composition	sequence_tier	920	920	920	0
+T2 impl1, ported model/composition	sequence_differences	920	920	920	0
+T2 impl1, ported model/composition	window_scorable	920	920	920	0
+T2 impl1, ported model/composition	window_reading	920	920	920	0
+T2 impl1, ported model/composition	window_reading_rows	920	920	920	0
+T2 impl1, ported model/composition	window_shared_both_chromosomes	920	920	920	0
+T2 impl1, ported model/composition	pattern_id	920	920	920	0
+T2 impl1, ported model/composition	pattern_key	920	920	920	0
+T2 impl1, ported model/composition	amp_seq	920	920	920	0
+T3 Data S14	(rows)	920	920	920	0
+T3 Data S14	individual	920	920	920	0
+T3 Data S14	locus	920	920	920	0
+T3 Data S14	end_status	920	920	920	0
+T3 Data S14	config	920	920	920	0
+T3 Data S14	composition	920	920	920	0
+T3 Data S14	structure_class	920	920	920	0
+T3 Data S14	distal_variant	920	920	920	0
+T3 Data S14	pas	920	920	920	0
+T3 Data S14	sslp_size	920	920	920	0
+T3 Data S14	ins8	920	920	920	0
+T3 Data S14	D4F104S1	920	920	920	0
+T3 Data S14	pattern_id	920	920	920	0
+T3 Data S14	window_class	920	920	920	0
+T3 Data S14	window_reading	920	920	920	0
+T3 Data S14	window_chromosome_claim	920	920	920	0
+T3 Data S14	window_letter_claim	920	920	920	0
+T3 Data S14	letter_agrees	920	920	920	0
+T3 Data S14	chromosome_agrees_locus	920	920	920	0
+T3 Data S14	chromosome_agrees_arraytype	920	920	920	0
+T3 Data S14	name_class	920	920	920	0
+T3 Data S14	name_by_rule	920	920	920	0
+T3 Data S14	name_note	920	920	920	0
+T3 Data S14	sequence_check	920	920	920	0
+T3 Data S14	sequence_differences	920	920	920	0
+T3 Data S14	nearest_published	920	920	920	0
+T3 Data S14	nearest_differences	920	920	920	0
+T3 Data S14	B1	920	920	920	0
+T3 Data S14	X1	920	920	920	0
+T3 Data S14	nBpos	920	920	920	0
+T3 Data S14	nBneg	920	920	920	0
+T3 Data S14	nXpos	920	920	920	0
+T3 Data S14	nXneg	920	920	920	0
+T3 Data S14	prox_contig	920	920	920	0
+T3 Data S14	amp_seq	920	920	920	0
+T3 Data S14, ported model/composition	(rows)	920	920	920	0
+T3 Data S14, ported model/composition	individual	920	920	920	0
+T3 Data S14, ported model/composition	locus	920	920	920	0
+T3 Data S14, ported model/composition	end_status	920	920	920	0
+T3 Data S14, ported model/composition	config	920	920	920	0
+T3 Data S14, ported model/composition	composition	920	920	920	0
+T3 Data S14, ported model/composition	structure_class	920	920	920	0
+T3 Data S14, ported model/composition	distal_variant	920	920	920	0
+T3 Data S14, ported model/composition	pas	920	920	920	0
+T3 Data S14, ported model/composition	sslp_size	920	920	920	0
+T3 Data S14, ported model/composition	ins8	920	920	920	0
+T3 Data S14, ported model/composition	D4F104S1	920	920	920	0
+T3 Data S14, ported model/composition	pattern_id	920	920	920	0
+T3 Data S14, ported model/composition	window_class	920	920	920	0
+T3 Data S14, ported model/composition	window_reading	920	920	920	0
+T3 Data S14, ported model/composition	window_chromosome_claim	920	920	920	0
+T3 Data S14, ported model/composition	window_letter_claim	920	920	920	0
+T3 Data S14, ported model/composition	letter_agrees	920	920	920	0
+T3 Data S14, ported model/composition	chromosome_agrees_locus	920	920	920	0
+T3 Data S14, ported model/composition	chromosome_agrees_arraytype	920	920	920	0
+T3 Data S14, ported model/composition	name_class	920	920	920	0
+T3 Data S14, ported model/composition	name_by_rule	920	920	920	0
+T3 Data S14, ported model/composition	name_note	920	920	920	0
+T3 Data S14, ported model/composition	sequence_check	920	920	920	0
+T3 Data S14, ported model/composition	sequence_differences	920	920	920	0
+T3 Data S14, ported model/composition	nearest_published	920	920	920	0
+T3 Data S14, ported model/composition	nearest_differences	920	920	920	0
+T3 Data S14, ported model/composition	B1	920	920	920	0
+T3 Data S14, ported model/composition	X1	920	920	920	0
+T3 Data S14, ported model/composition	nBpos	920	920	920	0
+T3 Data S14, ported model/composition	nBneg	920	920	920	0
+T3 Data S14, ported model/composition	nXpos	920	920	920	0
+T3 Data S14, ported model/composition	nXneg	920	920	920	0
+T3 Data S14, ported model/composition	prox_contig	920	920	920	0
+T3 Data S14, ported model/composition	amp_seq	920	920	920	0
+T4 numbers (solved-table model/composition)	full census|label|letter	1	1	1	0
+T4 numbers (solved-table model/composition)	full census|label|chromosome_vs_locus	1	1	1	0
+T4 numbers (solved-table model/composition)	restricted census|label|letter	1	1	1	0
+T4 numbers (solved-table model/composition)	restricted census|label|chromosome_vs_locus	1	1	1	0
+T4 numbers (solved-table model/composition)	full|placed ends	1	1	1	0
+T4 numbers (solved-table model/composition)	full|scorability|scorable	1	1	1	0
+T4 numbers (solved-table model/composition)	full|scorability|not scorable: distal variant missing	1	1	1	0
+T4 numbers (solved-table model/composition)	full|scorability|not scorable: no probe window	1	1	1	0
+T4 numbers (solved-table model/composition)	full|not scorable (all reasons)	1	1	1	0
+T4 numbers (solved-table model/composition)	full|P10 ends (13, all 4q35)	1	1	1	0
+T4 numbers (ported model/composition)	full census|label|letter	1	1	1	0
+T4 numbers (ported model/composition)	full census|label|chromosome_vs_locus	1	1	1	0
+T4 numbers (ported model/composition)	restricted census|label|letter	1	1	1	0
+T4 numbers (ported model/composition)	restricted census|label|chromosome_vs_locus	1	1	1	0
+T4 numbers (ported model/composition)	full|placed ends	1	1	1	0
+T4 numbers (ported model/composition)	full|scorability|scorable	1	1	1	0
+T4 numbers (ported model/composition)	full|scorability|not scorable: distal variant missing	1	1	1	0
+T4 numbers (ported model/composition)	full|scorability|not scorable: no probe window	1	1	1	0
+T4 numbers (ported model/composition)	full|not scorable (all reasons)	1	1	1	0
+T4 numbers (ported model/composition)	full|P10 ends (13, all 4q35)	1	1	1	0

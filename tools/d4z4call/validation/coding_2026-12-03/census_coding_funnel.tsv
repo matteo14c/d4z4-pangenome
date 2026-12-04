@@ -1,0 +1,2791 @@
+scope	step	description	n
+all	0	copies	242963
+all	1	two homeodomains	42450
+all	2	strong- or alternative-tier hexamer	2033
+all	3	strong-tier hexamer	978
+all	4	ORF >= 403 aa	235
+all	5	full-length (both C-terminal intervals)	234
+HG00097_hap1	0	copies	600
+HG00097_hap1	1	two homeodomains	96
+HG00097_hap1	2	strong- or alternative-tier hexamer	6
+HG00097_hap1	3	strong-tier hexamer	3
+HG00097_hap1	4	ORF >= 403 aa	0
+HG00097_hap1	5	full-length (both C-terminal intervals)	0
+HG00097_hap2	0	copies	587
+HG00097_hap2	1	two homeodomains	120
+HG00097_hap2	2	strong- or alternative-tier hexamer	5
+HG00097_hap2	3	strong-tier hexamer	2
+HG00097_hap2	4	ORF >= 403 aa	1
+HG00097_hap2	5	full-length (both C-terminal intervals)	1
+HG00099_hap1	0	copies	396
+HG00099_hap1	1	two homeodomains	72
+HG00099_hap1	2	strong- or alternative-tier hexamer	2
+HG00099_hap1	3	strong-tier hexamer	0
+HG00099_hap1	4	ORF >= 403 aa	0
+HG00099_hap1	5	full-length (both C-terminal intervals)	0
+HG00099_hap2	0	copies	681
+HG00099_hap2	1	two homeodomains	138
+HG00099_hap2	2	strong- or alternative-tier hexamer	5
+HG00099_hap2	3	strong-tier hexamer	2
+HG00099_hap2	4	ORF >= 403 aa	0
+HG00099_hap2	5	full-length (both C-terminal intervals)	0
+HG00126_hap1	0	copies	557
+HG00126_hap1	1	two homeodomains	94
+HG00126_hap1	2	strong- or alternative-tier hexamer	5
+HG00126_hap1	3	strong-tier hexamer	2
+HG00126_hap1	4	ORF >= 403 aa	1
+HG00126_hap1	5	full-length (both C-terminal intervals)	1
+HG00126_hap2	0	copies	410
+HG00126_hap2	1	two homeodomains	63
+HG00126_hap2	2	strong- or alternative-tier hexamer	3
+HG00126_hap2	3	strong-tier hexamer	2
+HG00126_hap2	4	ORF >= 403 aa	1
+HG00126_hap2	5	full-length (both C-terminal intervals)	1
+HG00128_hap1	0	copies	616
+HG00128_hap1	1	two homeodomains	85
+HG00128_hap1	2	strong- or alternative-tier hexamer	7
+HG00128_hap1	3	strong-tier hexamer	4
+HG00128_hap1	4	ORF >= 403 aa	1
+HG00128_hap1	5	full-length (both C-terminal intervals)	1
+HG00128_hap2	0	copies	458
+HG00128_hap2	1	two homeodomains	78
+HG00128_hap2	2	strong- or alternative-tier hexamer	3
+HG00128_hap2	3	strong-tier hexamer	1
+HG00128_hap2	4	ORF >= 403 aa	0
+HG00128_hap2	5	full-length (both C-terminal intervals)	0
+HG00133_hap1	0	copies	517
+HG00133_hap1	1	two homeodomains	103
+HG00133_hap1	2	strong- or alternative-tier hexamer	5
+HG00133_hap1	3	strong-tier hexamer	3
+HG00133_hap1	4	ORF >= 403 aa	1
+HG00133_hap1	5	full-length (both C-terminal intervals)	1
+HG00133_hap2	0	copies	538
+HG00133_hap2	1	two homeodomains	85
+HG00133_hap2	2	strong- or alternative-tier hexamer	3
+HG00133_hap2	3	strong-tier hexamer	1
+HG00133_hap2	4	ORF >= 403 aa	0
+HG00133_hap2	5	full-length (both C-terminal intervals)	0
+HG00140_hap1	0	copies	605
+HG00140_hap1	1	two homeodomains	108
+HG00140_hap1	2	strong- or alternative-tier hexamer	4
+HG00140_hap1	3	strong-tier hexamer	2
+HG00140_hap1	4	ORF >= 403 aa	0
+HG00140_hap1	5	full-length (both C-terminal intervals)	0
+HG00140_hap2	0	copies	525
+HG00140_hap2	1	two homeodomains	94
+HG00140_hap2	2	strong- or alternative-tier hexamer	3
+HG00140_hap2	3	strong-tier hexamer	1
+HG00140_hap2	4	ORF >= 403 aa	0
+HG00140_hap2	5	full-length (both C-terminal intervals)	0
+HG00146_hap1	0	copies	426
+HG00146_hap1	1	two homeodomains	99
+HG00146_hap1	2	strong- or alternative-tier hexamer	4
+HG00146_hap1	3	strong-tier hexamer	1
+HG00146_hap1	4	ORF >= 403 aa	0
+HG00146_hap1	5	full-length (both C-terminal intervals)	0
+HG00146_hap2	0	copies	760
+HG00146_hap2	1	two homeodomains	135
+HG00146_hap2	2	strong- or alternative-tier hexamer	6
+HG00146_hap2	3	strong-tier hexamer	3
+HG00146_hap2	4	ORF >= 403 aa	0
+HG00146_hap2	5	full-length (both C-terminal intervals)	0
+HG00232_hap1	0	copies	541
+HG00232_hap1	1	two homeodomains	74
+HG00232_hap1	2	strong- or alternative-tier hexamer	3
+HG00232_hap1	3	strong-tier hexamer	2
+HG00232_hap1	4	ORF >= 403 aa	0
+HG00232_hap1	5	full-length (both C-terminal intervals)	0
+HG00232_hap2	0	copies	524
+HG00232_hap2	1	two homeodomains	95
+HG00232_hap2	2	strong- or alternative-tier hexamer	3
+HG00232_hap2	3	strong-tier hexamer	2
+HG00232_hap2	4	ORF >= 403 aa	0
+HG00232_hap2	5	full-length (both C-terminal intervals)	0
+HG00235_hap1	0	copies	413
+HG00235_hap1	1	two homeodomains	78
+HG00235_hap1	2	strong- or alternative-tier hexamer	4
+HG00235_hap1	3	strong-tier hexamer	1
+HG00235_hap1	4	ORF >= 403 aa	1
+HG00235_hap1	5	full-length (both C-terminal intervals)	1
+HG00235_hap2	0	copies	448
+HG00235_hap2	1	two homeodomains	72
+HG00235_hap2	2	strong- or alternative-tier hexamer	4
+HG00235_hap2	3	strong-tier hexamer	3
+HG00235_hap2	4	ORF >= 403 aa	2
+HG00235_hap2	5	full-length (both C-terminal intervals)	2
+HG00253_hap1	0	copies	453
+HG00253_hap1	1	two homeodomains	83
+HG00253_hap1	2	strong- or alternative-tier hexamer	6
+HG00253_hap1	3	strong-tier hexamer	3
+HG00253_hap1	4	ORF >= 403 aa	1
+HG00253_hap1	5	full-length (both C-terminal intervals)	0
+HG00253_hap2	0	copies	543
+HG00253_hap2	1	two homeodomains	90
+HG00253_hap2	2	strong- or alternative-tier hexamer	5
+HG00253_hap2	3	strong-tier hexamer	2
+HG00253_hap2	4	ORF >= 403 aa	1
+HG00253_hap2	5	full-length (both C-terminal intervals)	1
+HG00272_hap1	0	copies	573
+HG00272_hap1	1	two homeodomains	117
+HG00272_hap1	2	strong- or alternative-tier hexamer	4
+HG00272_hap1	3	strong-tier hexamer	1
+HG00272_hap1	4	ORF >= 403 aa	0
+HG00272_hap1	5	full-length (both C-terminal intervals)	0
+HG00272_hap2	0	copies	536
+HG00272_hap2	1	two homeodomains	76
+HG00272_hap2	2	strong- or alternative-tier hexamer	4
+HG00272_hap2	3	strong-tier hexamer	2
+HG00272_hap2	4	ORF >= 403 aa	0
+HG00272_hap2	5	full-length (both C-terminal intervals)	0
+HG00280_hap1	0	copies	597
+HG00280_hap1	1	two homeodomains	117
+HG00280_hap1	2	strong- or alternative-tier hexamer	6
+HG00280_hap1	3	strong-tier hexamer	3
+HG00280_hap1	4	ORF >= 403 aa	1
+HG00280_hap1	5	full-length (both C-terminal intervals)	1
+HG00280_hap2	0	copies	570
+HG00280_hap2	1	two homeodomains	194
+HG00280_hap2	2	strong- or alternative-tier hexamer	7
+HG00280_hap2	3	strong-tier hexamer	2
+HG00280_hap2	4	ORF >= 403 aa	1
+HG00280_hap2	5	full-length (both C-terminal intervals)	1
+HG00290_hap1	0	copies	454
+HG00290_hap1	1	two homeodomains	69
+HG00290_hap1	2	strong- or alternative-tier hexamer	2
+HG00290_hap1	3	strong-tier hexamer	1
+HG00290_hap1	4	ORF >= 403 aa	0
+HG00290_hap1	5	full-length (both C-terminal intervals)	0
+HG00290_hap2	0	copies	541
+HG00290_hap2	1	two homeodomains	65
+HG00290_hap2	2	strong- or alternative-tier hexamer	7
+HG00290_hap2	3	strong-tier hexamer	3
+HG00290_hap2	4	ORF >= 403 aa	0
+HG00290_hap2	5	full-length (both C-terminal intervals)	0
+HG00320_hap1	0	copies	515
+HG00320_hap1	1	two homeodomains	84
+HG00320_hap1	2	strong- or alternative-tier hexamer	5
+HG00320_hap1	3	strong-tier hexamer	2
+HG00320_hap1	4	ORF >= 403 aa	1
+HG00320_hap1	5	full-length (both C-terminal intervals)	1
+HG00320_hap2	0	copies	475
+HG00320_hap2	1	two homeodomains	85
+HG00320_hap2	2	strong- or alternative-tier hexamer	4
+HG00320_hap2	3	strong-tier hexamer	2
+HG00320_hap2	4	ORF >= 403 aa	0
+HG00320_hap2	5	full-length (both C-terminal intervals)	0
+HG00321_hap1	0	copies	597
+HG00321_hap1	1	two homeodomains	99
+HG00321_hap1	2	strong- or alternative-tier hexamer	5
+HG00321_hap1	3	strong-tier hexamer	3
+HG00321_hap1	4	ORF >= 403 aa	1
+HG00321_hap1	5	full-length (both C-terminal intervals)	1
+HG00321_hap2	0	copies	556
+HG00321_hap2	1	two homeodomains	86
+HG00321_hap2	2	strong- or alternative-tier hexamer	6
+HG00321_hap2	3	strong-tier hexamer	4
+HG00321_hap2	4	ORF >= 403 aa	1
+HG00321_hap2	5	full-length (both C-terminal intervals)	1
+HG00323_hap1	0	copies	537
+HG00323_hap1	1	two homeodomains	88
+HG00323_hap1	2	strong- or alternative-tier hexamer	5
+HG00323_hap1	3	strong-tier hexamer	2
+HG00323_hap1	4	ORF >= 403 aa	1
+HG00323_hap1	5	full-length (both C-terminal intervals)	1
+HG00323_hap2	0	copies	495
+HG00323_hap2	1	two homeodomains	111
+HG00323_hap2	2	strong- or alternative-tier hexamer	3
+HG00323_hap2	3	strong-tier hexamer	1
+HG00323_hap2	4	ORF >= 403 aa	0
+HG00323_hap2	5	full-length (both C-terminal intervals)	0
+HG00329_hap1	0	copies	486
+HG00329_hap1	1	two homeodomains	69
+HG00329_hap1	2	strong- or alternative-tier hexamer	5
+HG00329_hap1	3	strong-tier hexamer	3
+HG00329_hap1	4	ORF >= 403 aa	1
+HG00329_hap1	5	full-length (both C-terminal intervals)	1
+HG00329_hap2	0	copies	607
+HG00329_hap2	1	two homeodomains	108
+HG00329_hap2	2	strong- or alternative-tier hexamer	6
+HG00329_hap2	3	strong-tier hexamer	4
+HG00329_hap2	4	ORF >= 403 aa	1
+HG00329_hap2	5	full-length (both C-terminal intervals)	1
+HG00344_hap1	0	copies	658
+HG00344_hap1	1	two homeodomains	140
+HG00344_hap1	2	strong- or alternative-tier hexamer	5
+HG00344_hap1	3	strong-tier hexamer	2
+HG00344_hap1	4	ORF >= 403 aa	0
+HG00344_hap1	5	full-length (both C-terminal intervals)	0
+HG00344_hap2	0	copies	398
+HG00344_hap2	1	two homeodomains	88
+HG00344_hap2	2	strong- or alternative-tier hexamer	2
+HG00344_hap2	3	strong-tier hexamer	1
+HG00344_hap2	4	ORF >= 403 aa	0
+HG00344_hap2	5	full-length (both C-terminal intervals)	0
+HG00350_hap1	0	copies	491
+HG00350_hap1	1	two homeodomains	68
+HG00350_hap1	2	strong- or alternative-tier hexamer	5
+HG00350_hap1	3	strong-tier hexamer	3
+HG00350_hap1	4	ORF >= 403 aa	0
+HG00350_hap1	5	full-length (both C-terminal intervals)	0
+HG00350_hap2	0	copies	521
+HG00350_hap2	1	two homeodomains	81
+HG00350_hap2	2	strong- or alternative-tier hexamer	4
+HG00350_hap2	3	strong-tier hexamer	2
+HG00350_hap2	4	ORF >= 403 aa	1
+HG00350_hap2	5	full-length (both C-terminal intervals)	1
+HG00408_mat	0	copies	596
+HG00408_mat	1	two homeodomains	114
+HG00408_mat	2	strong- or alternative-tier hexamer	5
+HG00408_mat	3	strong-tier hexamer	2
+HG00408_mat	4	ORF >= 403 aa	0
+HG00408_mat	5	full-length (both C-terminal intervals)	0
+HG00408_pat	0	copies	517
+HG00408_pat	1	two homeodomains	68
+HG00408_pat	2	strong- or alternative-tier hexamer	3
+HG00408_pat	3	strong-tier hexamer	2
+HG00408_pat	4	ORF >= 403 aa	1
+HG00408_pat	5	full-length (both C-terminal intervals)	1
+HG00423_mat	0	copies	513
+HG00423_mat	1	two homeodomains	70
+HG00423_mat	2	strong- or alternative-tier hexamer	6
+HG00423_mat	3	strong-tier hexamer	2
+HG00423_mat	4	ORF >= 403 aa	0
+HG00423_mat	5	full-length (both C-terminal intervals)	0
+HG00423_pat	0	copies	377
+HG00423_pat	1	two homeodomains	77
+HG00423_pat	2	strong- or alternative-tier hexamer	1
+HG00423_pat	3	strong-tier hexamer	0
+HG00423_pat	4	ORF >= 403 aa	0
+HG00423_pat	5	full-length (both C-terminal intervals)	0
+HG00438_mat	0	copies	525
+HG00438_mat	1	two homeodomains	88
+HG00438_mat	2	strong- or alternative-tier hexamer	3
+HG00438_mat	3	strong-tier hexamer	2
+HG00438_mat	4	ORF >= 403 aa	1
+HG00438_mat	5	full-length (both C-terminal intervals)	1
+HG00438_pat	0	copies	533
+HG00438_pat	1	two homeodomains	73
+HG00438_pat	2	strong- or alternative-tier hexamer	5
+HG00438_pat	3	strong-tier hexamer	2
+HG00438_pat	4	ORF >= 403 aa	1
+HG00438_pat	5	full-length (both C-terminal intervals)	1
+HG00544_mat	0	copies	508
+HG00544_mat	1	two homeodomains	78
+HG00544_mat	2	strong- or alternative-tier hexamer	3
+HG00544_mat	3	strong-tier hexamer	1
+HG00544_mat	4	ORF >= 403 aa	1
+HG00544_mat	5	full-length (both C-terminal intervals)	1
+HG00544_pat	0	copies	573
+HG00544_pat	1	two homeodomains	77
+HG00544_pat	2	strong- or alternative-tier hexamer	7
+HG00544_pat	3	strong-tier hexamer	4
+HG00544_pat	4	ORF >= 403 aa	1
+HG00544_pat	5	full-length (both C-terminal intervals)	1
+HG00558_mat	0	copies	552
+HG00558_mat	1	two homeodomains	100
+HG00558_mat	2	strong- or alternative-tier hexamer	5
+HG00558_mat	3	strong-tier hexamer	3
+HG00558_mat	4	ORF >= 403 aa	1
+HG00558_mat	5	full-length (both C-terminal intervals)	1
+HG00558_pat	0	copies	607
+HG00558_pat	1	two homeodomains	134
+HG00558_pat	2	strong- or alternative-tier hexamer	7
+HG00558_pat	3	strong-tier hexamer	5
+HG00558_pat	4	ORF >= 403 aa	1
+HG00558_pat	5	full-length (both C-terminal intervals)	1
+HG00597_mat	0	copies	487
+HG00597_mat	1	two homeodomains	92
+HG00597_mat	2	strong- or alternative-tier hexamer	5
+HG00597_mat	3	strong-tier hexamer	2
+HG00597_mat	4	ORF >= 403 aa	1
+HG00597_mat	5	full-length (both C-terminal intervals)	1
+HG00597_pat	0	copies	407
+HG00597_pat	1	two homeodomains	68
+HG00597_pat	2	strong- or alternative-tier hexamer	1
+HG00597_pat	3	strong-tier hexamer	0
+HG00597_pat	4	ORF >= 403 aa	0
+HG00597_pat	5	full-length (both C-terminal intervals)	0
+HG005_mat	0	copies	545
+HG005_mat	1	two homeodomains	97
+HG005_mat	2	strong- or alternative-tier hexamer	4
+HG005_mat	3	strong-tier hexamer	2
+HG005_mat	4	ORF >= 403 aa	0
+HG005_mat	5	full-length (both C-terminal intervals)	0
+HG005_pat	0	copies	472
+HG005_pat	1	two homeodomains	106
+HG005_pat	2	strong- or alternative-tier hexamer	3
+HG005_pat	3	strong-tier hexamer	2
+HG005_pat	4	ORF >= 403 aa	1
+HG005_pat	5	full-length (both C-terminal intervals)	1
+HG00609_mat	0	copies	546
+HG00609_mat	1	two homeodomains	80
+HG00609_mat	2	strong- or alternative-tier hexamer	7
+HG00609_mat	3	strong-tier hexamer	3
+HG00609_mat	4	ORF >= 403 aa	0
+HG00609_mat	5	full-length (both C-terminal intervals)	0
+HG00609_pat	0	copies	478
+HG00609_pat	1	two homeodomains	68
+HG00609_pat	2	strong- or alternative-tier hexamer	3
+HG00609_pat	3	strong-tier hexamer	1
+HG00609_pat	4	ORF >= 403 aa	0
+HG00609_pat	5	full-length (both C-terminal intervals)	0
+HG00621_mat	0	copies	458
+HG00621_mat	1	two homeodomains	69
+HG00621_mat	2	strong- or alternative-tier hexamer	3
+HG00621_mat	3	strong-tier hexamer	1
+HG00621_mat	4	ORF >= 403 aa	0
+HG00621_mat	5	full-length (both C-terminal intervals)	0
+HG00621_pat	0	copies	437
+HG00621_pat	1	two homeodomains	57
+HG00621_pat	2	strong- or alternative-tier hexamer	3
+HG00621_pat	3	strong-tier hexamer	2
+HG00621_pat	4	ORF >= 403 aa	1
+HG00621_pat	5	full-length (both C-terminal intervals)	1
+HG00639_mat	0	copies	566
+HG00639_mat	1	two homeodomains	91
+HG00639_mat	2	strong- or alternative-tier hexamer	5
+HG00639_mat	3	strong-tier hexamer	2
+HG00639_mat	4	ORF >= 403 aa	1
+HG00639_mat	5	full-length (both C-terminal intervals)	1
+HG00639_pat	0	copies	580
+HG00639_pat	1	two homeodomains	103
+HG00639_pat	2	strong- or alternative-tier hexamer	8
+HG00639_pat	3	strong-tier hexamer	5
+HG00639_pat	4	ORF >= 403 aa	1
+HG00639_pat	5	full-length (both C-terminal intervals)	1
+HG00642_mat	0	copies	562
+HG00642_mat	1	two homeodomains	110
+HG00642_mat	2	strong- or alternative-tier hexamer	5
+HG00642_mat	3	strong-tier hexamer	2
+HG00642_mat	4	ORF >= 403 aa	0
+HG00642_mat	5	full-length (both C-terminal intervals)	0
+HG00642_pat	0	copies	580
+HG00642_pat	1	two homeodomains	133
+HG00642_pat	2	strong- or alternative-tier hexamer	4
+HG00642_pat	3	strong-tier hexamer	2
+HG00642_pat	4	ORF >= 403 aa	0
+HG00642_pat	5	full-length (both C-terminal intervals)	0
+HG00658_mat	0	copies	510
+HG00658_mat	1	two homeodomains	69
+HG00658_mat	2	strong- or alternative-tier hexamer	5
+HG00658_mat	3	strong-tier hexamer	2
+HG00658_mat	4	ORF >= 403 aa	0
+HG00658_mat	5	full-length (both C-terminal intervals)	0
+HG00658_pat	0	copies	410
+HG00658_pat	1	two homeodomains	75
+HG00658_pat	2	strong- or alternative-tier hexamer	3
+HG00658_pat	3	strong-tier hexamer	0
+HG00658_pat	4	ORF >= 403 aa	0
+HG00658_pat	5	full-length (both C-terminal intervals)	0
+HG00673_mat	0	copies	499
+HG00673_mat	1	two homeodomains	74
+HG00673_mat	2	strong- or alternative-tier hexamer	4
+HG00673_mat	3	strong-tier hexamer	2
+HG00673_mat	4	ORF >= 403 aa	0
+HG00673_mat	5	full-length (both C-terminal intervals)	0
+HG00673_pat	0	copies	327
+HG00673_pat	1	two homeodomains	65
+HG00673_pat	2	strong- or alternative-tier hexamer	1
+HG00673_pat	3	strong-tier hexamer	0
+HG00673_pat	4	ORF >= 403 aa	0
+HG00673_pat	5	full-length (both C-terminal intervals)	0
+HG00706_mat	0	copies	474
+HG00706_mat	1	two homeodomains	66
+HG00706_mat	2	strong- or alternative-tier hexamer	2
+HG00706_mat	3	strong-tier hexamer	1
+HG00706_mat	4	ORF >= 403 aa	0
+HG00706_mat	5	full-length (both C-terminal intervals)	0
+HG00706_pat	0	copies	528
+HG00706_pat	1	two homeodomains	89
+HG00706_pat	2	strong- or alternative-tier hexamer	5
+HG00706_pat	3	strong-tier hexamer	2
+HG00706_pat	4	ORF >= 403 aa	0
+HG00706_pat	5	full-length (both C-terminal intervals)	0
+HG00733_mat	0	copies	530
+HG00733_mat	1	two homeodomains	71
+HG00733_mat	2	strong- or alternative-tier hexamer	4
+HG00733_mat	3	strong-tier hexamer	1
+HG00733_mat	4	ORF >= 403 aa	0
+HG00733_mat	5	full-length (both C-terminal intervals)	0
+HG00733_pat	0	copies	569
+HG00733_pat	1	two homeodomains	111
+HG00733_pat	2	strong- or alternative-tier hexamer	7
+HG00733_pat	3	strong-tier hexamer	3
+HG00733_pat	4	ORF >= 403 aa	1
+HG00733_pat	5	full-length (both C-terminal intervals)	1
+HG00735_mat	0	copies	499
+HG00735_mat	1	two homeodomains	91
+HG00735_mat	2	strong- or alternative-tier hexamer	6
+HG00735_mat	3	strong-tier hexamer	2
+HG00735_mat	4	ORF >= 403 aa	0
+HG00735_mat	5	full-length (both C-terminal intervals)	0
+HG00735_pat	0	copies	613
+HG00735_pat	1	two homeodomains	102
+HG00735_pat	2	strong- or alternative-tier hexamer	5
+HG00735_pat	3	strong-tier hexamer	3
+HG00735_pat	4	ORF >= 403 aa	1
+HG00735_pat	5	full-length (both C-terminal intervals)	1
+HG00738_mat	0	copies	451
+HG00738_mat	1	two homeodomains	71
+HG00738_mat	2	strong- or alternative-tier hexamer	2
+HG00738_mat	3	strong-tier hexamer	0
+HG00738_mat	4	ORF >= 403 aa	0
+HG00738_mat	5	full-length (both C-terminal intervals)	0
+HG00738_pat	0	copies	361
+HG00738_pat	1	two homeodomains	64
+HG00738_pat	2	strong- or alternative-tier hexamer	1
+HG00738_pat	3	strong-tier hexamer	0
+HG00738_pat	4	ORF >= 403 aa	0
+HG00738_pat	5	full-length (both C-terminal intervals)	0
+HG00741_mat	0	copies	558
+HG00741_mat	1	two homeodomains	69
+HG00741_mat	2	strong- or alternative-tier hexamer	4
+HG00741_mat	3	strong-tier hexamer	2
+HG00741_mat	4	ORF >= 403 aa	0
+HG00741_mat	5	full-length (both C-terminal intervals)	0
+HG00741_pat	0	copies	497
+HG00741_pat	1	two homeodomains	79
+HG00741_pat	2	strong- or alternative-tier hexamer	4
+HG00741_pat	3	strong-tier hexamer	2
+HG00741_pat	4	ORF >= 403 aa	1
+HG00741_pat	5	full-length (both C-terminal intervals)	1
+HG01071_mat	0	copies	502
+HG01071_mat	1	two homeodomains	87
+HG01071_mat	2	strong- or alternative-tier hexamer	4
+HG01071_mat	3	strong-tier hexamer	1
+HG01071_mat	4	ORF >= 403 aa	1
+HG01071_mat	5	full-length (both C-terminal intervals)	1
+HG01071_pat	0	copies	466
+HG01071_pat	1	two homeodomains	96
+HG01071_pat	2	strong- or alternative-tier hexamer	2
+HG01071_pat	3	strong-tier hexamer	0
+HG01071_pat	4	ORF >= 403 aa	0
+HG01071_pat	5	full-length (both C-terminal intervals)	0
+HG01074_mat	0	copies	507
+HG01074_mat	1	two homeodomains	79
+HG01074_mat	2	strong- or alternative-tier hexamer	4
+HG01074_mat	3	strong-tier hexamer	2
+HG01074_mat	4	ORF >= 403 aa	1
+HG01074_mat	5	full-length (both C-terminal intervals)	1
+HG01074_pat	0	copies	495
+HG01074_pat	1	two homeodomains	60
+HG01074_pat	2	strong- or alternative-tier hexamer	4
+HG01074_pat	3	strong-tier hexamer	2
+HG01074_pat	4	ORF >= 403 aa	0
+HG01074_pat	5	full-length (both C-terminal intervals)	0
+HG01081_mat	0	copies	586
+HG01081_mat	1	two homeodomains	89
+HG01081_mat	2	strong- or alternative-tier hexamer	6
+HG01081_mat	3	strong-tier hexamer	4
+HG01081_mat	4	ORF >= 403 aa	1
+HG01081_mat	5	full-length (both C-terminal intervals)	1
+HG01081_pat	0	copies	453
+HG01081_pat	1	two homeodomains	64
+HG01081_pat	2	strong- or alternative-tier hexamer	4
+HG01081_pat	3	strong-tier hexamer	2
+HG01081_pat	4	ORF >= 403 aa	1
+HG01081_pat	5	full-length (both C-terminal intervals)	1
+HG01099_mat	0	copies	633
+HG01099_mat	1	two homeodomains	136
+HG01099_mat	2	strong- or alternative-tier hexamer	7
+HG01099_mat	3	strong-tier hexamer	3
+HG01099_mat	4	ORF >= 403 aa	1
+HG01099_mat	5	full-length (both C-terminal intervals)	1
+HG01099_pat	0	copies	469
+HG01099_pat	1	two homeodomains	116
+HG01099_pat	2	strong- or alternative-tier hexamer	2
+HG01099_pat	3	strong-tier hexamer	0
+HG01099_pat	4	ORF >= 403 aa	0
+HG01099_pat	5	full-length (both C-terminal intervals)	0
+HG01106_mat	0	copies	454
+HG01106_mat	1	two homeodomains	67
+HG01106_mat	2	strong- or alternative-tier hexamer	3
+HG01106_mat	3	strong-tier hexamer	0
+HG01106_mat	4	ORF >= 403 aa	0
+HG01106_mat	5	full-length (both C-terminal intervals)	0
+HG01106_pat	0	copies	460
+HG01106_pat	1	two homeodomains	88
+HG01106_pat	2	strong- or alternative-tier hexamer	3
+HG01106_pat	3	strong-tier hexamer	1
+HG01106_pat	4	ORF >= 403 aa	1
+HG01106_pat	5	full-length (both C-terminal intervals)	1
+HG01109_mat	0	copies	645
+HG01109_mat	1	two homeodomains	77
+HG01109_mat	2	strong- or alternative-tier hexamer	7
+HG01109_mat	3	strong-tier hexamer	5
+HG01109_mat	4	ORF >= 403 aa	1
+HG01109_mat	5	full-length (both C-terminal intervals)	1
+HG01109_pat	0	copies	543
+HG01109_pat	1	two homeodomains	84
+HG01109_pat	2	strong- or alternative-tier hexamer	3
+HG01109_pat	3	strong-tier hexamer	2
+HG01109_pat	4	ORF >= 403 aa	0
+HG01109_pat	5	full-length (both C-terminal intervals)	0
+HG01123_mat	0	copies	466
+HG01123_mat	1	two homeodomains	86
+HG01123_mat	2	strong- or alternative-tier hexamer	5
+HG01123_mat	3	strong-tier hexamer	1
+HG01123_mat	4	ORF >= 403 aa	0
+HG01123_mat	5	full-length (both C-terminal intervals)	0
+HG01123_pat	0	copies	417
+HG01123_pat	1	two homeodomains	59
+HG01123_pat	2	strong- or alternative-tier hexamer	3
+HG01123_pat	3	strong-tier hexamer	1
+HG01123_pat	4	ORF >= 403 aa	0
+HG01123_pat	5	full-length (both C-terminal intervals)	0
+HG01150_mat	0	copies	585
+HG01150_mat	1	two homeodomains	108
+HG01150_mat	2	strong- or alternative-tier hexamer	5
+HG01150_mat	3	strong-tier hexamer	3
+HG01150_mat	4	ORF >= 403 aa	1
+HG01150_mat	5	full-length (both C-terminal intervals)	1
+HG01150_pat	0	copies	569
+HG01150_pat	1	two homeodomains	93
+HG01150_pat	2	strong- or alternative-tier hexamer	6
+HG01150_pat	3	strong-tier hexamer	4
+HG01150_pat	4	ORF >= 403 aa	1
+HG01150_pat	5	full-length (both C-terminal intervals)	1
+HG01167_hap1	0	copies	583
+HG01167_hap1	1	two homeodomains	92
+HG01167_hap1	2	strong- or alternative-tier hexamer	5
+HG01167_hap1	3	strong-tier hexamer	2
+HG01167_hap1	4	ORF >= 403 aa	0
+HG01167_hap1	5	full-length (both C-terminal intervals)	0
+HG01167_hap2	0	copies	491
+HG01167_hap2	1	two homeodomains	87
+HG01167_hap2	2	strong- or alternative-tier hexamer	6
+HG01167_hap2	3	strong-tier hexamer	3
+HG01167_hap2	4	ORF >= 403 aa	0
+HG01167_hap2	5	full-length (both C-terminal intervals)	0
+HG01175_mat	0	copies	556
+HG01175_mat	1	two homeodomains	100
+HG01175_mat	2	strong- or alternative-tier hexamer	8
+HG01175_mat	3	strong-tier hexamer	3
+HG01175_mat	4	ORF >= 403 aa	1
+HG01175_mat	5	full-length (both C-terminal intervals)	1
+HG01175_pat	0	copies	519
+HG01175_pat	1	two homeodomains	89
+HG01175_pat	2	strong- or alternative-tier hexamer	7
+HG01175_pat	3	strong-tier hexamer	1
+HG01175_pat	4	ORF >= 403 aa	0
+HG01175_pat	5	full-length (both C-terminal intervals)	0
+HG01192_mat	0	copies	376
+HG01192_mat	1	two homeodomains	70
+HG01192_mat	2	strong- or alternative-tier hexamer	2
+HG01192_mat	3	strong-tier hexamer	1
+HG01192_mat	4	ORF >= 403 aa	1
+HG01192_mat	5	full-length (both C-terminal intervals)	1
+HG01192_pat	0	copies	373
+HG01192_pat	1	two homeodomains	87
+HG01192_pat	2	strong- or alternative-tier hexamer	2
+HG01192_pat	3	strong-tier hexamer	0
+HG01192_pat	4	ORF >= 403 aa	0
+HG01192_pat	5	full-length (both C-terminal intervals)	0
+HG01243_mat	0	copies	637
+HG01243_mat	1	two homeodomains	90
+HG01243_mat	2	strong- or alternative-tier hexamer	7
+HG01243_mat	3	strong-tier hexamer	4
+HG01243_mat	4	ORF >= 403 aa	0
+HG01243_mat	5	full-length (both C-terminal intervals)	0
+HG01243_pat	0	copies	535
+HG01243_pat	1	two homeodomains	82
+HG01243_pat	2	strong- or alternative-tier hexamer	3
+HG01243_pat	3	strong-tier hexamer	2
+HG01243_pat	4	ORF >= 403 aa	0
+HG01243_pat	5	full-length (both C-terminal intervals)	0
+HG01252_mat	0	copies	557
+HG01252_mat	1	two homeodomains	77
+HG01252_mat	2	strong- or alternative-tier hexamer	6
+HG01252_mat	3	strong-tier hexamer	3
+HG01252_mat	4	ORF >= 403 aa	1
+HG01252_mat	5	full-length (both C-terminal intervals)	1
+HG01252_pat	0	copies	526
+HG01252_pat	1	two homeodomains	79
+HG01252_pat	2	strong- or alternative-tier hexamer	4
+HG01252_pat	3	strong-tier hexamer	2
+HG01252_pat	4	ORF >= 403 aa	0
+HG01252_pat	5	full-length (both C-terminal intervals)	0
+HG01255_mat	0	copies	519
+HG01255_mat	1	two homeodomains	70
+HG01255_mat	2	strong- or alternative-tier hexamer	3
+HG01255_mat	3	strong-tier hexamer	1
+HG01255_mat	4	ORF >= 403 aa	0
+HG01255_mat	5	full-length (both C-terminal intervals)	0
+HG01255_pat	0	copies	522
+HG01255_pat	1	two homeodomains	71
+HG01255_pat	2	strong- or alternative-tier hexamer	5
+HG01255_pat	3	strong-tier hexamer	3
+HG01255_pat	4	ORF >= 403 aa	1
+HG01255_pat	5	full-length (both C-terminal intervals)	1
+HG01258_mat	0	copies	542
+HG01258_mat	1	two homeodomains	115
+HG01258_mat	2	strong- or alternative-tier hexamer	5
+HG01258_mat	3	strong-tier hexamer	1
+HG01258_mat	4	ORF >= 403 aa	0
+HG01258_mat	5	full-length (both C-terminal intervals)	0
+HG01258_pat	0	copies	495
+HG01258_pat	1	two homeodomains	88
+HG01258_pat	2	strong- or alternative-tier hexamer	2
+HG01258_pat	3	strong-tier hexamer	0
+HG01258_pat	4	ORF >= 403 aa	0
+HG01258_pat	5	full-length (both C-terminal intervals)	0
+HG01261_mat	0	copies	585
+HG01261_mat	1	two homeodomains	103
+HG01261_mat	2	strong- or alternative-tier hexamer	6
+HG01261_mat	3	strong-tier hexamer	2
+HG01261_mat	4	ORF >= 403 aa	0
+HG01261_mat	5	full-length (both C-terminal intervals)	0
+HG01261_pat	0	copies	495
+HG01261_pat	1	two homeodomains	80
+HG01261_pat	2	strong- or alternative-tier hexamer	2
+HG01261_pat	3	strong-tier hexamer	0
+HG01261_pat	4	ORF >= 403 aa	0
+HG01261_pat	5	full-length (both C-terminal intervals)	0
+HG01346_mat	0	copies	511
+HG01346_mat	1	two homeodomains	77
+HG01346_mat	2	strong- or alternative-tier hexamer	5
+HG01346_mat	3	strong-tier hexamer	2
+HG01346_mat	4	ORF >= 403 aa	0
+HG01346_mat	5	full-length (both C-terminal intervals)	0
+HG01346_pat	0	copies	602
+HG01346_pat	1	two homeodomains	124
+HG01346_pat	2	strong- or alternative-tier hexamer	6
+HG01346_pat	3	strong-tier hexamer	2
+HG01346_pat	4	ORF >= 403 aa	0
+HG01346_pat	5	full-length (both C-terminal intervals)	0
+HG01358_mat	0	copies	548
+HG01358_mat	1	two homeodomains	79
+HG01358_mat	2	strong- or alternative-tier hexamer	5
+HG01358_mat	3	strong-tier hexamer	2
+HG01358_mat	4	ORF >= 403 aa	0
+HG01358_mat	5	full-length (both C-terminal intervals)	0
+HG01358_pat	0	copies	524
+HG01358_pat	1	two homeodomains	71
+HG01358_pat	2	strong- or alternative-tier hexamer	6
+HG01358_pat	3	strong-tier hexamer	4
+HG01358_pat	4	ORF >= 403 aa	1
+HG01358_pat	5	full-length (both C-terminal intervals)	1
+HG01361_mat	0	copies	448
+HG01361_mat	1	two homeodomains	75
+HG01361_mat	2	strong- or alternative-tier hexamer	4
+HG01361_mat	3	strong-tier hexamer	2
+HG01361_mat	4	ORF >= 403 aa	0
+HG01361_mat	5	full-length (both C-terminal intervals)	0
+HG01361_pat	0	copies	647
+HG01361_pat	1	two homeodomains	135
+HG01361_pat	2	strong- or alternative-tier hexamer	6
+HG01361_pat	3	strong-tier hexamer	3
+HG01361_pat	4	ORF >= 403 aa	0
+HG01361_pat	5	full-length (both C-terminal intervals)	0
+HG01433_mat	0	copies	582
+HG01433_mat	1	two homeodomains	79
+HG01433_mat	2	strong- or alternative-tier hexamer	6
+HG01433_mat	3	strong-tier hexamer	3
+HG01433_mat	4	ORF >= 403 aa	0
+HG01433_mat	5	full-length (both C-terminal intervals)	0
+HG01433_pat	0	copies	520
+HG01433_pat	1	two homeodomains	98
+HG01433_pat	2	strong- or alternative-tier hexamer	3
+HG01433_pat	3	strong-tier hexamer	1
+HG01433_pat	4	ORF >= 403 aa	1
+HG01433_pat	5	full-length (both C-terminal intervals)	1
+HG01496_mat	0	copies	456
+HG01496_mat	1	two homeodomains	71
+HG01496_mat	2	strong- or alternative-tier hexamer	2
+HG01496_mat	3	strong-tier hexamer	1
+HG01496_mat	4	ORF >= 403 aa	0
+HG01496_mat	5	full-length (both C-terminal intervals)	0
+HG01496_pat	0	copies	589
+HG01496_pat	1	two homeodomains	129
+HG01496_pat	2	strong- or alternative-tier hexamer	6
+HG01496_pat	3	strong-tier hexamer	2
+HG01496_pat	4	ORF >= 403 aa	0
+HG01496_pat	5	full-length (both C-terminal intervals)	0
+HG01530_hap1	0	copies	359
+HG01530_hap1	1	two homeodomains	67
+HG01530_hap1	2	strong- or alternative-tier hexamer	2
+HG01530_hap1	3	strong-tier hexamer	0
+HG01530_hap1	4	ORF >= 403 aa	0
+HG01530_hap1	5	full-length (both C-terminal intervals)	0
+HG01530_hap2	0	copies	564
+HG01530_hap2	1	two homeodomains	113
+HG01530_hap2	2	strong- or alternative-tier hexamer	4
+HG01530_hap2	3	strong-tier hexamer	2
+HG01530_hap2	4	ORF >= 403 aa	1
+HG01530_hap2	5	full-length (both C-terminal intervals)	1
+HG01784_hap1	0	copies	575
+HG01784_hap1	1	two homeodomains	94
+HG01784_hap1	2	strong- or alternative-tier hexamer	3
+HG01784_hap1	3	strong-tier hexamer	1
+HG01784_hap1	4	ORF >= 403 aa	0
+HG01784_hap1	5	full-length (both C-terminal intervals)	0
+HG01784_hap2	0	copies	591
+HG01784_hap2	1	two homeodomains	106
+HG01784_hap2	2	strong- or alternative-tier hexamer	3
+HG01784_hap2	3	strong-tier hexamer	2
+HG01784_hap2	4	ORF >= 403 aa	0
+HG01784_hap2	5	full-length (both C-terminal intervals)	0
+HG01786_hap1	0	copies	505
+HG01786_hap1	1	two homeodomains	66
+HG01786_hap1	2	strong- or alternative-tier hexamer	5
+HG01786_hap1	3	strong-tier hexamer	3
+HG01786_hap1	4	ORF >= 403 aa	0
+HG01786_hap1	5	full-length (both C-terminal intervals)	0
+HG01786_hap2	0	copies	595
+HG01786_hap2	1	two homeodomains	108
+HG01786_hap2	2	strong- or alternative-tier hexamer	5
+HG01786_hap2	3	strong-tier hexamer	2
+HG01786_hap2	4	ORF >= 403 aa	1
+HG01786_hap2	5	full-length (both C-terminal intervals)	1
+HG01884_mat	0	copies	752
+HG01884_mat	1	two homeodomains	110
+HG01884_mat	2	strong- or alternative-tier hexamer	7
+HG01884_mat	3	strong-tier hexamer	4
+HG01884_mat	4	ORF >= 403 aa	1
+HG01884_mat	5	full-length (both C-terminal intervals)	1
+HG01884_pat	0	copies	681
+HG01884_pat	1	two homeodomains	101
+HG01884_pat	2	strong- or alternative-tier hexamer	6
+HG01884_pat	3	strong-tier hexamer	3
+HG01884_pat	4	ORF >= 403 aa	0
+HG01884_pat	5	full-length (both C-terminal intervals)	0
+HG01891_mat	0	copies	584
+HG01891_mat	1	two homeodomains	100
+HG01891_mat	2	strong- or alternative-tier hexamer	6
+HG01891_mat	3	strong-tier hexamer	3
+HG01891_mat	4	ORF >= 403 aa	0
+HG01891_mat	5	full-length (both C-terminal intervals)	0
+HG01891_pat	0	copies	529
+HG01891_pat	1	two homeodomains	103
+HG01891_pat	2	strong- or alternative-tier hexamer	5
+HG01891_pat	3	strong-tier hexamer	3
+HG01891_pat	4	ORF >= 403 aa	1
+HG01891_pat	5	full-length (both C-terminal intervals)	1
+HG01928_mat	0	copies	505
+HG01928_mat	1	two homeodomains	92
+HG01928_mat	2	strong- or alternative-tier hexamer	5
+HG01928_mat	3	strong-tier hexamer	2
+HG01928_mat	4	ORF >= 403 aa	0
+HG01928_mat	5	full-length (both C-terminal intervals)	0
+HG01928_pat	0	copies	597
+HG01928_pat	1	two homeodomains	95
+HG01928_pat	2	strong- or alternative-tier hexamer	7
+HG01928_pat	3	strong-tier hexamer	3
+HG01928_pat	4	ORF >= 403 aa	0
+HG01928_pat	5	full-length (both C-terminal intervals)	0
+HG01934_mat	0	copies	524
+HG01934_mat	1	two homeodomains	65
+HG01934_mat	2	strong- or alternative-tier hexamer	6
+HG01934_mat	3	strong-tier hexamer	3
+HG01934_mat	4	ORF >= 403 aa	1
+HG01934_mat	5	full-length (both C-terminal intervals)	1
+HG01934_pat	0	copies	417
+HG01934_pat	1	two homeodomains	69
+HG01934_pat	2	strong- or alternative-tier hexamer	2
+HG01934_pat	3	strong-tier hexamer	0
+HG01934_pat	4	ORF >= 403 aa	0
+HG01934_pat	5	full-length (both C-terminal intervals)	0
+HG01940_mat	0	copies	526
+HG01940_mat	1	two homeodomains	77
+HG01940_mat	2	strong- or alternative-tier hexamer	4
+HG01940_mat	3	strong-tier hexamer	1
+HG01940_mat	4	ORF >= 403 aa	0
+HG01940_mat	5	full-length (both C-terminal intervals)	0
+HG01940_pat	0	copies	558
+HG01940_pat	1	two homeodomains	79
+HG01940_pat	2	strong- or alternative-tier hexamer	6
+HG01940_pat	3	strong-tier hexamer	2
+HG01940_pat	4	ORF >= 403 aa	0
+HG01940_pat	5	full-length (both C-terminal intervals)	0
+HG01943_mat	0	copies	548
+HG01943_mat	1	two homeodomains	74
+HG01943_mat	2	strong- or alternative-tier hexamer	7
+HG01943_mat	3	strong-tier hexamer	3
+HG01943_mat	4	ORF >= 403 aa	0
+HG01943_mat	5	full-length (both C-terminal intervals)	0
+HG01943_pat	0	copies	392
+HG01943_pat	1	two homeodomains	67
+HG01943_pat	2	strong- or alternative-tier hexamer	2
+HG01943_pat	3	strong-tier hexamer	0
+HG01943_pat	4	ORF >= 403 aa	0
+HG01943_pat	5	full-length (both C-terminal intervals)	0
+HG01952_mat	0	copies	586
+HG01952_mat	1	two homeodomains	80
+HG01952_mat	2	strong- or alternative-tier hexamer	5
+HG01952_mat	3	strong-tier hexamer	3
+HG01952_mat	4	ORF >= 403 aa	0
+HG01952_mat	5	full-length (both C-terminal intervals)	0
+HG01952_pat	0	copies	474
+HG01952_pat	1	two homeodomains	104
+HG01952_pat	2	strong- or alternative-tier hexamer	2
+HG01952_pat	3	strong-tier hexamer	1
+HG01952_pat	4	ORF >= 403 aa	0
+HG01952_pat	5	full-length (both C-terminal intervals)	0
+HG01960_mat	0	copies	599
+HG01960_mat	1	two homeodomains	117
+HG01960_mat	2	strong- or alternative-tier hexamer	5
+HG01960_mat	3	strong-tier hexamer	3
+HG01960_mat	4	ORF >= 403 aa	1
+HG01960_mat	5	full-length (both C-terminal intervals)	1
+HG01960_pat	0	copies	517
+HG01960_pat	1	two homeodomains	109
+HG01960_pat	2	strong- or alternative-tier hexamer	4
+HG01960_pat	3	strong-tier hexamer	1
+HG01960_pat	4	ORF >= 403 aa	0
+HG01960_pat	5	full-length (both C-terminal intervals)	0
+HG01969_mat	0	copies	439
+HG01969_mat	1	two homeodomains	63
+HG01969_mat	2	strong- or alternative-tier hexamer	4
+HG01969_mat	3	strong-tier hexamer	1
+HG01969_mat	4	ORF >= 403 aa	0
+HG01969_mat	5	full-length (both C-terminal intervals)	0
+HG01969_pat	0	copies	536
+HG01969_pat	1	two homeodomains	76
+HG01969_pat	2	strong- or alternative-tier hexamer	4
+HG01969_pat	3	strong-tier hexamer	2
+HG01969_pat	4	ORF >= 403 aa	0
+HG01969_pat	5	full-length (both C-terminal intervals)	0
+HG01975_mat	0	copies	490
+HG01975_mat	1	two homeodomains	98
+HG01975_mat	2	strong- or alternative-tier hexamer	5
+HG01975_mat	3	strong-tier hexamer	2
+HG01975_mat	4	ORF >= 403 aa	0
+HG01975_mat	5	full-length (both C-terminal intervals)	0
+HG01975_pat	0	copies	575
+HG01975_pat	1	two homeodomains	86
+HG01975_pat	2	strong- or alternative-tier hexamer	5
+HG01975_pat	3	strong-tier hexamer	3
+HG01975_pat	4	ORF >= 403 aa	0
+HG01975_pat	5	full-length (both C-terminal intervals)	0
+HG01978_mat	0	copies	563
+HG01978_mat	1	two homeodomains	116
+HG01978_mat	2	strong- or alternative-tier hexamer	5
+HG01978_mat	3	strong-tier hexamer	3
+HG01978_mat	4	ORF >= 403 aa	0
+HG01978_mat	5	full-length (both C-terminal intervals)	0
+HG01978_pat	0	copies	587
+HG01978_pat	1	two homeodomains	100
+HG01978_pat	2	strong- or alternative-tier hexamer	5
+HG01978_pat	3	strong-tier hexamer	2
+HG01978_pat	4	ORF >= 403 aa	0
+HG01978_pat	5	full-length (both C-terminal intervals)	0
+HG01981_mat	0	copies	620
+HG01981_mat	1	two homeodomains	147
+HG01981_mat	2	strong- or alternative-tier hexamer	6
+HG01981_mat	3	strong-tier hexamer	3
+HG01981_mat	4	ORF >= 403 aa	0
+HG01981_mat	5	full-length (both C-terminal intervals)	0
+HG01981_pat	0	copies	510
+HG01981_pat	1	two homeodomains	82
+HG01981_pat	2	strong- or alternative-tier hexamer	5
+HG01981_pat	3	strong-tier hexamer	2
+HG01981_pat	4	ORF >= 403 aa	0
+HG01981_pat	5	full-length (both C-terminal intervals)	0
+HG01993_mat	0	copies	472
+HG01993_mat	1	two homeodomains	84
+HG01993_mat	2	strong- or alternative-tier hexamer	3
+HG01993_mat	3	strong-tier hexamer	1
+HG01993_mat	4	ORF >= 403 aa	0
+HG01993_mat	5	full-length (both C-terminal intervals)	0
+HG01993_pat	0	copies	578
+HG01993_pat	1	two homeodomains	94
+HG01993_pat	2	strong- or alternative-tier hexamer	5
+HG01993_pat	3	strong-tier hexamer	3
+HG01993_pat	4	ORF >= 403 aa	0
+HG01993_pat	5	full-length (both C-terminal intervals)	0
+HG02004_mat	0	copies	572
+HG02004_mat	1	two homeodomains	109
+HG02004_mat	2	strong- or alternative-tier hexamer	4
+HG02004_mat	3	strong-tier hexamer	2
+HG02004_mat	4	ORF >= 403 aa	0
+HG02004_mat	5	full-length (both C-terminal intervals)	0
+HG02004_pat	0	copies	458
+HG02004_pat	1	two homeodomains	106
+HG02004_pat	2	strong- or alternative-tier hexamer	3
+HG02004_pat	3	strong-tier hexamer	0
+HG02004_pat	4	ORF >= 403 aa	0
+HG02004_pat	5	full-length (both C-terminal intervals)	0
+HG02015_mat	0	copies	639
+HG02015_mat	1	two homeodomains	94
+HG02015_mat	2	strong- or alternative-tier hexamer	7
+HG02015_mat	3	strong-tier hexamer	4
+HG02015_mat	4	ORF >= 403 aa	1
+HG02015_mat	5	full-length (both C-terminal intervals)	1
+HG02015_pat	0	copies	618
+HG02015_pat	1	two homeodomains	123
+HG02015_pat	2	strong- or alternative-tier hexamer	4
+HG02015_pat	3	strong-tier hexamer	2
+HG02015_pat	4	ORF >= 403 aa	0
+HG02015_pat	5	full-length (both C-terminal intervals)	0
+HG02027_mat	0	copies	556
+HG02027_mat	1	two homeodomains	76
+HG02027_mat	2	strong- or alternative-tier hexamer	5
+HG02027_mat	3	strong-tier hexamer	4
+HG02027_mat	4	ORF >= 403 aa	1
+HG02027_mat	5	full-length (both C-terminal intervals)	1
+HG02027_pat	0	copies	441
+HG02027_pat	1	two homeodomains	78
+HG02027_pat	2	strong- or alternative-tier hexamer	3
+HG02027_pat	3	strong-tier hexamer	2
+HG02027_pat	4	ORF >= 403 aa	1
+HG02027_pat	5	full-length (both C-terminal intervals)	1
+HG02040_hap1	0	copies	373
+HG02040_hap1	1	two homeodomains	69
+HG02040_hap1	2	strong- or alternative-tier hexamer	1
+HG02040_hap1	3	strong-tier hexamer	0
+HG02040_hap1	4	ORF >= 403 aa	0
+HG02040_hap1	5	full-length (both C-terminal intervals)	0
+HG02040_hap2	0	copies	492
+HG02040_hap2	1	two homeodomains	58
+HG02040_hap2	2	strong- or alternative-tier hexamer	4
+HG02040_hap2	3	strong-tier hexamer	1
+HG02040_hap2	4	ORF >= 403 aa	0
+HG02040_hap2	5	full-length (both C-terminal intervals)	0
+HG02055_mat	0	copies	548
+HG02055_mat	1	two homeodomains	91
+HG02055_mat	2	strong- or alternative-tier hexamer	3
+HG02055_mat	3	strong-tier hexamer	2
+HG02055_mat	4	ORF >= 403 aa	1
+HG02055_mat	5	full-length (both C-terminal intervals)	1
+HG02055_pat	0	copies	640
+HG02055_pat	1	two homeodomains	127
+HG02055_pat	2	strong- or alternative-tier hexamer	8
+HG02055_pat	3	strong-tier hexamer	4
+HG02055_pat	4	ORF >= 403 aa	1
+HG02055_pat	5	full-length (both C-terminal intervals)	1
+HG02056_mat	0	copies	522
+HG02056_mat	1	two homeodomains	73
+HG02056_mat	2	strong- or alternative-tier hexamer	3
+HG02056_mat	3	strong-tier hexamer	2
+HG02056_mat	4	ORF >= 403 aa	0
+HG02056_mat	5	full-length (both C-terminal intervals)	0
+HG02071_mat	0	copies	439
+HG02071_mat	1	two homeodomains	52
+HG02071_mat	2	strong- or alternative-tier hexamer	5
+HG02071_mat	3	strong-tier hexamer	1
+HG02071_mat	4	ORF >= 403 aa	0
+HG02071_mat	5	full-length (both C-terminal intervals)	0
+HG02071_pat	0	copies	496
+HG02071_pat	1	two homeodomains	53
+HG02071_pat	2	strong- or alternative-tier hexamer	6
+HG02071_pat	3	strong-tier hexamer	4
+HG02071_pat	4	ORF >= 403 aa	1
+HG02071_pat	5	full-length (both C-terminal intervals)	1
+HG02074_mat	0	copies	560
+HG02074_mat	1	two homeodomains	105
+HG02074_mat	2	strong- or alternative-tier hexamer	3
+HG02074_mat	3	strong-tier hexamer	1
+HG02074_mat	4	ORF >= 403 aa	0
+HG02074_mat	5	full-length (both C-terminal intervals)	0
+HG02074_pat	0	copies	601
+HG02074_pat	1	two homeodomains	120
+HG02074_pat	2	strong- or alternative-tier hexamer	6
+HG02074_pat	3	strong-tier hexamer	3
+HG02074_pat	4	ORF >= 403 aa	0
+HG02074_pat	5	full-length (both C-terminal intervals)	0
+HG02080_mat	0	copies	497
+HG02080_mat	1	two homeodomains	73
+HG02080_mat	2	strong- or alternative-tier hexamer	4
+HG02080_mat	3	strong-tier hexamer	1
+HG02080_mat	4	ORF >= 403 aa	1
+HG02080_mat	5	full-length (both C-terminal intervals)	1
+HG02080_pat	0	copies	577
+HG02080_pat	1	two homeodomains	81
+HG02080_pat	2	strong- or alternative-tier hexamer	3
+HG02080_pat	3	strong-tier hexamer	2
+HG02080_pat	4	ORF >= 403 aa	0
+HG02080_pat	5	full-length (both C-terminal intervals)	0
+HG02083_mat	0	copies	433
+HG02083_mat	1	two homeodomains	67
+HG02083_mat	2	strong- or alternative-tier hexamer	3
+HG02083_mat	3	strong-tier hexamer	1
+HG02083_mat	4	ORF >= 403 aa	1
+HG02083_mat	5	full-length (both C-terminal intervals)	1
+HG02083_pat	0	copies	495
+HG02083_pat	1	two homeodomains	63
+HG02083_pat	2	strong- or alternative-tier hexamer	6
+HG02083_pat	3	strong-tier hexamer	4
+HG02083_pat	4	ORF >= 403 aa	1
+HG02083_pat	5	full-length (both C-terminal intervals)	1
+HG02109_mat	0	copies	643
+HG02109_mat	1	two homeodomains	99
+HG02109_mat	2	strong- or alternative-tier hexamer	6
+HG02109_mat	3	strong-tier hexamer	3
+HG02109_mat	4	ORF >= 403 aa	1
+HG02109_mat	5	full-length (both C-terminal intervals)	1
+HG02109_pat	0	copies	476
+HG02109_pat	1	two homeodomains	87
+HG02109_pat	2	strong- or alternative-tier hexamer	4
+HG02109_pat	3	strong-tier hexamer	2
+HG02109_pat	4	ORF >= 403 aa	1
+HG02109_pat	5	full-length (both C-terminal intervals)	1
+HG02129_mat	0	copies	535
+HG02129_mat	1	two homeodomains	93
+HG02129_mat	2	strong- or alternative-tier hexamer	3
+HG02129_mat	3	strong-tier hexamer	1
+HG02129_mat	4	ORF >= 403 aa	0
+HG02129_mat	5	full-length (both C-terminal intervals)	0
+HG02129_pat	0	copies	610
+HG02129_pat	1	two homeodomains	115
+HG02129_pat	2	strong- or alternative-tier hexamer	6
+HG02129_pat	3	strong-tier hexamer	3
+HG02129_pat	4	ORF >= 403 aa	1
+HG02129_pat	5	full-length (both C-terminal intervals)	1
+HG02132_mat	0	copies	390
+HG02132_mat	1	two homeodomains	55
+HG02132_mat	2	strong- or alternative-tier hexamer	2
+HG02132_mat	3	strong-tier hexamer	1
+HG02132_mat	4	ORF >= 403 aa	1
+HG02132_mat	5	full-length (both C-terminal intervals)	1
+HG02132_pat	0	copies	547
+HG02132_pat	1	two homeodomains	81
+HG02132_pat	2	strong- or alternative-tier hexamer	4
+HG02132_pat	3	strong-tier hexamer	3
+HG02132_pat	4	ORF >= 403 aa	0
+HG02132_pat	5	full-length (both C-terminal intervals)	0
+HG02135_mat	0	copies	593
+HG02135_mat	1	two homeodomains	90
+HG02135_mat	2	strong- or alternative-tier hexamer	6
+HG02135_mat	3	strong-tier hexamer	3
+HG02135_mat	4	ORF >= 403 aa	1
+HG02135_mat	5	full-length (both C-terminal intervals)	1
+HG02135_pat	0	copies	517
+HG02135_pat	1	two homeodomains	78
+HG02135_pat	2	strong- or alternative-tier hexamer	3
+HG02135_pat	3	strong-tier hexamer	2
+HG02135_pat	4	ORF >= 403 aa	1
+HG02135_pat	5	full-length (both C-terminal intervals)	1
+HG02145_mat	0	copies	563
+HG02145_mat	1	two homeodomains	90
+HG02145_mat	2	strong- or alternative-tier hexamer	6
+HG02145_mat	3	strong-tier hexamer	3
+HG02145_mat	4	ORF >= 403 aa	1
+HG02145_mat	5	full-length (both C-terminal intervals)	1
+HG02145_pat	0	copies	435
+HG02145_pat	1	two homeodomains	76
+HG02145_pat	2	strong- or alternative-tier hexamer	3
+HG02145_pat	3	strong-tier hexamer	1
+HG02145_pat	4	ORF >= 403 aa	0
+HG02145_pat	5	full-length (both C-terminal intervals)	0
+HG02148_mat	0	copies	469
+HG02148_mat	1	two homeodomains	77
+HG02148_mat	2	strong- or alternative-tier hexamer	4
+HG02148_mat	3	strong-tier hexamer	3
+HG02148_mat	4	ORF >= 403 aa	1
+HG02148_mat	5	full-length (both C-terminal intervals)	1
+HG02148_pat	0	copies	426
+HG02148_pat	1	two homeodomains	67
+HG02148_pat	2	strong- or alternative-tier hexamer	3
+HG02148_pat	3	strong-tier hexamer	1
+HG02148_pat	4	ORF >= 403 aa	0
+HG02148_pat	5	full-length (both C-terminal intervals)	0
+HG02155_hap1	0	copies	564
+HG02155_hap1	1	two homeodomains	91
+HG02155_hap1	2	strong- or alternative-tier hexamer	6
+HG02155_hap1	3	strong-tier hexamer	3
+HG02155_hap1	4	ORF >= 403 aa	1
+HG02155_hap1	5	full-length (both C-terminal intervals)	1
+HG02155_hap2	0	copies	523
+HG02155_hap2	1	two homeodomains	65
+HG02155_hap2	2	strong- or alternative-tier hexamer	5
+HG02155_hap2	3	strong-tier hexamer	2
+HG02155_hap2	4	ORF >= 403 aa	0
+HG02155_hap2	5	full-length (both C-terminal intervals)	0
+HG02165_hap1	0	copies	554
+HG02165_hap1	1	two homeodomains	72
+HG02165_hap1	2	strong- or alternative-tier hexamer	4
+HG02165_hap1	3	strong-tier hexamer	2
+HG02165_hap1	4	ORF >= 403 aa	0
+HG02165_hap1	5	full-length (both C-terminal intervals)	0
+HG02165_hap2	0	copies	580
+HG02165_hap2	1	two homeodomains	87
+HG02165_hap2	2	strong- or alternative-tier hexamer	3
+HG02165_hap2	3	strong-tier hexamer	1
+HG02165_hap2	4	ORF >= 403 aa	0
+HG02165_hap2	5	full-length (both C-terminal intervals)	0
+HG02178_hap1	0	copies	359
+HG02178_hap1	1	two homeodomains	60
+HG02178_hap1	2	strong- or alternative-tier hexamer	1
+HG02178_hap1	3	strong-tier hexamer	1
+HG02178_hap1	4	ORF >= 403 aa	0
+HG02178_hap1	5	full-length (both C-terminal intervals)	0
+HG02178_hap2	0	copies	485
+HG02178_hap2	1	two homeodomains	75
+HG02178_hap2	2	strong- or alternative-tier hexamer	2
+HG02178_hap2	3	strong-tier hexamer	1
+HG02178_hap2	4	ORF >= 403 aa	0
+HG02178_hap2	5	full-length (both C-terminal intervals)	0
+HG02257_mat	0	copies	576
+HG02257_mat	1	two homeodomains	91
+HG02257_mat	2	strong- or alternative-tier hexamer	5
+HG02257_mat	3	strong-tier hexamer	4
+HG02257_mat	4	ORF >= 403 aa	2
+HG02257_mat	5	full-length (both C-terminal intervals)	2
+HG02257_pat	0	copies	598
+HG02257_pat	1	two homeodomains	102
+HG02257_pat	2	strong- or alternative-tier hexamer	6
+HG02257_pat	3	strong-tier hexamer	4
+HG02257_pat	4	ORF >= 403 aa	1
+HG02257_pat	5	full-length (both C-terminal intervals)	1
+HG02258_mat	0	copies	522
+HG02258_mat	1	two homeodomains	114
+HG02258_mat	2	strong- or alternative-tier hexamer	3
+HG02258_mat	3	strong-tier hexamer	2
+HG02258_mat	4	ORF >= 403 aa	1
+HG02258_mat	5	full-length (both C-terminal intervals)	1
+HG02258_pat	0	copies	461
+HG02258_pat	1	two homeodomains	103
+HG02258_pat	2	strong- or alternative-tier hexamer	7
+HG02258_pat	3	strong-tier hexamer	3
+HG02258_pat	4	ORF >= 403 aa	1
+HG02258_pat	5	full-length (both C-terminal intervals)	1
+HG02273_hap1	0	copies	523
+HG02273_hap1	1	two homeodomains	78
+HG02273_hap1	2	strong- or alternative-tier hexamer	5
+HG02273_hap1	3	strong-tier hexamer	3
+HG02273_hap1	4	ORF >= 403 aa	0
+HG02273_hap1	5	full-length (both C-terminal intervals)	0
+HG02273_hap2	0	copies	622
+HG02273_hap2	1	two homeodomains	84
+HG02273_hap2	2	strong- or alternative-tier hexamer	6
+HG02273_hap2	3	strong-tier hexamer	3
+HG02273_hap2	4	ORF >= 403 aa	0
+HG02273_hap2	5	full-length (both C-terminal intervals)	0
+HG02280_mat	0	copies	295
+HG02280_mat	1	two homeodomains	85
+HG02280_mat	2	strong- or alternative-tier hexamer	2
+HG02280_mat	3	strong-tier hexamer	0
+HG02280_mat	4	ORF >= 403 aa	0
+HG02280_mat	5	full-length (both C-terminal intervals)	0
+HG02280_pat	0	copies	504
+HG02280_pat	1	two homeodomains	84
+HG02280_pat	2	strong- or alternative-tier hexamer	6
+HG02280_pat	3	strong-tier hexamer	2
+HG02280_pat	4	ORF >= 403 aa	1
+HG02280_pat	5	full-length (both C-terminal intervals)	1
+HG02293_mat	0	copies	505
+HG02293_mat	1	two homeodomains	85
+HG02293_mat	2	strong- or alternative-tier hexamer	4
+HG02293_mat	3	strong-tier hexamer	1
+HG02293_mat	4	ORF >= 403 aa	0
+HG02293_mat	5	full-length (both C-terminal intervals)	0
+HG02293_pat	0	copies	492
+HG02293_pat	1	two homeodomains	76
+HG02293_pat	2	strong- or alternative-tier hexamer	4
+HG02293_pat	3	strong-tier hexamer	2
+HG02293_pat	4	ORF >= 403 aa	0
+HG02293_pat	5	full-length (both C-terminal intervals)	0
+HG02300_mat	0	copies	602
+HG02300_mat	1	two homeodomains	105
+HG02300_mat	2	strong- or alternative-tier hexamer	5
+HG02300_mat	3	strong-tier hexamer	3
+HG02300_mat	4	ORF >= 403 aa	0
+HG02300_mat	5	full-length (both C-terminal intervals)	0
+HG02300_pat	0	copies	645
+HG02300_pat	1	two homeodomains	92
+HG02300_pat	2	strong- or alternative-tier hexamer	5
+HG02300_pat	3	strong-tier hexamer	3
+HG02300_pat	4	ORF >= 403 aa	0
+HG02300_pat	5	full-length (both C-terminal intervals)	0
+HG02391_hap1	0	copies	561
+HG02391_hap1	1	two homeodomains	91
+HG02391_hap1	2	strong- or alternative-tier hexamer	4
+HG02391_hap1	3	strong-tier hexamer	3
+HG02391_hap1	4	ORF >= 403 aa	0
+HG02391_hap1	5	full-length (both C-terminal intervals)	0
+HG02391_hap2	0	copies	566
+HG02391_hap2	1	two homeodomains	80
+HG02391_hap2	2	strong- or alternative-tier hexamer	4
+HG02391_hap2	3	strong-tier hexamer	2
+HG02391_hap2	4	ORF >= 403 aa	0
+HG02391_hap2	5	full-length (both C-terminal intervals)	0
+HG02392_hap1	0	copies	470
+HG02392_hap1	1	two homeodomains	71
+HG02392_hap1	2	strong- or alternative-tier hexamer	3
+HG02392_hap1	3	strong-tier hexamer	2
+HG02392_hap1	4	ORF >= 403 aa	1
+HG02392_hap1	5	full-length (both C-terminal intervals)	1
+HG02392_hap2	0	copies	405
+HG02392_hap2	1	two homeodomains	73
+HG02392_hap2	2	strong- or alternative-tier hexamer	1
+HG02392_hap2	3	strong-tier hexamer	1
+HG02392_hap2	4	ORF >= 403 aa	0
+HG02392_hap2	5	full-length (both C-terminal intervals)	0
+HG02451_mat	0	copies	461
+HG02451_mat	1	two homeodomains	80
+HG02451_mat	2	strong- or alternative-tier hexamer	5
+HG02451_mat	3	strong-tier hexamer	2
+HG02451_mat	4	ORF >= 403 aa	1
+HG02451_mat	5	full-length (both C-terminal intervals)	1
+HG02451_pat	0	copies	635
+HG02451_pat	1	two homeodomains	125
+HG02451_pat	2	strong- or alternative-tier hexamer	7
+HG02451_pat	3	strong-tier hexamer	4
+HG02451_pat	4	ORF >= 403 aa	1
+HG02451_pat	5	full-length (both C-terminal intervals)	1
+HG02486_mat	0	copies	532
+HG02486_mat	1	two homeodomains	88
+HG02486_mat	2	strong- or alternative-tier hexamer	4
+HG02486_mat	3	strong-tier hexamer	2
+HG02486_mat	4	ORF >= 403 aa	1
+HG02486_mat	5	full-length (both C-terminal intervals)	1
+HG02486_pat	0	copies	596
+HG02486_pat	1	two homeodomains	104
+HG02486_pat	2	strong- or alternative-tier hexamer	6
+HG02486_pat	3	strong-tier hexamer	3
+HG02486_pat	4	ORF >= 403 aa	1
+HG02486_pat	5	full-length (both C-terminal intervals)	1
+HG02514_mat	0	copies	506
+HG02514_mat	1	two homeodomains	56
+HG02514_mat	2	strong- or alternative-tier hexamer	4
+HG02514_mat	3	strong-tier hexamer	2
+HG02514_mat	4	ORF >= 403 aa	0
+HG02514_mat	5	full-length (both C-terminal intervals)	0
+HG02514_pat	0	copies	499
+HG02514_pat	1	two homeodomains	85
+HG02514_pat	2	strong- or alternative-tier hexamer	5
+HG02514_pat	3	strong-tier hexamer	2
+HG02514_pat	4	ORF >= 403 aa	1
+HG02514_pat	5	full-length (both C-terminal intervals)	1
+HG02523_mat	0	copies	549
+HG02523_mat	1	two homeodomains	79
+HG02523_mat	2	strong- or alternative-tier hexamer	5
+HG02523_mat	3	strong-tier hexamer	3
+HG02523_mat	4	ORF >= 403 aa	0
+HG02523_mat	5	full-length (both C-terminal intervals)	0
+HG02523_pat	0	copies	582
+HG02523_pat	1	two homeodomains	91
+HG02523_pat	2	strong- or alternative-tier hexamer	7
+HG02523_pat	3	strong-tier hexamer	2
+HG02523_pat	4	ORF >= 403 aa	0
+HG02523_pat	5	full-length (both C-terminal intervals)	0
+HG02559_mat	0	copies	596
+HG02559_mat	1	two homeodomains	118
+HG02559_mat	2	strong- or alternative-tier hexamer	4
+HG02559_mat	3	strong-tier hexamer	3
+HG02559_mat	4	ORF >= 403 aa	1
+HG02559_mat	5	full-length (both C-terminal intervals)	1
+HG02559_pat	0	copies	596
+HG02559_pat	1	two homeodomains	86
+HG02559_pat	2	strong- or alternative-tier hexamer	5
+HG02559_pat	3	strong-tier hexamer	2
+HG02559_pat	4	ORF >= 403 aa	1
+HG02559_pat	5	full-length (both C-terminal intervals)	1
+HG02572_mat	0	copies	599
+HG02572_mat	1	two homeodomains	111
+HG02572_mat	2	strong- or alternative-tier hexamer	4
+HG02572_mat	3	strong-tier hexamer	3
+HG02572_mat	4	ORF >= 403 aa	1
+HG02572_mat	5	full-length (both C-terminal intervals)	1
+HG02572_pat	0	copies	468
+HG02572_pat	1	two homeodomains	76
+HG02572_pat	2	strong- or alternative-tier hexamer	8
+HG02572_pat	3	strong-tier hexamer	3
+HG02572_pat	4	ORF >= 403 aa	2
+HG02572_pat	5	full-length (both C-terminal intervals)	2
+HG02583_hap1	0	copies	446
+HG02583_hap1	1	two homeodomains	87
+HG02583_hap1	2	strong- or alternative-tier hexamer	3
+HG02583_hap1	3	strong-tier hexamer	1
+HG02583_hap1	4	ORF >= 403 aa	1
+HG02583_hap1	5	full-length (both C-terminal intervals)	1
+HG02583_hap2	0	copies	411
+HG02583_hap2	1	two homeodomains	78
+HG02583_hap2	2	strong- or alternative-tier hexamer	4
+HG02583_hap2	3	strong-tier hexamer	1
+HG02583_hap2	4	ORF >= 403 aa	1
+HG02583_hap2	5	full-length (both C-terminal intervals)	1
+HG02602_mat	0	copies	484
+HG02602_mat	1	two homeodomains	102
+HG02602_mat	2	strong- or alternative-tier hexamer	4
+HG02602_mat	3	strong-tier hexamer	1
+HG02602_mat	4	ORF >= 403 aa	1
+HG02602_mat	5	full-length (both C-terminal intervals)	1
+HG02602_pat	0	copies	442
+HG02602_pat	1	two homeodomains	64
+HG02602_pat	2	strong- or alternative-tier hexamer	2
+HG02602_pat	3	strong-tier hexamer	1
+HG02602_pat	4	ORF >= 403 aa	0
+HG02602_pat	5	full-length (both C-terminal intervals)	0
+HG02615_mat	0	copies	604
+HG02615_mat	1	two homeodomains	122
+HG02615_mat	2	strong- or alternative-tier hexamer	4
+HG02615_mat	3	strong-tier hexamer	3
+HG02615_mat	4	ORF >= 403 aa	1
+HG02615_mat	5	full-length (both C-terminal intervals)	1
+HG02615_pat	0	copies	510
+HG02615_pat	1	two homeodomains	63
+HG02615_pat	2	strong- or alternative-tier hexamer	5
+HG02615_pat	3	strong-tier hexamer	2
+HG02615_pat	4	ORF >= 403 aa	1
+HG02615_pat	5	full-length (both C-terminal intervals)	1
+HG02622_mat	0	copies	570
+HG02622_mat	1	two homeodomains	85
+HG02622_mat	2	strong- or alternative-tier hexamer	7
+HG02622_mat	3	strong-tier hexamer	4
+HG02622_mat	4	ORF >= 403 aa	1
+HG02622_mat	5	full-length (both C-terminal intervals)	1
+HG02622_pat	0	copies	558
+HG02622_pat	1	two homeodomains	137
+HG02622_pat	2	strong- or alternative-tier hexamer	4
+HG02622_pat	3	strong-tier hexamer	2
+HG02622_pat	4	ORF >= 403 aa	1
+HG02622_pat	5	full-length (both C-terminal intervals)	1
+HG02630_mat	0	copies	598
+HG02630_mat	1	two homeodomains	70
+HG02630_mat	2	strong- or alternative-tier hexamer	6
+HG02630_mat	3	strong-tier hexamer	4
+HG02630_mat	4	ORF >= 403 aa	0
+HG02630_mat	5	full-length (both C-terminal intervals)	0
+HG02630_pat	0	copies	611
+HG02630_pat	1	two homeodomains	96
+HG02630_pat	2	strong- or alternative-tier hexamer	6
+HG02630_pat	3	strong-tier hexamer	4
+HG02630_pat	4	ORF >= 403 aa	1
+HG02630_pat	5	full-length (both C-terminal intervals)	1
+HG02647_mat	0	copies	504
+HG02647_mat	1	two homeodomains	125
+HG02647_mat	2	strong- or alternative-tier hexamer	4
+HG02647_mat	3	strong-tier hexamer	1
+HG02647_mat	4	ORF >= 403 aa	1
+HG02647_mat	5	full-length (both C-terminal intervals)	1
+HG02647_pat	0	copies	471
+HG02647_pat	1	two homeodomains	105
+HG02647_pat	2	strong- or alternative-tier hexamer	2
+HG02647_pat	3	strong-tier hexamer	1
+HG02647_pat	4	ORF >= 403 aa	1
+HG02647_pat	5	full-length (both C-terminal intervals)	1
+HG02668_mat	0	copies	383
+HG02668_mat	1	two homeodomains	88
+HG02668_mat	2	strong- or alternative-tier hexamer	3
+HG02668_mat	3	strong-tier hexamer	1
+HG02668_mat	4	ORF >= 403 aa	1
+HG02668_mat	5	full-length (both C-terminal intervals)	1
+HG02668_pat	0	copies	508
+HG02668_pat	1	two homeodomains	146
+HG02668_pat	2	strong- or alternative-tier hexamer	2
+HG02668_pat	3	strong-tier hexamer	2
+HG02668_pat	4	ORF >= 403 aa	1
+HG02668_pat	5	full-length (both C-terminal intervals)	1
+HG02698_mat	0	copies	606
+HG02698_mat	1	two homeodomains	132
+HG02698_mat	2	strong- or alternative-tier hexamer	6
+HG02698_mat	3	strong-tier hexamer	3
+HG02698_mat	4	ORF >= 403 aa	0
+HG02698_mat	5	full-length (both C-terminal intervals)	0
+HG02698_pat	0	copies	543
+HG02698_pat	1	two homeodomains	87
+HG02698_pat	2	strong- or alternative-tier hexamer	4
+HG02698_pat	3	strong-tier hexamer	2
+HG02698_pat	4	ORF >= 403 aa	0
+HG02698_pat	5	full-length (both C-terminal intervals)	0
+HG02717_mat	0	copies	488
+HG02717_mat	1	two homeodomains	91
+HG02717_mat	2	strong- or alternative-tier hexamer	3
+HG02717_mat	3	strong-tier hexamer	2
+HG02717_mat	4	ORF >= 403 aa	1
+HG02717_mat	5	full-length (both C-terminal intervals)	1
+HG02717_pat	0	copies	597
+HG02717_pat	1	two homeodomains	132
+HG02717_pat	2	strong- or alternative-tier hexamer	5
+HG02717_pat	3	strong-tier hexamer	4
+HG02717_pat	4	ORF >= 403 aa	1
+HG02717_pat	5	full-length (both C-terminal intervals)	1
+HG02723_mat	0	copies	433
+HG02723_mat	1	two homeodomains	88
+HG02723_mat	2	strong- or alternative-tier hexamer	3
+HG02723_mat	3	strong-tier hexamer	3
+HG02723_mat	4	ORF >= 403 aa	1
+HG02723_mat	5	full-length (both C-terminal intervals)	1
+HG02723_pat	0	copies	494
+HG02723_pat	1	two homeodomains	135
+HG02723_pat	2	strong- or alternative-tier hexamer	3
+HG02723_pat	3	strong-tier hexamer	2
+HG02723_pat	4	ORF >= 403 aa	1
+HG02723_pat	5	full-length (both C-terminal intervals)	1
+HG02735_mat	0	copies	464
+HG02735_mat	1	two homeodomains	85
+HG02735_mat	2	strong- or alternative-tier hexamer	3
+HG02735_mat	3	strong-tier hexamer	2
+HG02735_mat	4	ORF >= 403 aa	1
+HG02735_mat	5	full-length (both C-terminal intervals)	1
+HG02735_pat	0	copies	473
+HG02735_pat	1	two homeodomains	82
+HG02735_pat	2	strong- or alternative-tier hexamer	3
+HG02735_pat	3	strong-tier hexamer	1
+HG02735_pat	4	ORF >= 403 aa	0
+HG02735_pat	5	full-length (both C-terminal intervals)	0
+HG02738_mat	0	copies	420
+HG02738_mat	1	two homeodomains	79
+HG02738_mat	2	strong- or alternative-tier hexamer	4
+HG02738_mat	3	strong-tier hexamer	0
+HG02738_mat	4	ORF >= 403 aa	0
+HG02738_mat	5	full-length (both C-terminal intervals)	0
+HG02738_pat	0	copies	545
+HG02738_pat	1	two homeodomains	97
+HG02738_pat	2	strong- or alternative-tier hexamer	5
+HG02738_pat	3	strong-tier hexamer	2
+HG02738_pat	4	ORF >= 403 aa	0
+HG02738_pat	5	full-length (both C-terminal intervals)	0
+HG02809_mat	0	copies	552
+HG02809_mat	1	two homeodomains	66
+HG02809_mat	2	strong- or alternative-tier hexamer	5
+HG02809_mat	3	strong-tier hexamer	3
+HG02809_mat	4	ORF >= 403 aa	1
+HG02809_mat	5	full-length (both C-terminal intervals)	1
+HG02809_pat	0	copies	461
+HG02809_pat	1	two homeodomains	97
+HG02809_pat	2	strong- or alternative-tier hexamer	4
+HG02809_pat	3	strong-tier hexamer	3
+HG02809_pat	4	ORF >= 403 aa	1
+HG02809_pat	5	full-length (both C-terminal intervals)	1
+HG02818_mat	0	copies	587
+HG02818_mat	1	two homeodomains	145
+HG02818_mat	2	strong- or alternative-tier hexamer	5
+HG02818_mat	3	strong-tier hexamer	2
+HG02818_mat	4	ORF >= 403 aa	0
+HG02818_mat	5	full-length (both C-terminal intervals)	0
+HG02818_pat	0	copies	506
+HG02818_pat	1	two homeodomains	111
+HG02818_pat	2	strong- or alternative-tier hexamer	4
+HG02818_pat	3	strong-tier hexamer	3
+HG02818_pat	4	ORF >= 403 aa	1
+HG02818_pat	5	full-length (both C-terminal intervals)	1
+HG02841_mat	0	copies	630
+HG02841_mat	1	two homeodomains	126
+HG02841_mat	2	strong- or alternative-tier hexamer	3
+HG02841_mat	3	strong-tier hexamer	2
+HG02841_mat	4	ORF >= 403 aa	0
+HG02841_mat	5	full-length (both C-terminal intervals)	0
+HG02841_pat	0	copies	542
+HG02841_pat	1	two homeodomains	108
+HG02841_pat	2	strong- or alternative-tier hexamer	8
+HG02841_pat	3	strong-tier hexamer	4
+HG02841_pat	4	ORF >= 403 aa	1
+HG02841_pat	5	full-length (both C-terminal intervals)	1
+HG02886_mat	0	copies	587
+HG02886_mat	1	two homeodomains	71
+HG02886_mat	2	strong- or alternative-tier hexamer	4
+HG02886_mat	3	strong-tier hexamer	2
+HG02886_mat	4	ORF >= 403 aa	0
+HG02886_mat	5	full-length (both C-terminal intervals)	0
+HG02886_pat	0	copies	515
+HG02886_pat	1	two homeodomains	103
+HG02886_pat	2	strong- or alternative-tier hexamer	3
+HG02886_pat	3	strong-tier hexamer	1
+HG02886_pat	4	ORF >= 403 aa	0
+HG02886_pat	5	full-length (both C-terminal intervals)	0
+HG02922_hap1	0	copies	681
+HG02922_hap1	1	two homeodomains	149
+HG02922_hap1	2	strong- or alternative-tier hexamer	5
+HG02922_hap1	3	strong-tier hexamer	3
+HG02922_hap1	4	ORF >= 403 aa	1
+HG02922_hap1	5	full-length (both C-terminal intervals)	1
+HG02922_hap2	0	copies	569
+HG02922_hap2	1	two homeodomains	123
+HG02922_hap2	2	strong- or alternative-tier hexamer	5
+HG02922_hap2	3	strong-tier hexamer	2
+HG02922_hap2	4	ORF >= 403 aa	1
+HG02922_hap2	5	full-length (both C-terminal intervals)	1
+HG02965_hap1	0	copies	411
+HG02965_hap1	1	two homeodomains	98
+HG02965_hap1	2	strong- or alternative-tier hexamer	3
+HG02965_hap1	3	strong-tier hexamer	2
+HG02965_hap1	4	ORF >= 403 aa	1
+HG02965_hap1	5	full-length (both C-terminal intervals)	1
+HG02965_hap2	0	copies	627
+HG02965_hap2	1	two homeodomains	110
+HG02965_hap2	2	strong- or alternative-tier hexamer	6
+HG02965_hap2	3	strong-tier hexamer	3
+HG02965_hap2	4	ORF >= 403 aa	1
+HG02965_hap2	5	full-length (both C-terminal intervals)	1
+HG02976_hap1	0	copies	549
+HG02976_hap1	1	two homeodomains	70
+HG02976_hap1	2	strong- or alternative-tier hexamer	4
+HG02976_hap1	3	strong-tier hexamer	2
+HG02976_hap1	4	ORF >= 403 aa	0
+HG02976_hap1	5	full-length (both C-terminal intervals)	0
+HG02976_hap2	0	copies	513
+HG02976_hap2	1	two homeodomains	118
+HG02976_hap2	2	strong- or alternative-tier hexamer	5
+HG02976_hap2	3	strong-tier hexamer	4
+HG02976_hap2	4	ORF >= 403 aa	3
+HG02976_hap2	5	full-length (both C-terminal intervals)	3
+HG02984_mat	0	copies	676
+HG02984_mat	1	two homeodomains	151
+HG02984_mat	2	strong- or alternative-tier hexamer	6
+HG02984_mat	3	strong-tier hexamer	3
+HG02984_mat	4	ORF >= 403 aa	1
+HG02984_mat	5	full-length (both C-terminal intervals)	1
+HG02984_pat	0	copies	438
+HG02984_pat	1	two homeodomains	111
+HG02984_pat	2	strong- or alternative-tier hexamer	2
+HG02984_pat	3	strong-tier hexamer	1
+HG02984_pat	4	ORF >= 403 aa	1
+HG02984_pat	5	full-length (both C-terminal intervals)	1
+HG03017_mat	0	copies	445
+HG03017_mat	1	two homeodomains	93
+HG03017_mat	2	strong- or alternative-tier hexamer	2
+HG03017_mat	3	strong-tier hexamer	1
+HG03017_mat	4	ORF >= 403 aa	0
+HG03017_mat	5	full-length (both C-terminal intervals)	0
+HG03017_pat	0	copies	467
+HG03017_pat	1	two homeodomains	87
+HG03017_pat	2	strong- or alternative-tier hexamer	2
+HG03017_pat	3	strong-tier hexamer	1
+HG03017_pat	4	ORF >= 403 aa	0
+HG03017_pat	5	full-length (both C-terminal intervals)	0
+HG03041_mat	0	copies	654
+HG03041_mat	1	two homeodomains	82
+HG03041_mat	2	strong- or alternative-tier hexamer	8
+HG03041_mat	3	strong-tier hexamer	5
+HG03041_mat	4	ORF >= 403 aa	1
+HG03041_mat	5	full-length (both C-terminal intervals)	1
+HG03041_pat	0	copies	633
+HG03041_pat	1	two homeodomains	81
+HG03041_pat	2	strong- or alternative-tier hexamer	7
+HG03041_pat	3	strong-tier hexamer	4
+HG03041_pat	4	ORF >= 403 aa	1
+HG03041_pat	5	full-length (both C-terminal intervals)	1
+HG03050_mat	0	copies	444
+HG03050_mat	1	two homeodomains	124
+HG03050_mat	2	strong- or alternative-tier hexamer	3
+HG03050_mat	3	strong-tier hexamer	1
+HG03050_mat	4	ORF >= 403 aa	1
+HG03050_mat	5	full-length (both C-terminal intervals)	1
+HG03050_pat	0	copies	562
+HG03050_pat	1	two homeodomains	129
+HG03050_pat	2	strong- or alternative-tier hexamer	4
+HG03050_pat	3	strong-tier hexamer	2
+HG03050_pat	4	ORF >= 403 aa	1
+HG03050_pat	5	full-length (both C-terminal intervals)	1
+HG03098_mat	0	copies	524
+HG03098_mat	1	two homeodomains	124
+HG03098_mat	2	strong- or alternative-tier hexamer	5
+HG03098_mat	3	strong-tier hexamer	2
+HG03098_mat	4	ORF >= 403 aa	1
+HG03098_mat	5	full-length (both C-terminal intervals)	1
+HG03098_pat	0	copies	531
+HG03098_pat	1	two homeodomains	93
+HG03098_pat	2	strong- or alternative-tier hexamer	5
+HG03098_pat	3	strong-tier hexamer	3
+HG03098_pat	4	ORF >= 403 aa	1
+HG03098_pat	5	full-length (both C-terminal intervals)	1
+HG03130_hap1	0	copies	789
+HG03130_hap1	1	two homeodomains	106
+HG03130_hap1	2	strong- or alternative-tier hexamer	7
+HG03130_hap1	3	strong-tier hexamer	5
+HG03130_hap1	4	ORF >= 403 aa	1
+HG03130_hap1	5	full-length (both C-terminal intervals)	1
+HG03130_hap2	0	copies	549
+HG03130_hap2	1	two homeodomains	178
+HG03130_hap2	2	strong- or alternative-tier hexamer	4
+HG03130_hap2	3	strong-tier hexamer	2
+HG03130_hap2	4	ORF >= 403 aa	1
+HG03130_hap2	5	full-length (both C-terminal intervals)	1
+HG03139_hap1	0	copies	590
+HG03139_hap1	1	two homeodomains	107
+HG03139_hap1	2	strong- or alternative-tier hexamer	4
+HG03139_hap1	3	strong-tier hexamer	2
+HG03139_hap1	4	ORF >= 403 aa	1
+HG03139_hap1	5	full-length (both C-terminal intervals)	1
+HG03139_hap2	0	copies	566
+HG03139_hap2	1	two homeodomains	74
+HG03139_hap2	2	strong- or alternative-tier hexamer	6
+HG03139_hap2	3	strong-tier hexamer	5
+HG03139_hap2	4	ORF >= 403 aa	1
+HG03139_hap2	5	full-length (both C-terminal intervals)	1
+HG03195_hap1	0	copies	458
+HG03195_hap1	1	two homeodomains	74
+HG03195_hap1	2	strong- or alternative-tier hexamer	2
+HG03195_hap1	3	strong-tier hexamer	2
+HG03195_hap1	4	ORF >= 403 aa	1
+HG03195_hap1	5	full-length (both C-terminal intervals)	1
+HG03195_hap2	0	copies	661
+HG03195_hap2	1	two homeodomains	157
+HG03195_hap2	2	strong- or alternative-tier hexamer	4
+HG03195_hap2	3	strong-tier hexamer	3
+HG03195_hap2	4	ORF >= 403 aa	1
+HG03195_hap2	5	full-length (both C-terminal intervals)	1
+HG03209_hap1	0	copies	593
+HG03209_hap1	1	two homeodomains	95
+HG03209_hap1	2	strong- or alternative-tier hexamer	8
+HG03209_hap1	3	strong-tier hexamer	5
+HG03209_hap1	4	ORF >= 403 aa	1
+HG03209_hap1	5	full-length (both C-terminal intervals)	1
+HG03209_hap2	0	copies	517
+HG03209_hap2	1	two homeodomains	98
+HG03209_hap2	2	strong- or alternative-tier hexamer	5
+HG03209_hap2	3	strong-tier hexamer	1
+HG03209_hap2	4	ORF >= 403 aa	0
+HG03209_hap2	5	full-length (both C-terminal intervals)	0
+HG03225_hap1	0	copies	480
+HG03225_hap1	1	two homeodomains	71
+HG03225_hap1	2	strong- or alternative-tier hexamer	4
+HG03225_hap1	3	strong-tier hexamer	2
+HG03225_hap1	4	ORF >= 403 aa	1
+HG03225_hap1	5	full-length (both C-terminal intervals)	1
+HG03225_hap2	0	copies	606
+HG03225_hap2	1	two homeodomains	102
+HG03225_hap2	2	strong- or alternative-tier hexamer	7
+HG03225_hap2	3	strong-tier hexamer	4
+HG03225_hap2	4	ORF >= 403 aa	1
+HG03225_hap2	5	full-length (both C-terminal intervals)	1
+HG03239_mat	0	copies	463
+HG03239_mat	1	two homeodomains	67
+HG03239_mat	2	strong- or alternative-tier hexamer	3
+HG03239_mat	3	strong-tier hexamer	2
+HG03239_mat	4	ORF >= 403 aa	1
+HG03239_mat	5	full-length (both C-terminal intervals)	1
+HG03239_pat	0	copies	469
+HG03239_pat	1	two homeodomains	88
+HG03239_pat	2	strong- or alternative-tier hexamer	2
+HG03239_pat	3	strong-tier hexamer	0
+HG03239_pat	4	ORF >= 403 aa	0
+HG03239_pat	5	full-length (both C-terminal intervals)	0
+HG03270_hap1	0	copies	496
+HG03270_hap1	1	two homeodomains	81
+HG03270_hap1	2	strong- or alternative-tier hexamer	4
+HG03270_hap1	3	strong-tier hexamer	1
+HG03270_hap1	4	ORF >= 403 aa	0
+HG03270_hap1	5	full-length (both C-terminal intervals)	0
+HG03270_hap2	0	copies	590
+HG03270_hap2	1	two homeodomains	106
+HG03270_hap2	2	strong- or alternative-tier hexamer	6
+HG03270_hap2	3	strong-tier hexamer	3
+HG03270_hap2	4	ORF >= 403 aa	1
+HG03270_hap2	5	full-length (both C-terminal intervals)	1
+HG03369_hap1	0	copies	583
+HG03369_hap1	1	two homeodomains	93
+HG03369_hap1	2	strong- or alternative-tier hexamer	8
+HG03369_hap1	3	strong-tier hexamer	4
+HG03369_hap1	4	ORF >= 403 aa	1
+HG03369_hap1	5	full-length (both C-terminal intervals)	1
+HG03369_hap2	0	copies	404
+HG03369_hap2	1	two homeodomains	88
+HG03369_hap2	2	strong- or alternative-tier hexamer	4
+HG03369_hap2	3	strong-tier hexamer	1
+HG03369_hap2	4	ORF >= 403 aa	1
+HG03369_hap2	5	full-length (both C-terminal intervals)	1
+HG03453_mat	0	copies	619
+HG03453_mat	1	two homeodomains	131
+HG03453_mat	2	strong- or alternative-tier hexamer	6
+HG03453_mat	3	strong-tier hexamer	3
+HG03453_mat	4	ORF >= 403 aa	1
+HG03453_mat	5	full-length (both C-terminal intervals)	1
+HG03453_pat	0	copies	402
+HG03453_pat	1	two homeodomains	103
+HG03453_pat	2	strong- or alternative-tier hexamer	5
+HG03453_pat	3	strong-tier hexamer	3
+HG03453_pat	4	ORF >= 403 aa	1
+HG03453_pat	5	full-length (both C-terminal intervals)	1
+HG03470_hap1	0	copies	469
+HG03470_hap1	1	two homeodomains	67
+HG03470_hap1	2	strong- or alternative-tier hexamer	5
+HG03470_hap1	3	strong-tier hexamer	2
+HG03470_hap1	4	ORF >= 403 aa	1
+HG03470_hap1	5	full-length (both C-terminal intervals)	1
+HG03470_hap2	0	copies	616
+HG03470_hap2	1	two homeodomains	118
+HG03470_hap2	2	strong- or alternative-tier hexamer	5
+HG03470_hap2	3	strong-tier hexamer	4
+HG03470_hap2	4	ORF >= 403 aa	1
+HG03470_hap2	5	full-length (both C-terminal intervals)	1
+HG03471_hap1	0	copies	633
+HG03471_hap1	1	two homeodomains	103
+HG03471_hap1	2	strong- or alternative-tier hexamer	7
+HG03471_hap1	3	strong-tier hexamer	3
+HG03471_hap1	4	ORF >= 403 aa	1
+HG03471_hap1	5	full-length (both C-terminal intervals)	1
+HG03471_hap2	0	copies	409
+HG03471_hap2	1	two homeodomains	88
+HG03471_hap2	2	strong- or alternative-tier hexamer	6
+HG03471_hap2	3	strong-tier hexamer	2
+HG03471_hap2	4	ORF >= 403 aa	1
+HG03471_hap2	5	full-length (both C-terminal intervals)	1
+HG03486_mat	0	copies	621
+HG03486_mat	1	two homeodomains	95
+HG03486_mat	2	strong- or alternative-tier hexamer	10
+HG03486_mat	3	strong-tier hexamer	6
+HG03486_mat	4	ORF >= 403 aa	1
+HG03486_mat	5	full-length (both C-terminal intervals)	1
+HG03486_pat	0	copies	510
+HG03486_pat	1	two homeodomains	77
+HG03486_pat	2	strong- or alternative-tier hexamer	4
+HG03486_pat	3	strong-tier hexamer	2
+HG03486_pat	4	ORF >= 403 aa	1
+HG03486_pat	5	full-length (both C-terminal intervals)	1
+HG03516_mat	0	copies	561
+HG03516_mat	1	two homeodomains	159
+HG03516_mat	2	strong- or alternative-tier hexamer	3
+HG03516_mat	3	strong-tier hexamer	2
+HG03516_mat	4	ORF >= 403 aa	1
+HG03516_mat	5	full-length (both C-terminal intervals)	1
+HG03516_pat	0	copies	576
+HG03516_pat	1	two homeodomains	76
+HG03516_pat	2	strong- or alternative-tier hexamer	5
+HG03516_pat	3	strong-tier hexamer	2
+HG03516_pat	4	ORF >= 403 aa	0
+HG03516_pat	5	full-length (both C-terminal intervals)	0
+HG03521_hap1	0	copies	442
+HG03521_hap1	1	two homeodomains	66
+HG03521_hap1	2	strong- or alternative-tier hexamer	3
+HG03521_hap1	3	strong-tier hexamer	3
+HG03521_hap1	4	ORF >= 403 aa	1
+HG03521_hap1	5	full-length (both C-terminal intervals)	1
+HG03521_hap2	0	copies	506
+HG03521_hap2	1	two homeodomains	103
+HG03521_hap2	2	strong- or alternative-tier hexamer	3
+HG03521_hap2	3	strong-tier hexamer	1
+HG03521_hap2	4	ORF >= 403 aa	1
+HG03521_hap2	5	full-length (both C-terminal intervals)	1
+HG03540_mat	0	copies	673
+HG03540_mat	1	two homeodomains	112
+HG03540_mat	2	strong- or alternative-tier hexamer	6
+HG03540_mat	3	strong-tier hexamer	4
+HG03540_mat	4	ORF >= 403 aa	0
+HG03540_mat	5	full-length (both C-terminal intervals)	0
+HG03540_pat	0	copies	579
+HG03540_pat	1	two homeodomains	103
+HG03540_pat	2	strong- or alternative-tier hexamer	5
+HG03540_pat	3	strong-tier hexamer	3
+HG03540_pat	4	ORF >= 403 aa	0
+HG03540_pat	5	full-length (both C-terminal intervals)	0
+HG03579_mat	0	copies	674
+HG03579_mat	1	two homeodomains	140
+HG03579_mat	2	strong- or alternative-tier hexamer	7
+HG03579_mat	3	strong-tier hexamer	4
+HG03579_mat	4	ORF >= 403 aa	0
+HG03579_mat	5	full-length (both C-terminal intervals)	0
+HG03579_pat	0	copies	364
+HG03579_pat	1	two homeodomains	75
+HG03579_pat	2	strong- or alternative-tier hexamer	4
+HG03579_pat	3	strong-tier hexamer	1
+HG03579_pat	4	ORF >= 403 aa	1
+HG03579_pat	5	full-length (both C-terminal intervals)	1
+HG03583_hap1	0	copies	505
+HG03583_hap1	1	two homeodomains	102
+HG03583_hap1	2	strong- or alternative-tier hexamer	2
+HG03583_hap1	3	strong-tier hexamer	1
+HG03583_hap1	4	ORF >= 403 aa	1
+HG03583_hap1	5	full-length (both C-terminal intervals)	1
+HG03583_hap2	0	copies	450
+HG03583_hap2	1	two homeodomains	91
+HG03583_hap2	2	strong- or alternative-tier hexamer	4
+HG03583_hap2	3	strong-tier hexamer	2
+HG03583_hap2	4	ORF >= 403 aa	1
+HG03583_hap2	5	full-length (both C-terminal intervals)	1
+HG03654_mat	0	copies	413
+HG03654_mat	1	two homeodomains	60
+HG03654_mat	2	strong- or alternative-tier hexamer	2
+HG03654_mat	3	strong-tier hexamer	1
+HG03654_mat	4	ORF >= 403 aa	0
+HG03654_mat	5	full-length (both C-terminal intervals)	0
+HG03654_pat	0	copies	563
+HG03654_pat	1	two homeodomains	134
+HG03654_pat	2	strong- or alternative-tier hexamer	6
+HG03654_pat	3	strong-tier hexamer	2
+HG03654_pat	4	ORF >= 403 aa	0
+HG03654_pat	5	full-length (both C-terminal intervals)	0
+HG03669_mat	0	copies	514
+HG03669_mat	1	two homeodomains	88
+HG03669_mat	2	strong- or alternative-tier hexamer	3
+HG03669_mat	3	strong-tier hexamer	1
+HG03669_mat	4	ORF >= 403 aa	0
+HG03669_mat	5	full-length (both C-terminal intervals)	0
+HG03669_pat	0	copies	497
+HG03669_pat	1	two homeodomains	75
+HG03669_pat	2	strong- or alternative-tier hexamer	5
+HG03669_pat	3	strong-tier hexamer	3
+HG03669_pat	4	ORF >= 403 aa	1
+HG03669_pat	5	full-length (both C-terminal intervals)	1
+HG03688_mat	0	copies	440
+HG03688_mat	1	two homeodomains	78
+HG03688_mat	2	strong- or alternative-tier hexamer	3
+HG03688_mat	3	strong-tier hexamer	0
+HG03688_mat	4	ORF >= 403 aa	0
+HG03688_mat	5	full-length (both C-terminal intervals)	0
+HG03688_pat	0	copies	514
+HG03688_pat	1	two homeodomains	113
+HG03688_pat	2	strong- or alternative-tier hexamer	6
+HG03688_pat	3	strong-tier hexamer	2
+HG03688_pat	4	ORF >= 403 aa	1
+HG03688_pat	5	full-length (both C-terminal intervals)	1
+HG03704_mat	0	copies	570
+HG03704_mat	1	two homeodomains	66
+HG03704_mat	2	strong- or alternative-tier hexamer	5
+HG03704_mat	3	strong-tier hexamer	2
+HG03704_mat	4	ORF >= 403 aa	0
+HG03704_mat	5	full-length (both C-terminal intervals)	0
+HG03704_pat	0	copies	477
+HG03704_pat	1	two homeodomains	96
+HG03704_pat	2	strong- or alternative-tier hexamer	4
+HG03704_pat	3	strong-tier hexamer	2
+HG03704_pat	4	ORF >= 403 aa	1
+HG03704_pat	5	full-length (both C-terminal intervals)	1
+HG03710_mat	0	copies	552
+HG03710_mat	1	two homeodomains	68
+HG03710_mat	2	strong- or alternative-tier hexamer	6
+HG03710_mat	3	strong-tier hexamer	4
+HG03710_mat	4	ORF >= 403 aa	1
+HG03710_mat	5	full-length (both C-terminal intervals)	1
+HG03710_pat	0	copies	529
+HG03710_pat	1	two homeodomains	91
+HG03710_pat	2	strong- or alternative-tier hexamer	5
+HG03710_pat	3	strong-tier hexamer	3
+HG03710_pat	4	ORF >= 403 aa	1
+HG03710_pat	5	full-length (both C-terminal intervals)	1
+HG03742_hap1	0	copies	390
+HG03742_hap1	1	two homeodomains	95
+HG03742_hap1	2	strong- or alternative-tier hexamer	2
+HG03742_hap1	3	strong-tier hexamer	0
+HG03742_hap1	4	ORF >= 403 aa	0
+HG03742_hap1	5	full-length (both C-terminal intervals)	0
+HG03742_hap2	0	copies	623
+HG03742_hap2	1	two homeodomains	95
+HG03742_hap2	2	strong- or alternative-tier hexamer	5
+HG03742_hap2	3	strong-tier hexamer	3
+HG03742_hap2	4	ORF >= 403 aa	1
+HG03742_hap2	5	full-length (both C-terminal intervals)	1
+HG03784_hap1	0	copies	579
+HG03784_hap1	1	two homeodomains	100
+HG03784_hap1	2	strong- or alternative-tier hexamer	5
+HG03784_hap1	3	strong-tier hexamer	3
+HG03784_hap1	4	ORF >= 403 aa	1
+HG03784_hap1	5	full-length (both C-terminal intervals)	1
+HG03784_hap2	0	copies	432
+HG03784_hap2	1	two homeodomains	99
+HG03784_hap2	2	strong- or alternative-tier hexamer	3
+HG03784_hap2	3	strong-tier hexamer	1
+HG03784_hap2	4	ORF >= 403 aa	0
+HG03784_hap2	5	full-length (both C-terminal intervals)	0
+HG03804_mat	0	copies	556
+HG03804_mat	1	two homeodomains	108
+HG03804_mat	2	strong- or alternative-tier hexamer	5
+HG03804_mat	3	strong-tier hexamer	3
+HG03804_mat	4	ORF >= 403 aa	1
+HG03804_mat	5	full-length (both C-terminal intervals)	1
+HG03804_pat	0	copies	422
+HG03804_pat	1	two homeodomains	73
+HG03804_pat	2	strong- or alternative-tier hexamer	4
+HG03804_pat	3	strong-tier hexamer	1
+HG03804_pat	4	ORF >= 403 aa	1
+HG03804_pat	5	full-length (both C-terminal intervals)	1
+HG03816_mat	0	copies	451
+HG03816_mat	1	two homeodomains	96
+HG03816_mat	2	strong- or alternative-tier hexamer	3
+HG03816_mat	3	strong-tier hexamer	1
+HG03816_mat	4	ORF >= 403 aa	1
+HG03816_mat	5	full-length (both C-terminal intervals)	1
+HG03816_pat	0	copies	472
+HG03816_pat	1	two homeodomains	92
+HG03816_pat	2	strong- or alternative-tier hexamer	1
+HG03816_pat	3	strong-tier hexamer	0
+HG03816_pat	4	ORF >= 403 aa	0
+HG03816_pat	5	full-length (both C-terminal intervals)	0
+HG03831_mat	0	copies	648
+HG03831_mat	1	two homeodomains	108
+HG03831_mat	2	strong- or alternative-tier hexamer	3
+HG03831_mat	3	strong-tier hexamer	2
+HG03831_mat	4	ORF >= 403 aa	0
+HG03831_mat	5	full-length (both C-terminal intervals)	0
+HG03831_pat	0	copies	567
+HG03831_pat	1	two homeodomains	94
+HG03831_pat	2	strong- or alternative-tier hexamer	4
+HG03831_pat	3	strong-tier hexamer	3
+HG03831_pat	4	ORF >= 403 aa	0
+HG03831_pat	5	full-length (both C-terminal intervals)	0
+HG03834_mat	0	copies	561
+HG03834_mat	1	two homeodomains	99
+HG03834_mat	2	strong- or alternative-tier hexamer	4
+HG03834_mat	3	strong-tier hexamer	2
+HG03834_mat	4	ORF >= 403 aa	1
+HG03834_mat	5	full-length (both C-terminal intervals)	1
+HG03834_pat	0	copies	436
+HG03834_pat	1	two homeodomains	81
+HG03834_pat	2	strong- or alternative-tier hexamer	4
+HG03834_pat	3	strong-tier hexamer	1
+HG03834_pat	4	ORF >= 403 aa	1
+HG03834_pat	5	full-length (both C-terminal intervals)	1
+HG03874_hap1	0	copies	430
+HG03874_hap1	1	two homeodomains	49
+HG03874_hap1	2	strong- or alternative-tier hexamer	2
+HG03874_hap1	3	strong-tier hexamer	1
+HG03874_hap1	4	ORF >= 403 aa	0
+HG03874_hap1	5	full-length (both C-terminal intervals)	0
+HG03874_hap2	0	copies	373
+HG03874_hap2	1	two homeodomains	59
+HG03874_hap2	2	strong- or alternative-tier hexamer	2
+HG03874_hap2	3	strong-tier hexamer	0
+HG03874_hap2	4	ORF >= 403 aa	0
+HG03874_hap2	5	full-length (both C-terminal intervals)	0
+HG03927_mat	0	copies	540
+HG03927_mat	1	two homeodomains	79
+HG03927_mat	2	strong- or alternative-tier hexamer	7
+HG03927_mat	3	strong-tier hexamer	3
+HG03927_mat	4	ORF >= 403 aa	0
+HG03927_mat	5	full-length (both C-terminal intervals)	0
+HG03927_pat	0	copies	526
+HG03927_pat	1	two homeodomains	77
+HG03927_pat	2	strong- or alternative-tier hexamer	3
+HG03927_pat	3	strong-tier hexamer	1
+HG03927_pat	4	ORF >= 403 aa	0
+HG03927_pat	5	full-length (both C-terminal intervals)	0
+HG03942_mat	0	copies	501
+HG03942_mat	1	two homeodomains	81
+HG03942_mat	2	strong- or alternative-tier hexamer	5
+HG03942_mat	3	strong-tier hexamer	3
+HG03942_mat	4	ORF >= 403 aa	1
+HG03942_mat	5	full-length (both C-terminal intervals)	1
+HG03942_pat	0	copies	524
+HG03942_pat	1	two homeodomains	125
+HG03942_pat	2	strong- or alternative-tier hexamer	3
+HG03942_pat	3	strong-tier hexamer	2
+HG03942_pat	4	ORF >= 403 aa	2
+HG03942_pat	5	full-length (both C-terminal intervals)	2
+HG04115_mat	0	copies	631
+HG04115_mat	1	two homeodomains	118
+HG04115_mat	2	strong- or alternative-tier hexamer	8
+HG04115_mat	3	strong-tier hexamer	4
+HG04115_mat	4	ORF >= 403 aa	1
+HG04115_mat	5	full-length (both C-terminal intervals)	1
+HG04115_pat	0	copies	515
+HG04115_pat	1	two homeodomains	79
+HG04115_pat	2	strong- or alternative-tier hexamer	4
+HG04115_pat	3	strong-tier hexamer	1
+HG04115_pat	4	ORF >= 403 aa	0
+HG04115_pat	5	full-length (both C-terminal intervals)	0
+HG04157_mat	0	copies	522
+HG04157_mat	1	two homeodomains	85
+HG04157_mat	2	strong- or alternative-tier hexamer	4
+HG04157_mat	3	strong-tier hexamer	2
+HG04157_mat	4	ORF >= 403 aa	1
+HG04157_mat	5	full-length (both C-terminal intervals)	1
+HG04157_pat	0	copies	524
+HG04157_pat	1	two homeodomains	112
+HG04157_pat	2	strong- or alternative-tier hexamer	5
+HG04157_pat	3	strong-tier hexamer	2
+HG04157_pat	4	ORF >= 403 aa	1
+HG04157_pat	5	full-length (both C-terminal intervals)	1
+HG04160_mat	0	copies	544
+HG04160_mat	1	two homeodomains	113
+HG04160_mat	2	strong- or alternative-tier hexamer	3
+HG04160_mat	3	strong-tier hexamer	2
+HG04160_mat	4	ORF >= 403 aa	1
+HG04160_mat	5	full-length (both C-terminal intervals)	1
+HG04160_pat	0	copies	554
+HG04160_pat	1	two homeodomains	104
+HG04160_pat	2	strong- or alternative-tier hexamer	6
+HG04160_pat	3	strong-tier hexamer	4
+HG04160_pat	4	ORF >= 403 aa	1
+HG04160_pat	5	full-length (both C-terminal intervals)	1
+HG04184_mat	0	copies	560
+HG04184_mat	1	two homeodomains	88
+HG04184_mat	2	strong- or alternative-tier hexamer	4
+HG04184_mat	3	strong-tier hexamer	3
+HG04184_mat	4	ORF >= 403 aa	1
+HG04184_mat	5	full-length (both C-terminal intervals)	1
+HG04184_pat	0	copies	421
+HG04184_pat	1	two homeodomains	56
+HG04184_pat	2	strong- or alternative-tier hexamer	4
+HG04184_pat	3	strong-tier hexamer	2
+HG04184_pat	4	ORF >= 403 aa	1
+HG04184_pat	5	full-length (both C-terminal intervals)	1
+HG04187_mat	0	copies	452
+HG04187_mat	1	two homeodomains	94
+HG04187_mat	2	strong- or alternative-tier hexamer	4
+HG04187_mat	3	strong-tier hexamer	1
+HG04187_mat	4	ORF >= 403 aa	1
+HG04187_mat	5	full-length (both C-terminal intervals)	1
+HG04187_pat	0	copies	500
+HG04187_pat	1	two homeodomains	122
+HG04187_pat	2	strong- or alternative-tier hexamer	5
+HG04187_pat	3	strong-tier hexamer	1
+HG04187_pat	4	ORF >= 403 aa	1
+HG04187_pat	5	full-length (both C-terminal intervals)	1
+HG04199_mat	0	copies	410
+HG04199_mat	1	two homeodomains	80
+HG04199_mat	2	strong- or alternative-tier hexamer	3
+HG04199_mat	3	strong-tier hexamer	1
+HG04199_mat	4	ORF >= 403 aa	0
+HG04199_mat	5	full-length (both C-terminal intervals)	0
+HG04199_pat	0	copies	577
+HG04199_pat	1	two homeodomains	108
+HG04199_pat	2	strong- or alternative-tier hexamer	6
+HG04199_pat	3	strong-tier hexamer	3
+HG04199_pat	4	ORF >= 403 aa	1
+HG04199_pat	5	full-length (both C-terminal intervals)	1
+HG04204_mat	0	copies	620
+HG04204_mat	1	two homeodomains	121
+HG04204_mat	2	strong- or alternative-tier hexamer	6
+HG04204_mat	3	strong-tier hexamer	3
+HG04204_mat	4	ORF >= 403 aa	0
+HG04204_mat	5	full-length (both C-terminal intervals)	0
+HG04204_pat	0	copies	513
+HG04204_pat	1	two homeodomains	68
+HG04204_pat	2	strong- or alternative-tier hexamer	3
+HG04204_pat	3	strong-tier hexamer	2
+HG04204_pat	4	ORF >= 403 aa	0
+HG04204_pat	5	full-length (both C-terminal intervals)	0
+HG04228_mat	0	copies	534
+HG04228_mat	1	two homeodomains	90
+HG04228_mat	2	strong- or alternative-tier hexamer	4
+HG04228_mat	3	strong-tier hexamer	2
+HG04228_mat	4	ORF >= 403 aa	0
+HG04228_mat	5	full-length (both C-terminal intervals)	0
+HG04228_pat	0	copies	390
+HG04228_pat	1	two homeodomains	61
+HG04228_pat	2	strong- or alternative-tier hexamer	4
+HG04228_pat	3	strong-tier hexamer	1
+HG04228_pat	4	ORF >= 403 aa	1
+HG04228_pat	5	full-length (both C-terminal intervals)	1
+HG06807_mat	0	copies	528
+HG06807_mat	1	two homeodomains	79
+HG06807_mat	2	strong- or alternative-tier hexamer	3
+HG06807_mat	3	strong-tier hexamer	3
+HG06807_mat	4	ORF >= 403 aa	0
+HG06807_mat	5	full-length (both C-terminal intervals)	0
+HG06807_pat	0	copies	466
+HG06807_pat	1	two homeodomains	85
+HG06807_pat	2	strong- or alternative-tier hexamer	3
+HG06807_pat	3	strong-tier hexamer	2
+HG06807_pat	4	ORF >= 403 aa	1
+HG06807_pat	5	full-length (both C-terminal intervals)	1
+NA18505_hap1	0	copies	577
+NA18505_hap1	1	two homeodomains	106
+NA18505_hap1	2	strong- or alternative-tier hexamer	5
+NA18505_hap1	3	strong-tier hexamer	3
+NA18505_hap1	4	ORF >= 403 aa	1
+NA18505_hap1	5	full-length (both C-terminal intervals)	1
+NA18505_hap2	0	copies	569
+NA18505_hap2	1	two homeodomains	68
+NA18505_hap2	2	strong- or alternative-tier hexamer	3
+NA18505_hap2	3	strong-tier hexamer	2
+NA18505_hap2	4	ORF >= 403 aa	0
+NA18505_hap2	5	full-length (both C-terminal intervals)	0
+NA18508_hap1	0	copies	458
+NA18508_hap1	1	two homeodomains	67
+NA18508_hap1	2	strong- or alternative-tier hexamer	4
+NA18508_hap1	3	strong-tier hexamer	1
+NA18508_hap1	4	ORF >= 403 aa	0
+NA18508_hap1	5	full-length (both C-terminal intervals)	0
+NA18508_hap2	0	copies	535
+NA18508_hap2	1	two homeodomains	97
+NA18508_hap2	2	strong- or alternative-tier hexamer	1
+NA18508_hap2	3	strong-tier hexamer	0
+NA18508_hap2	4	ORF >= 403 aa	0
+NA18508_hap2	5	full-length (both C-terminal intervals)	0
+NA18522_hap1	0	copies	726
+NA18522_hap1	1	two homeodomains	142
+NA18522_hap1	2	strong- or alternative-tier hexamer	8
+NA18522_hap1	3	strong-tier hexamer	4
+NA18522_hap1	4	ORF >= 403 aa	1
+NA18522_hap1	5	full-length (both C-terminal intervals)	1
+NA18522_hap2	0	copies	477
+NA18522_hap2	1	two homeodomains	90
+NA18522_hap2	2	strong- or alternative-tier hexamer	4
+NA18522_hap2	3	strong-tier hexamer	2
+NA18522_hap2	4	ORF >= 403 aa	1
+NA18522_hap2	5	full-length (both C-terminal intervals)	1
+NA18565_hap1	0	copies	663
+NA18565_hap1	1	two homeodomains	112
+NA18565_hap1	2	strong- or alternative-tier hexamer	7
+NA18565_hap1	3	strong-tier hexamer	3
+NA18565_hap1	4	ORF >= 403 aa	0
+NA18565_hap1	5	full-length (both C-terminal intervals)	0
+NA18565_hap2	0	copies	479
+NA18565_hap2	1	two homeodomains	64
+NA18565_hap2	2	strong- or alternative-tier hexamer	3
+NA18565_hap2	3	strong-tier hexamer	1
+NA18565_hap2	4	ORF >= 403 aa	0
+NA18565_hap2	5	full-length (both C-terminal intervals)	0
+NA18570_hap1	0	copies	335
+NA18570_hap1	1	two homeodomains	65
+NA18570_hap1	2	strong- or alternative-tier hexamer	1
+NA18570_hap1	3	strong-tier hexamer	0
+NA18570_hap1	4	ORF >= 403 aa	0
+NA18570_hap1	5	full-length (both C-terminal intervals)	0
+NA18570_hap2	0	copies	517
+NA18570_hap2	1	two homeodomains	90
+NA18570_hap2	2	strong- or alternative-tier hexamer	4
+NA18570_hap2	3	strong-tier hexamer	2
+NA18570_hap2	4	ORF >= 403 aa	1
+NA18570_hap2	5	full-length (both C-terminal intervals)	1
+NA18608_hap1	0	copies	654
+NA18608_hap1	1	two homeodomains	100
+NA18608_hap1	2	strong- or alternative-tier hexamer	7
+NA18608_hap1	3	strong-tier hexamer	3
+NA18608_hap1	4	ORF >= 403 aa	0
+NA18608_hap1	5	full-length (both C-terminal intervals)	0
+NA18608_hap2	0	copies	392
+NA18608_hap2	1	two homeodomains	66
+NA18608_hap2	2	strong- or alternative-tier hexamer	3
+NA18608_hap2	3	strong-tier hexamer	1
+NA18608_hap2	4	ORF >= 403 aa	0
+NA18608_hap2	5	full-length (both C-terminal intervals)	0
+NA18620_hap1	0	copies	441
+NA18620_hap1	1	two homeodomains	66
+NA18620_hap1	2	strong- or alternative-tier hexamer	3
+NA18620_hap1	3	strong-tier hexamer	2
+NA18620_hap1	4	ORF >= 403 aa	1
+NA18620_hap1	5	full-length (both C-terminal intervals)	1
+NA18620_hap2	0	copies	592
+NA18620_hap2	1	two homeodomains	83
+NA18620_hap2	2	strong- or alternative-tier hexamer	6
+NA18620_hap2	3	strong-tier hexamer	3
+NA18620_hap2	4	ORF >= 403 aa	1
+NA18620_hap2	5	full-length (both C-terminal intervals)	1
+NA18747_hap1	0	copies	623
+NA18747_hap1	1	two homeodomains	98
+NA18747_hap1	2	strong- or alternative-tier hexamer	4
+NA18747_hap1	3	strong-tier hexamer	2
+NA18747_hap1	4	ORF >= 403 aa	0
+NA18747_hap1	5	full-length (both C-terminal intervals)	0
+NA18747_hap2	0	copies	434
+NA18747_hap2	1	two homeodomains	55
+NA18747_hap2	2	strong- or alternative-tier hexamer	5
+NA18747_hap2	3	strong-tier hexamer	3
+NA18747_hap2	4	ORF >= 403 aa	1
+NA18747_hap2	5	full-length (both C-terminal intervals)	1
+NA18879_hap1	0	copies	817
+NA18879_hap1	1	two homeodomains	153
+NA18879_hap1	2	strong- or alternative-tier hexamer	7
+NA18879_hap1	3	strong-tier hexamer	5
+NA18879_hap1	4	ORF >= 403 aa	1
+NA18879_hap1	5	full-length (both C-terminal intervals)	1
+NA18879_hap2	0	copies	495
+NA18879_hap2	1	two homeodomains	80
+NA18879_hap2	2	strong- or alternative-tier hexamer	5
+NA18879_hap2	3	strong-tier hexamer	2
+NA18879_hap2	4	ORF >= 403 aa	1
+NA18879_hap2	5	full-length (both C-terminal intervals)	1
+NA18906_mat	0	copies	644
+NA18906_mat	1	two homeodomains	141
+NA18906_mat	2	strong- or alternative-tier hexamer	6
+NA18906_mat	3	strong-tier hexamer	3
+NA18906_mat	4	ORF >= 403 aa	1
+NA18906_mat	5	full-length (both C-terminal intervals)	1
+NA18906_pat	0	copies	412
+NA18906_pat	1	two homeodomains	113
+NA18906_pat	2	strong- or alternative-tier hexamer	5
+NA18906_pat	3	strong-tier hexamer	3
+NA18906_pat	4	ORF >= 403 aa	1
+NA18906_pat	5	full-length (both C-terminal intervals)	1
+NA18940_hap1	0	copies	340
+NA18940_hap1	1	two homeodomains	45
+NA18940_hap1	2	strong- or alternative-tier hexamer	3
+NA18940_hap1	3	strong-tier hexamer	2
+NA18940_hap1	4	ORF >= 403 aa	0
+NA18940_hap1	5	full-length (both C-terminal intervals)	0
+NA18940_hap2	0	copies	285
+NA18940_hap2	1	two homeodomains	46
+NA18940_hap2	2	strong- or alternative-tier hexamer	2
+NA18940_hap2	3	strong-tier hexamer	0
+NA18940_hap2	4	ORF >= 403 aa	0
+NA18940_hap2	5	full-length (both C-terminal intervals)	0
+NA18943_hap1	0	copies	406
+NA18943_hap1	1	two homeodomains	86
+NA18943_hap1	2	strong- or alternative-tier hexamer	1
+NA18943_hap1	3	strong-tier hexamer	0
+NA18943_hap1	4	ORF >= 403 aa	0
+NA18943_hap1	5	full-length (both C-terminal intervals)	0
+NA18943_hap2	0	copies	513
+NA18943_hap2	1	two homeodomains	76
+NA18943_hap2	2	strong- or alternative-tier hexamer	3
+NA18943_hap2	3	strong-tier hexamer	2
+NA18943_hap2	4	ORF >= 403 aa	0
+NA18943_hap2	5	full-length (both C-terminal intervals)	0
+NA18944_hap1	0	copies	655
+NA18944_hap1	1	two homeodomains	96
+NA18944_hap1	2	strong- or alternative-tier hexamer	4
+NA18944_hap1	3	strong-tier hexamer	2
+NA18944_hap1	4	ORF >= 403 aa	0
+NA18944_hap1	5	full-length (both C-terminal intervals)	0
+NA18944_hap2	0	copies	452
+NA18944_hap2	1	two homeodomains	56
+NA18944_hap2	2	strong- or alternative-tier hexamer	4
+NA18944_hap2	3	strong-tier hexamer	1
+NA18944_hap2	4	ORF >= 403 aa	0
+NA18944_hap2	5	full-length (both C-terminal intervals)	0
+NA18945_hap1	0	copies	645
+NA18945_hap1	1	two homeodomains	95
+NA18945_hap1	2	strong- or alternative-tier hexamer	3
+NA18945_hap1	3	strong-tier hexamer	2
+NA18945_hap1	4	ORF >= 403 aa	0
+NA18945_hap1	5	full-length (both C-terminal intervals)	0
+NA18945_hap2	0	copies	440
+NA18945_hap2	1	two homeodomains	55
+NA18945_hap2	2	strong- or alternative-tier hexamer	4
+NA18945_hap2	3	strong-tier hexamer	2
+NA18945_hap2	4	ORF >= 403 aa	0
+NA18945_hap2	5	full-length (both C-terminal intervals)	0
+NA18948_hap1	0	copies	357
+NA18948_hap1	1	two homeodomains	62
+NA18948_hap1	2	strong- or alternative-tier hexamer	3
+NA18948_hap1	3	strong-tier hexamer	1
+NA18948_hap1	4	ORF >= 403 aa	1
+NA18948_hap1	5	full-length (both C-terminal intervals)	1
+NA18948_hap2	0	copies	498
+NA18948_hap2	1	two homeodomains	70
+NA18948_hap2	2	strong- or alternative-tier hexamer	4
+NA18948_hap2	3	strong-tier hexamer	2
+NA18948_hap2	4	ORF >= 403 aa	1
+NA18948_hap2	5	full-length (both C-terminal intervals)	1
+NA18952_hap1	0	copies	495
+NA18952_hap1	1	two homeodomains	66
+NA18952_hap1	2	strong- or alternative-tier hexamer	2
+NA18952_hap1	3	strong-tier hexamer	1
+NA18952_hap1	4	ORF >= 403 aa	0
+NA18952_hap1	5	full-length (both C-terminal intervals)	0
+NA18952_hap2	0	copies	339
+NA18952_hap2	1	two homeodomains	56
+NA18952_hap2	2	strong- or alternative-tier hexamer	3
+NA18952_hap2	3	strong-tier hexamer	0
+NA18952_hap2	4	ORF >= 403 aa	0
+NA18952_hap2	5	full-length (both C-terminal intervals)	0
+NA18959_hap1	0	copies	441
+NA18959_hap1	1	two homeodomains	54
+NA18959_hap1	2	strong- or alternative-tier hexamer	5
+NA18959_hap1	3	strong-tier hexamer	2
+NA18959_hap1	4	ORF >= 403 aa	1
+NA18959_hap1	5	full-length (both C-terminal intervals)	1
+NA18959_hap2	0	copies	539
+NA18959_hap2	1	two homeodomains	90
+NA18959_hap2	2	strong- or alternative-tier hexamer	4
+NA18959_hap2	3	strong-tier hexamer	2
+NA18959_hap2	4	ORF >= 403 aa	1
+NA18959_hap2	5	full-length (both C-terminal intervals)	1
+NA18960_hap1	0	copies	655
+NA18960_hap1	1	two homeodomains	97
+NA18960_hap1	2	strong- or alternative-tier hexamer	4
+NA18960_hap1	3	strong-tier hexamer	3
+NA18960_hap1	4	ORF >= 403 aa	1
+NA18960_hap1	5	full-length (both C-terminal intervals)	1
+NA18960_hap2	0	copies	373
+NA18960_hap2	1	two homeodomains	55
+NA18960_hap2	2	strong- or alternative-tier hexamer	6
+NA18960_hap2	3	strong-tier hexamer	2
+NA18960_hap2	4	ORF >= 403 aa	0
+NA18960_hap2	5	full-length (both C-terminal intervals)	0
+NA18967_hap1	0	copies	594
+NA18967_hap1	1	two homeodomains	80
+NA18967_hap1	2	strong- or alternative-tier hexamer	5
+NA18967_hap1	3	strong-tier hexamer	2
+NA18967_hap1	4	ORF >= 403 aa	0
+NA18967_hap1	5	full-length (both C-terminal intervals)	0
+NA18967_hap2	0	copies	385
+NA18967_hap2	1	two homeodomains	64
+NA18967_hap2	2	strong- or alternative-tier hexamer	5
+NA18967_hap2	3	strong-tier hexamer	3
+NA18967_hap2	4	ORF >= 403 aa	0
+NA18967_hap2	5	full-length (both C-terminal intervals)	0
+NA18970_hap1	0	copies	439
+NA18970_hap1	1	two homeodomains	91
+NA18970_hap1	2	strong- or alternative-tier hexamer	4
+NA18970_hap1	3	strong-tier hexamer	2
+NA18970_hap1	4	ORF >= 403 aa	1
+NA18970_hap1	5	full-length (both C-terminal intervals)	1
+NA18970_hap2	0	copies	695
+NA18970_hap2	1	two homeodomains	119
+NA18970_hap2	2	strong- or alternative-tier hexamer	7
+NA18970_hap2	3	strong-tier hexamer	3
+NA18970_hap2	4	ORF >= 403 aa	0
+NA18970_hap2	5	full-length (both C-terminal intervals)	0
+NA18971_hap1	0	copies	612
+NA18971_hap1	1	two homeodomains	76
+NA18971_hap1	2	strong- or alternative-tier hexamer	3
+NA18971_hap1	3	strong-tier hexamer	2
+NA18971_hap1	4	ORF >= 403 aa	0
+NA18971_hap1	5	full-length (both C-terminal intervals)	0
+NA18971_hap2	0	copies	336
+NA18971_hap2	1	two homeodomains	60
+NA18971_hap2	2	strong- or alternative-tier hexamer	2
+NA18971_hap2	3	strong-tier hexamer	1
+NA18971_hap2	4	ORF >= 403 aa	0
+NA18971_hap2	5	full-length (both C-terminal intervals)	0
+NA18974_hap1	0	copies	447
+NA18974_hap1	1	two homeodomains	61
+NA18974_hap1	2	strong- or alternative-tier hexamer	3
+NA18974_hap1	3	strong-tier hexamer	1
+NA18974_hap1	4	ORF >= 403 aa	0
+NA18974_hap1	5	full-length (both C-terminal intervals)	0
+NA18974_hap2	0	copies	365
+NA18974_hap2	1	two homeodomains	60
+NA18974_hap2	2	strong- or alternative-tier hexamer	1
+NA18974_hap2	3	strong-tier hexamer	1
+NA18974_hap2	4	ORF >= 403 aa	0
+NA18974_hap2	5	full-length (both C-terminal intervals)	0
+NA18976_hap1	0	copies	383
+NA18976_hap1	1	two homeodomains	56
+NA18976_hap1	2	strong- or alternative-tier hexamer	1
+NA18976_hap1	3	strong-tier hexamer	1
+NA18976_hap1	4	ORF >= 403 aa	0
+NA18976_hap1	5	full-length (both C-terminal intervals)	0
+NA18976_hap2	0	copies	499
+NA18976_hap2	1	two homeodomains	81
+NA18976_hap2	2	strong- or alternative-tier hexamer	4
+NA18976_hap2	3	strong-tier hexamer	2
+NA18976_hap2	4	ORF >= 403 aa	1
+NA18976_hap2	5	full-length (both C-terminal intervals)	1
+NA18982_hap1	0	copies	621
+NA18982_hap1	1	two homeodomains	97
+NA18982_hap1	2	strong- or alternative-tier hexamer	5
+NA18982_hap1	3	strong-tier hexamer	3
+NA18982_hap1	4	ORF >= 403 aa	0
+NA18982_hap1	5	full-length (both C-terminal intervals)	0
+NA18982_hap2	0	copies	483
+NA18982_hap2	1	two homeodomains	66
+NA18982_hap2	2	strong- or alternative-tier hexamer	5
+NA18982_hap2	3	strong-tier hexamer	3
+NA18982_hap2	4	ORF >= 403 aa	0
+NA18982_hap2	5	full-length (both C-terminal intervals)	0
+NA18983_hap1	0	copies	425
+NA18983_hap1	1	two homeodomains	68
+NA18983_hap1	2	strong- or alternative-tier hexamer	4
+NA18983_hap1	3	strong-tier hexamer	1
+NA18983_hap1	4	ORF >= 403 aa	0
+NA18983_hap1	5	full-length (both C-terminal intervals)	0
+NA18983_hap2	0	copies	596
+NA18983_hap2	1	two homeodomains	79
+NA18983_hap2	2	strong- or alternative-tier hexamer	6
+NA18983_hap2	3	strong-tier hexamer	3
+NA18983_hap2	4	ORF >= 403 aa	0
+NA18983_hap2	5	full-length (both C-terminal intervals)	0
+NA19036_hap1	0	copies	612
+NA19036_hap1	1	two homeodomains	108
+NA19036_hap1	2	strong- or alternative-tier hexamer	6
+NA19036_hap1	3	strong-tier hexamer	3
+NA19036_hap1	4	ORF >= 403 aa	1
+NA19036_hap1	5	full-length (both C-terminal intervals)	1
+NA19036_hap2	0	copies	514
+NA19036_hap2	1	two homeodomains	78
+NA19036_hap2	2	strong- or alternative-tier hexamer	5
+NA19036_hap2	3	strong-tier hexamer	1
+NA19036_hap2	4	ORF >= 403 aa	0
+NA19036_hap2	5	full-length (both C-terminal intervals)	0
+NA19043_hap1	0	copies	573
+NA19043_hap1	1	two homeodomains	150
+NA19043_hap1	2	strong- or alternative-tier hexamer	2
+NA19043_hap1	3	strong-tier hexamer	0
+NA19043_hap1	4	ORF >= 403 aa	0
+NA19043_hap1	5	full-length (both C-terminal intervals)	0
+NA19043_hap2	0	copies	586
+NA19043_hap2	1	two homeodomains	185
+NA19043_hap2	2	strong- or alternative-tier hexamer	3
+NA19043_hap2	3	strong-tier hexamer	2
+NA19043_hap2	4	ORF >= 403 aa	1
+NA19043_hap2	5	full-length (both C-terminal intervals)	1
+NA19087_hap1	0	copies	487
+NA19087_hap1	1	two homeodomains	64
+NA19087_hap1	2	strong- or alternative-tier hexamer	4
+NA19087_hap1	3	strong-tier hexamer	2
+NA19087_hap1	4	ORF >= 403 aa	0
+NA19087_hap1	5	full-length (both C-terminal intervals)	0
+NA19087_hap2	0	copies	507
+NA19087_hap2	1	two homeodomains	83
+NA19087_hap2	2	strong- or alternative-tier hexamer	5
+NA19087_hap2	3	strong-tier hexamer	3
+NA19087_hap2	4	ORF >= 403 aa	0
+NA19087_hap2	5	full-length (both C-terminal intervals)	0
+NA19159_hap1	0	copies	675
+NA19159_hap1	1	two homeodomains	116
+NA19159_hap1	2	strong- or alternative-tier hexamer	6
+NA19159_hap1	3	strong-tier hexamer	4
+NA19159_hap1	4	ORF >= 403 aa	1
+NA19159_hap1	5	full-length (both C-terminal intervals)	1
+NA19159_hap2	0	copies	460
+NA19159_hap2	1	two homeodomains	76
+NA19159_hap2	2	strong- or alternative-tier hexamer	4
+NA19159_hap2	3	strong-tier hexamer	3
+NA19159_hap2	4	ORF >= 403 aa	0
+NA19159_hap2	5	full-length (both C-terminal intervals)	0
+NA19185_hap1	0	copies	671
+NA19185_hap1	1	two homeodomains	146
+NA19185_hap1	2	strong- or alternative-tier hexamer	6
+NA19185_hap1	3	strong-tier hexamer	4
+NA19185_hap1	4	ORF >= 403 aa	2
+NA19185_hap1	5	full-length (both C-terminal intervals)	2
+NA19185_hap2	0	copies	490
+NA19185_hap2	1	two homeodomains	96
+NA19185_hap2	2	strong- or alternative-tier hexamer	2
+NA19185_hap2	3	strong-tier hexamer	1
+NA19185_hap2	4	ORF >= 403 aa	0
+NA19185_hap2	5	full-length (both C-terminal intervals)	0
+NA19240_mat	0	copies	390
+NA19240_mat	1	two homeodomains	103
+NA19240_mat	2	strong- or alternative-tier hexamer	2
+NA19240_mat	3	strong-tier hexamer	1
+NA19240_mat	4	ORF >= 403 aa	1
+NA19240_mat	5	full-length (both C-terminal intervals)	1
+NA19240_pat	0	copies	599
+NA19240_pat	1	two homeodomains	111
+NA19240_pat	2	strong- or alternative-tier hexamer	3
+NA19240_pat	3	strong-tier hexamer	2
+NA19240_pat	4	ORF >= 403 aa	0
+NA19240_pat	5	full-length (both C-terminal intervals)	0
+NA19338_hap1	0	copies	601
+NA19338_hap1	1	two homeodomains	108
+NA19338_hap1	2	strong- or alternative-tier hexamer	5
+NA19338_hap1	3	strong-tier hexamer	3
+NA19338_hap1	4	ORF >= 403 aa	1
+NA19338_hap1	5	full-length (both C-terminal intervals)	1
+NA19338_hap2	0	copies	654
+NA19338_hap2	1	two homeodomains	118
+NA19338_hap2	2	strong- or alternative-tier hexamer	9
+NA19338_hap2	3	strong-tier hexamer	5
+NA19338_hap2	4	ORF >= 403 aa	2
+NA19338_hap2	5	full-length (both C-terminal intervals)	2
+NA19391_hap1	0	copies	609
+NA19391_hap1	1	two homeodomains	86
+NA19391_hap1	2	strong- or alternative-tier hexamer	6
+NA19391_hap1	3	strong-tier hexamer	3
+NA19391_hap1	4	ORF >= 403 aa	1
+NA19391_hap1	5	full-length (both C-terminal intervals)	1
+NA19391_hap2	0	copies	438
+NA19391_hap2	1	two homeodomains	68
+NA19391_hap2	2	strong- or alternative-tier hexamer	4
+NA19391_hap2	3	strong-tier hexamer	1
+NA19391_hap2	4	ORF >= 403 aa	1
+NA19391_hap2	5	full-length (both C-terminal intervals)	1
+NA19443_hap1	0	copies	768
+NA19443_hap1	1	two homeodomains	132
+NA19443_hap1	2	strong- or alternative-tier hexamer	6
+NA19443_hap1	3	strong-tier hexamer	2
+NA19443_hap1	4	ORF >= 403 aa	0
+NA19443_hap1	5	full-length (both C-terminal intervals)	0
+NA19443_hap2	0	copies	438
+NA19443_hap2	1	two homeodomains	99
+NA19443_hap2	2	strong- or alternative-tier hexamer	4
+NA19443_hap2	3	strong-tier hexamer	3
+NA19443_hap2	4	ORF >= 403 aa	2
+NA19443_hap2	5	full-length (both C-terminal intervals)	2
+NA19468_hap1	0	copies	588
+NA19468_hap1	1	two homeodomains	124
+NA19468_hap1	2	strong- or alternative-tier hexamer	7
+NA19468_hap1	3	strong-tier hexamer	3
+NA19468_hap1	4	ORF >= 403 aa	1
+NA19468_hap1	5	full-length (both C-terminal intervals)	1
+NA19468_hap2	0	copies	740
+NA19468_hap2	1	two homeodomains	128
+NA19468_hap2	2	strong- or alternative-tier hexamer	6
+NA19468_hap2	3	strong-tier hexamer	4
+NA19468_hap2	4	ORF >= 403 aa	0
+NA19468_hap2	5	full-length (both C-terminal intervals)	0
+NA19682_hap1	0	copies	588
+NA19682_hap1	1	two homeodomains	125
+NA19682_hap1	2	strong- or alternative-tier hexamer	5
+NA19682_hap1	3	strong-tier hexamer	4
+NA19682_hap1	4	ORF >= 403 aa	1
+NA19682_hap1	5	full-length (both C-terminal intervals)	1
+NA19682_hap2	0	copies	572
+NA19682_hap2	1	two homeodomains	104
+NA19682_hap2	2	strong- or alternative-tier hexamer	4
+NA19682_hap2	3	strong-tier hexamer	1
+NA19682_hap2	4	ORF >= 403 aa	0
+NA19682_hap2	5	full-length (both C-terminal intervals)	0
+NA19700_hap1	0	copies	718
+NA19700_hap1	1	two homeodomains	100
+NA19700_hap1	2	strong- or alternative-tier hexamer	8
+NA19700_hap1	3	strong-tier hexamer	5
+NA19700_hap1	4	ORF >= 403 aa	1
+NA19700_hap1	5	full-length (both C-terminal intervals)	1
+NA19700_hap2	0	copies	405
+NA19700_hap2	1	two homeodomains	83
+NA19700_hap2	2	strong- or alternative-tier hexamer	2
+NA19700_hap2	3	strong-tier hexamer	2
+NA19700_hap2	4	ORF >= 403 aa	1
+NA19700_hap2	5	full-length (both C-terminal intervals)	1
+NA19776_hap1	0	copies	468
+NA19776_hap1	1	two homeodomains	60
+NA19776_hap1	2	strong- or alternative-tier hexamer	3
+NA19776_hap1	3	strong-tier hexamer	1
+NA19776_hap1	4	ORF >= 403 aa	0
+NA19776_hap1	5	full-length (both C-terminal intervals)	0
+NA19776_hap2	0	copies	566
+NA19776_hap2	1	two homeodomains	90
+NA19776_hap2	2	strong- or alternative-tier hexamer	6
+NA19776_hap2	3	strong-tier hexamer	2
+NA19776_hap2	4	ORF >= 403 aa	0
+NA19776_hap2	5	full-length (both C-terminal intervals)	0
+NA19835_hap1	0	copies	383
+NA19835_hap1	1	two homeodomains	59
+NA19835_hap1	2	strong- or alternative-tier hexamer	4
+NA19835_hap1	3	strong-tier hexamer	2
+NA19835_hap1	4	ORF >= 403 aa	1
+NA19835_hap1	5	full-length (both C-terminal intervals)	1
+NA19835_hap2	0	copies	628
+NA19835_hap2	1	two homeodomains	123
+NA19835_hap2	2	strong- or alternative-tier hexamer	6
+NA19835_hap2	3	strong-tier hexamer	3
+NA19835_hap2	4	ORF >= 403 aa	1
+NA19835_hap2	5	full-length (both C-terminal intervals)	1
+NA19909_hap1	0	copies	455
+NA19909_hap1	1	two homeodomains	88
+NA19909_hap1	2	strong- or alternative-tier hexamer	3
+NA19909_hap1	3	strong-tier hexamer	0
+NA19909_hap1	4	ORF >= 403 aa	0
+NA19909_hap1	5	full-length (both C-terminal intervals)	0
+NA19909_hap2	0	copies	517
+NA19909_hap2	1	two homeodomains	140
+NA19909_hap2	2	strong- or alternative-tier hexamer	5
+NA19909_hap2	3	strong-tier hexamer	1
+NA19909_hap2	4	ORF >= 403 aa	1
+NA19909_hap2	5	full-length (both C-terminal intervals)	1
+NA20129_mat	0	copies	597
+NA20129_mat	1	two homeodomains	106
+NA20129_mat	2	strong- or alternative-tier hexamer	10
+NA20129_mat	3	strong-tier hexamer	5
+NA20129_mat	4	ORF >= 403 aa	1
+NA20129_mat	5	full-length (both C-terminal intervals)	1
+NA20129_pat	0	copies	618
+NA20129_pat	1	two homeodomains	117
+NA20129_pat	2	strong- or alternative-tier hexamer	6
+NA20129_pat	3	strong-tier hexamer	4
+NA20129_pat	4	ORF >= 403 aa	1
+NA20129_pat	5	full-length (both C-terminal intervals)	1
+NA20282_hap1	0	copies	534
+NA20282_hap1	1	two homeodomains	122
+NA20282_hap1	2	strong- or alternative-tier hexamer	4
+NA20282_hap1	3	strong-tier hexamer	4
+NA20282_hap1	4	ORF >= 403 aa	1
+NA20282_hap1	5	full-length (both C-terminal intervals)	1
+NA20282_hap2	0	copies	499
+NA20282_hap2	1	two homeodomains	79
+NA20282_hap2	2	strong- or alternative-tier hexamer	7
+NA20282_hap2	3	strong-tier hexamer	4
+NA20282_hap2	4	ORF >= 403 aa	1
+NA20282_hap2	5	full-length (both C-terminal intervals)	1
+NA20346_hap1	0	copies	591
+NA20346_hap1	1	two homeodomains	82
+NA20346_hap1	2	strong- or alternative-tier hexamer	4
+NA20346_hap1	3	strong-tier hexamer	3
+NA20346_hap1	4	ORF >= 403 aa	1
+NA20346_hap1	5	full-length (both C-terminal intervals)	1
+NA20346_hap2	0	copies	436
+NA20346_hap2	1	two homeodomains	74
+NA20346_hap2	2	strong- or alternative-tier hexamer	3
+NA20346_hap2	3	strong-tier hexamer	1
+NA20346_hap2	4	ORF >= 403 aa	0
+NA20346_hap2	5	full-length (both C-terminal intervals)	0
+NA20503_hap1	0	copies	438
+NA20503_hap1	1	two homeodomains	70
+NA20503_hap1	2	strong- or alternative-tier hexamer	3
+NA20503_hap1	3	strong-tier hexamer	1
+NA20503_hap1	4	ORF >= 403 aa	0
+NA20503_hap1	5	full-length (both C-terminal intervals)	0
+NA20503_hap2	0	copies	574
+NA20503_hap2	1	two homeodomains	69
+NA20503_hap2	2	strong- or alternative-tier hexamer	6
+NA20503_hap2	3	strong-tier hexamer	2
+NA20503_hap2	4	ORF >= 403 aa	0
+NA20503_hap2	5	full-length (both C-terminal intervals)	0
+NA20752_hap1	0	copies	533
+NA20752_hap1	1	two homeodomains	77
+NA20752_hap1	2	strong- or alternative-tier hexamer	4
+NA20752_hap1	3	strong-tier hexamer	2
+NA20752_hap1	4	ORF >= 403 aa	0
+NA20752_hap1	5	full-length (both C-terminal intervals)	0
+NA20752_hap2	0	copies	542
+NA20752_hap2	1	two homeodomains	82
+NA20752_hap2	2	strong- or alternative-tier hexamer	5
+NA20752_hap2	3	strong-tier hexamer	2
+NA20752_hap2	4	ORF >= 403 aa	0
+NA20752_hap2	5	full-length (both C-terminal intervals)	0
+NA20762_hap1	0	copies	481
+NA20762_hap1	1	two homeodomains	75
+NA20762_hap1	2	strong- or alternative-tier hexamer	5
+NA20762_hap1	3	strong-tier hexamer	2
+NA20762_hap1	4	ORF >= 403 aa	0
+NA20762_hap1	5	full-length (both C-terminal intervals)	0
+NA20762_hap2	0	copies	392
+NA20762_hap2	1	two homeodomains	92
+NA20762_hap2	2	strong- or alternative-tier hexamer	3
+NA20762_hap2	3	strong-tier hexamer	0
+NA20762_hap2	4	ORF >= 403 aa	0
+NA20762_hap2	5	full-length (both C-terminal intervals)	0
+NA20799_hap1	0	copies	682
+NA20799_hap1	1	two homeodomains	124
+NA20799_hap1	2	strong- or alternative-tier hexamer	4
+NA20799_hap1	3	strong-tier hexamer	2
+NA20799_hap1	4	ORF >= 403 aa	0
+NA20799_hap1	5	full-length (both C-terminal intervals)	0
+NA20799_hap2	0	copies	509
+NA20799_hap2	1	two homeodomains	101
+NA20799_hap2	2	strong- or alternative-tier hexamer	4
+NA20799_hap2	3	strong-tier hexamer	2
+NA20799_hap2	4	ORF >= 403 aa	0
+NA20799_hap2	5	full-length (both C-terminal intervals)	0
+NA20805_hap1	0	copies	584
+NA20805_hap1	1	two homeodomains	110
+NA20805_hap1	2	strong- or alternative-tier hexamer	6
+NA20805_hap1	3	strong-tier hexamer	3
+NA20805_hap1	4	ORF >= 403 aa	1
+NA20805_hap1	5	full-length (both C-terminal intervals)	1
+NA20805_hap2	0	copies	501
+NA20805_hap2	1	two homeodomains	96
+NA20805_hap2	2	strong- or alternative-tier hexamer	3
+NA20805_hap2	3	strong-tier hexamer	0
+NA20805_hap2	4	ORF >= 403 aa	0
+NA20805_hap2	5	full-length (both C-terminal intervals)	0
+NA20806_hap1	0	copies	526
+NA20806_hap1	1	two homeodomains	86
+NA20806_hap1	2	strong- or alternative-tier hexamer	5
+NA20806_hap1	3	strong-tier hexamer	2
+NA20806_hap1	4	ORF >= 403 aa	0
+NA20806_hap1	5	full-length (both C-terminal intervals)	0
+NA20806_hap2	0	copies	590
+NA20806_hap2	1	two homeodomains	63
+NA20806_hap2	2	strong- or alternative-tier hexamer	7
+NA20806_hap2	3	strong-tier hexamer	3
+NA20806_hap2	4	ORF >= 403 aa	0
+NA20806_hap2	5	full-length (both C-terminal intervals)	0
+NA20809_hap1	0	copies	667
+NA20809_hap1	1	two homeodomains	95
+NA20809_hap1	2	strong- or alternative-tier hexamer	4
+NA20809_hap1	3	strong-tier hexamer	2
+NA20809_hap1	4	ORF >= 403 aa	0
+NA20809_hap1	5	full-length (both C-terminal intervals)	0
+NA20809_hap2	0	copies	554
+NA20809_hap2	1	two homeodomains	143
+NA20809_hap2	2	strong- or alternative-tier hexamer	5
+NA20809_hap2	3	strong-tier hexamer	3
+NA20809_hap2	4	ORF >= 403 aa	0
+NA20809_hap2	5	full-length (both C-terminal intervals)	0
+NA20827_hap1	0	copies	453
+NA20827_hap1	1	two homeodomains	69
+NA20827_hap1	2	strong- or alternative-tier hexamer	2
+NA20827_hap1	3	strong-tier hexamer	0
+NA20827_hap1	4	ORF >= 403 aa	0
+NA20827_hap1	5	full-length (both C-terminal intervals)	0
+NA20827_hap2	0	copies	512
+NA20827_hap2	1	two homeodomains	51
+NA20827_hap2	2	strong- or alternative-tier hexamer	4
+NA20827_hap2	3	strong-tier hexamer	2
+NA20827_hap2	4	ORF >= 403 aa	0
+NA20827_hap2	5	full-length (both C-terminal intervals)	0
+NA20850_hap1	0	copies	635
+NA20850_hap1	1	two homeodomains	130
+NA20850_hap1	2	strong- or alternative-tier hexamer	4
+NA20850_hap1	3	strong-tier hexamer	1
+NA20850_hap1	4	ORF >= 403 aa	0
+NA20850_hap1	5	full-length (both C-terminal intervals)	0
+NA20850_hap2	0	copies	510
+NA20850_hap2	1	two homeodomains	96
+NA20850_hap2	2	strong- or alternative-tier hexamer	6
+NA20850_hap2	3	strong-tier hexamer	3
+NA20850_hap2	4	ORF >= 403 aa	0
+NA20850_hap2	5	full-length (both C-terminal intervals)	0
+NA20870_hap1	0	copies	604
+NA20870_hap1	1	two homeodomains	84
+NA20870_hap1	2	strong- or alternative-tier hexamer	6
+NA20870_hap1	3	strong-tier hexamer	3
+NA20870_hap1	4	ORF >= 403 aa	0
+NA20870_hap1	5	full-length (both C-terminal intervals)	0
+NA20870_hap2	0	copies	331
+NA20870_hap2	1	two homeodomains	74
+NA20870_hap2	2	strong- or alternative-tier hexamer	2
+NA20870_hap2	3	strong-tier hexamer	1
+NA20870_hap2	4	ORF >= 403 aa	1
+NA20870_hap2	5	full-length (both C-terminal intervals)	1
+NA20905_hap1	0	copies	392
+NA20905_hap1	1	two homeodomains	71
+NA20905_hap1	2	strong- or alternative-tier hexamer	1
+NA20905_hap1	3	strong-tier hexamer	0
+NA20905_hap1	4	ORF >= 403 aa	0
+NA20905_hap1	5	full-length (both C-terminal intervals)	0
+NA20905_hap2	0	copies	552
+NA20905_hap2	1	two homeodomains	68
+NA20905_hap2	2	strong- or alternative-tier hexamer	3
+NA20905_hap2	3	strong-tier hexamer	1
+NA20905_hap2	4	ORF >= 403 aa	0
+NA20905_hap2	5	full-length (both C-terminal intervals)	0
+NA21093_hap1	0	copies	453
+NA21093_hap1	1	two homeodomains	141
+NA21093_hap1	2	strong- or alternative-tier hexamer	4
+NA21093_hap1	3	strong-tier hexamer	1
+NA21093_hap1	4	ORF >= 403 aa	1
+NA21093_hap1	5	full-length (both C-terminal intervals)	1
+NA21093_hap2	0	copies	598
+NA21093_hap2	1	two homeodomains	147
+NA21093_hap2	2	strong- or alternative-tier hexamer	4
+NA21093_hap2	3	strong-tier hexamer	2
+NA21093_hap2	4	ORF >= 403 aa	1
+NA21093_hap2	5	full-length (both C-terminal intervals)	1
+NA21102_hap1	0	copies	518
+NA21102_hap1	1	two homeodomains	104
+NA21102_hap1	2	strong- or alternative-tier hexamer	5
+NA21102_hap1	3	strong-tier hexamer	2
+NA21102_hap1	4	ORF >= 403 aa	1
+NA21102_hap1	5	full-length (both C-terminal intervals)	1
+NA21102_hap2	0	copies	437
+NA21102_hap2	1	two homeodomains	71
+NA21102_hap2	2	strong- or alternative-tier hexamer	2
+NA21102_hap2	3	strong-tier hexamer	1
+NA21102_hap2	4	ORF >= 403 aa	0
+NA21102_hap2	5	full-length (both C-terminal intervals)	0
+NA21106_hap1	0	copies	362
+NA21106_hap1	1	two homeodomains	62
+NA21106_hap1	2	strong- or alternative-tier hexamer	3
+NA21106_hap1	3	strong-tier hexamer	1
+NA21106_hap1	4	ORF >= 403 aa	1
+NA21106_hap1	5	full-length (both C-terminal intervals)	1
+NA21106_hap2	0	copies	467
+NA21106_hap2	1	two homeodomains	63
+NA21106_hap2	2	strong- or alternative-tier hexamer	3
+NA21106_hap2	3	strong-tier hexamer	0
+NA21106_hap2	4	ORF >= 403 aa	0
+NA21106_hap2	5	full-length (both C-terminal intervals)	0
+NA21110_hap1	0	copies	391
+NA21110_hap1	1	two homeodomains	68
+NA21110_hap1	2	strong- or alternative-tier hexamer	3
+NA21110_hap1	3	strong-tier hexamer	1
+NA21110_hap1	4	ORF >= 403 aa	0
+NA21110_hap1	5	full-length (both C-terminal intervals)	0
+NA21110_hap2	0	copies	624
+NA21110_hap2	1	two homeodomains	101
+NA21110_hap2	2	strong- or alternative-tier hexamer	5
+NA21110_hap2	3	strong-tier hexamer	1
+NA21110_hap2	4	ORF >= 403 aa	0
+NA21110_hap2	5	full-length (both C-terminal intervals)	0
+NA21144_hap1	0	copies	424
+NA21144_hap1	1	two homeodomains	67
+NA21144_hap1	2	strong- or alternative-tier hexamer	3
+NA21144_hap1	3	strong-tier hexamer	0
+NA21144_hap1	4	ORF >= 403 aa	0
+NA21144_hap1	5	full-length (both C-terminal intervals)	0
+NA21144_hap2	0	copies	483
+NA21144_hap2	1	two homeodomains	89
+NA21144_hap2	2	strong- or alternative-tier hexamer	6
+NA21144_hap2	3	strong-tier hexamer	4
+NA21144_hap2	4	ORF >= 403 aa	1
+NA21144_hap2	5	full-length (both C-terminal intervals)	1
+NA21309_mat	0	copies	490
+NA21309_mat	1	two homeodomains	84
+NA21309_mat	2	strong- or alternative-tier hexamer	6
+NA21309_mat	3	strong-tier hexamer	2
+NA21309_mat	4	ORF >= 403 aa	1
+NA21309_mat	5	full-length (both C-terminal intervals)	1
+NA21309_pat	0	copies	449
+NA21309_pat	1	two homeodomains	111
+NA21309_pat	2	strong- or alternative-tier hexamer	3
+NA21309_pat	3	strong-tier hexamer	2
+NA21309_pat	4	ORF >= 403 aa	2
+NA21309_pat	5	full-length (both C-terminal intervals)	2
+T2T	0	copies	523
+T2T	1	two homeodomains	99
+T2T	2	strong- or alternative-tier hexamer	4
+T2T	3	strong-tier hexamer	3
+T2T	4	ORF >= 403 aa	1
+T2T	5	full-length (both C-terminal intervals)	1
+hg002v1.1_mat	0	copies	407
+hg002v1.1_mat	1	two homeodomains	102
+hg002v1.1_mat	2	strong- or alternative-tier hexamer	3
+hg002v1.1_mat	3	strong-tier hexamer	1
+hg002v1.1_mat	4	ORF >= 403 aa	1
+hg002v1.1_mat	5	full-length (both C-terminal intervals)	1
+hg002v1.1_pat	0	copies	618
+hg002v1.1_pat	1	two homeodomains	89
+hg002v1.1_pat	2	strong- or alternative-tier hexamer	7
+hg002v1.1_pat	3	strong-tier hexamer	3
+hg002v1.1_pat	4	ORF >= 403 aa	0
+hg002v1.1_pat	5	full-length (both C-terminal intervals)	0

@@ -1,0 +1,37 @@
+species_name	assembly	measure	placements	architecture	n	order
+Pan troglodytes	mPanTro3_hap2	arrays in the assembly	23	interleaved	7	0
+Pan troglodytes	mPanTro3_hap2	arrays in the assembly	23	juxtaposed	8	0
+Pan troglodytes	mPanTro3_hap2	layer 1	23	interleaved	0	0
+Pan troglodytes	mPanTro3_hap2	layer 1	23	juxtaposed	4	0
+Pan troglodytes	mPanTro3_hap2	layer 3	23	interleaved	0	0
+Pan troglodytes	mPanTro3_hap2	layer 3	23	juxtaposed	13	0
+Pan paniscus	mPanPan1_pat	arrays in the assembly	17	interleaved	4	1
+Pan paniscus	mPanPan1_pat	arrays in the assembly	17	juxtaposed	6	1
+Pan paniscus	mPanPan1_pat	layer 1	17	interleaved	0	1
+Pan paniscus	mPanPan1_pat	layer 1	17	juxtaposed	6	1
+Pan paniscus	mPanPan1_pat	layer 3	17	interleaved	0	1
+Pan paniscus	mPanPan1_pat	layer 3	17	juxtaposed	7	1
+Gorilla gorilla	mGorGor1_pat	arrays in the assembly	173	interleaved	1	2
+Gorilla gorilla	mGorGor1_pat	arrays in the assembly	173	juxtaposed	2	2
+Gorilla gorilla	mGorGor1_pat	layer 1	173	interleaved	0	2
+Gorilla gorilla	mGorGor1_pat	layer 1	173	juxtaposed	2	2
+Gorilla gorilla	mGorGor1_pat	layer 3	173	interleaved	4	2
+Gorilla gorilla	mGorGor1_pat	layer 3	173	juxtaposed	5	2
+Pongo abelii	mPonAbe1_hap2	arrays in the assembly	295	interleaved	7	3
+Pongo abelii	mPonAbe1_hap2	arrays in the assembly	295	juxtaposed	2	3
+Pongo abelii	mPonAbe1_hap2	layer 1	295	interleaved	0	3
+Pongo abelii	mPonAbe1_hap2	layer 1	295	juxtaposed	0	3
+Pongo abelii	mPonAbe1_hap2	layer 3	295	interleaved	0	3
+Pongo abelii	mPonAbe1_hap2	layer 3	295	juxtaposed	0	3
+Pongo pygmaeus	mPonPyg2_hap1	arrays in the assembly	262	interleaved	8	4
+Pongo pygmaeus	mPonPyg2_hap1	arrays in the assembly	262	juxtaposed	1	4
+Pongo pygmaeus	mPonPyg2_hap1	layer 1	262	interleaved	0	4
+Pongo pygmaeus	mPonPyg2_hap1	layer 1	262	juxtaposed	0	4
+Pongo pygmaeus	mPonPyg2_hap1	layer 3	262	interleaved	0	4
+Pongo pygmaeus	mPonPyg2_hap1	layer 3	262	juxtaposed	0	4
+Symphalangus syndactylus	mSymSyn1_hap2	arrays in the assembly	1393	interleaved	9	5
+Symphalangus syndactylus	mSymSyn1_hap2	arrays in the assembly	1393	juxtaposed	2	5
+Symphalangus syndactylus	mSymSyn1_hap2	layer 1	1393	interleaved	0	5
+Symphalangus syndactylus	mSymSyn1_hap2	layer 1	1393	juxtaposed	4	5
+Symphalangus syndactylus	mSymSyn1_hap2	layer 3	1393	interleaved	0	5
+Symphalangus syndactylus	mSymSyn1_hap2	layer 3	1393	juxtaposed	30	5

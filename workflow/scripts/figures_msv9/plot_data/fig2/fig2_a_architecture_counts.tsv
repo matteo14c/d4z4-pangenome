@@ -1,0 +1,3 @@
+architecture	n_arrays	n_total_hprc_arrays	n_l01_dominated	pct_l01_dominated
+juxtaposed	1157	17963	1154	99.74070872947277
+interleaved	16806	17963	0	0.0

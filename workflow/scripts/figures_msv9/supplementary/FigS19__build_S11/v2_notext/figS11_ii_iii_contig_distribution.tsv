@@ -1,0 +1,25 @@
+organism	label	classified_arrays	contigs	classified_loci	juxtaposed	interleaved	loci_per_contig	y_label	clade	row
+Homo sapiens	T2T	30	8	280	2	28	35.0	Homo sapiens (T2T-CHM13)	Hominini	0
+Pan troglodytes	mPanTro3_hap1	10	6	147	1	9	24.5	Pan troglodytes (hap1)	Hominini	1
+Pan troglodytes	mPanTro3_hap2	15	7	372	8	7	53.1	Pan troglodytes (hap2)	Hominini	2
+Pan paniscus	mPanPan1_mat	8	4	160	3	5	40.0	Pan paniscus (mat)	Hominini	3
+Pan paniscus	mPanPan1_pat	10	5	152	6	4	30.4	Pan paniscus (pat)	Hominini	4
+Gorilla gorilla	mGorGor1_mat	3	2	37	2	1	18.5	Gorilla gorilla (mat)	Gorillini	5
+Gorilla gorilla	mGorGor1_pat	3	2	56	2	1	28.0	Gorilla gorilla (pat)	Gorillini	6
+Gorilla beringei	mGorBerIgicumbi_hap1	4	4	39	3	1	9.8	Gorilla beringei (hap1)	Gorillini	7
+Gorilla beringei	mGorBerIgicumbi_hap2	3	3	32	2	1	10.7	Gorilla beringei (hap2)	Gorillini	8
+Pongo abelii	mPonAbe1_hap1	11	10	314	5	6	31.4	Pongo abelii (hap1)	Ponginae	9
+Pongo abelii	mPonAbe1_hap2	9	8	345	2	7	43.1	Pongo abelii (hap2)	Ponginae	10
+Pongo pygmaeus	mPonPyg2_hap1	9	8	269	1	8	33.6	Pongo pygmaeus (hap1)	Ponginae	11
+Pongo pygmaeus	mPonPyg2_hap2	9	8	155	1	8	19.4	Pongo pygmaeus (hap2)	Ponginae	12
+Symphalangus syndactylus	mSymSyn1_hap1	4	4	158	3	1	39.5	Symphalangus syndactylus (hap1)	Hylobatidae	13
+Symphalangus syndactylus	mSymSyn1_hap2	11	11	222	2	9	20.2	Symphalangus syndactylus (hap2)	Hylobatidae	14
+Macaca mulatta	mMacMul8_hap	2	2	78	0	2	39.0	Macaca mulatta (hap)	Cercopithecidae	15
+Macaca fascicularis	mMacFas8_hap	2	2	54	0	2	27.0	Macaca fascicularis (hap)	Cercopithecidae	16
+Macaca nemestrina	mMacNem1_hap1	7	7	131	0	7	18.7	Macaca nemestrina (hap1)	Cercopithecidae	17
+Macaca nemestrina	mMacNem1_hap2	8	8	175	0	8	21.9	Macaca nemestrina (hap2)	Cercopithecidae	18
+Callithrix jacchus	mCalJac1_mat	1	1	7	0	1	7.0	Callithrix jacchus (mat)	Platyrrhini	19
+Callithrix jacchus	mCalJac1_pat	1	1	8	0	1	8.0	Callithrix jacchus (pat)	Platyrrhini	20
+Microcebus murinus	mMicMurInina_mat	1	1	16	1	0	16.0	Microcebus murinus (mat)	Strepsirrhini	21
+Microcebus murinus	mMicMurInina_pat	1	1	6	0	1	6.0	Microcebus murinus (pat)	Strepsirrhini	22
+Cynocephalus volans	mCynVol1_pri	2	2	103	0	2	51.5	Cynocephalus volans (pri)	Dermoptera	24

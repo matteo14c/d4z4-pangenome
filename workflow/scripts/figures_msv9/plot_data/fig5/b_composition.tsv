@@ -1,0 +1,277 @@
+organism	architecture	component	share	bp_in_bar	species	order
+Homo sapiens	interleaved	LSAU/BSAT	0.2195	1570.0835	Homo sapiens	0
+Homo sapiens	interleaved	BSR/Beta	0.774	5536.4220000000005	Homo sapiens	0
+Homo sapiens	interleaved	NUMT	0.0	0.0	Homo sapiens	0
+Homo sapiens	interleaved	L1	0.0	0.0	Homo sapiens	0
+Homo sapiens	interleaved	Alu	0.001	7.1530000000000005	Homo sapiens	0
+Homo sapiens	interleaved	LTR/ERV	0.0002	1.4306	Homo sapiens	0
+Homo sapiens	interleaved	DNA transposon	0.0	0.0	Homo sapiens	0
+Homo sapiens	interleaved	simple/low complexity	0.0047	33.6191	Homo sapiens	0
+Homo sapiens	interleaved	other	0.0004	2.8612	Homo sapiens	0
+Homo sapiens	interleaved	lineage-specific unit sequence	0.0	0.0	Homo sapiens	0
+Homo sapiens	interleaved	orangutan chromosome-end domain	0.0	0.0	Homo sapiens	0
+Homo sapiens	interleaved	unannotated	0.0002	1.4306	Homo sapiens	0
+Pan troglodytes	interleaved	LSAU/BSAT	0.3275	1894.915	Pan troglodytes	1
+Pan troglodytes	interleaved	BSR/Beta	0.6629	3835.5394	Pan troglodytes	1
+Pan troglodytes	interleaved	NUMT	0.0049	28.351399999999998	Pan troglodytes	1
+Pan troglodytes	interleaved	L1	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	interleaved	Alu	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	interleaved	LTR/ERV	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	interleaved	DNA transposon	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	interleaved	simple/low complexity	0.0045	26.037	Pan troglodytes	1
+Pan troglodytes	interleaved	other	0.0001	0.5786	Pan troglodytes	1
+Pan troglodytes	interleaved	lineage-specific unit sequence	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	interleaved	orangutan chromosome-end domain	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	interleaved	unannotated	0.0001	0.5786	Pan troglodytes	1
+Pan paniscus	interleaved	LSAU/BSAT	0.3026	1878.2381999999998	Pan paniscus	2
+Pan paniscus	interleaved	BSR/Beta	0.6919	4294.6233	Pan paniscus	2
+Pan paniscus	interleaved	NUMT	0.0	0.0	Pan paniscus	2
+Pan paniscus	interleaved	L1	0.0	0.0	Pan paniscus	2
+Pan paniscus	interleaved	Alu	0.0	0.0	Pan paniscus	2
+Pan paniscus	interleaved	LTR/ERV	0.0	0.0	Pan paniscus	2
+Pan paniscus	interleaved	DNA transposon	0.0	0.0	Pan paniscus	2
+Pan paniscus	interleaved	simple/low complexity	0.0052	32.276399999999995	Pan paniscus	2
+Pan paniscus	interleaved	other	0.0	0.0	Pan paniscus	2
+Pan paniscus	interleaved	lineage-specific unit sequence	0.0	0.0	Pan paniscus	2
+Pan paniscus	interleaved	orangutan chromosome-end domain	0.0	0.0	Pan paniscus	2
+Pan paniscus	interleaved	unannotated	0.0002	1.2414	Pan paniscus	2
+Gorilla gorilla gorilla	interleaved	LSAU/BSAT	0.3318	2340.6830999999997	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	BSR/Beta	0.6626	4674.3117	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	NUMT	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	L1	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	Alu	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	LTR/ERV	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	DNA transposon	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	simple/low complexity	0.0051	35.97795	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	other	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	lineage-specific unit sequence	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	orangutan chromosome-end domain	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	interleaved	unannotated	0.0005	3.52725	Gorilla gorilla	3
+Gorilla beringei beringei	interleaved	LSAU/BSAT	0.3306	2186.919	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	BSR/Beta	0.664	4392.360000000001	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	NUMT	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	L1	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	Alu	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	LTR/ERV	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	DNA transposon	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	simple/low complexity	0.0052	34.397999999999996	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	other	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	lineage-specific unit sequence	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	orangutan chromosome-end domain	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	interleaved	unannotated	0.0002	1.323	Gorilla beringei	4
+Pongo abelii	interleaved	LSAU/BSAT	0.6542	3599.4084	Pongo abelii	5
+Pongo abelii	interleaved	BSR/Beta	0.0	0.0	Pongo abelii	5
+Pongo abelii	interleaved	NUMT	0.0	0.0	Pongo abelii	5
+Pongo abelii	interleaved	L1	0.0012	6.602399999999999	Pongo abelii	5
+Pongo abelii	interleaved	Alu	0.0834	458.8668	Pongo abelii	5
+Pongo abelii	interleaved	LTR/ERV	0.0011	6.0522	Pongo abelii	5
+Pongo abelii	interleaved	DNA transposon	0.0948	521.5896	Pongo abelii	5
+Pongo abelii	interleaved	simple/low complexity	0.0183	100.6866	Pongo abelii	5
+Pongo abelii	interleaved	other	0.0288	158.45759999999999	Pongo abelii	5
+Pongo abelii	interleaved	lineage-specific unit sequence	0.0	0.0	Pongo abelii	5
+Pongo abelii	interleaved	orangutan chromosome-end domain	0.1171	644.2841999999999	Pongo abelii	5
+Pongo abelii	interleaved	unannotated	0.001	5.502	Pongo abelii	5
+Pongo pygmaeus	interleaved	LSAU/BSAT	0.6788	3730.6848	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	BSR/Beta	0.0	0.0	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	NUMT	0.0	0.0	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	L1	0.0032	17.5872	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	Alu	0.0773	424.84079999999994	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	LTR/ERV	0.0007	3.8472	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	DNA transposon	0.0914	502.33439999999996	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	simple/low complexity	0.016	87.936	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	other	0.026199999999999998	143.99519999999998	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	lineage-specific unit sequence	0.0	0.0	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	orangutan chromosome-end domain	0.1051	577.6296	Pongo pygmaeus	6
+Pongo pygmaeus	interleaved	unannotated	0.0012	6.595199999999999	Pongo pygmaeus	6
+Symphalangus syndactylus	interleaved	LSAU/BSAT	0.8961	3042.2595	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	BSR/Beta	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	NUMT	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	L1	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	Alu	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	LTR/ERV	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	DNA transposon	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	simple/low complexity	0.1	339.5	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	other	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	lineage-specific unit sequence	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	orangutan chromosome-end domain	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	interleaved	unannotated	0.0039	13.240499999999999	Symphalangus syndactylus	7
+Macaca mulatta	interleaved	LSAU/BSAT	0.1355	710.1555000000001	Macaca mulatta	8
+Macaca mulatta	interleaved	BSR/Beta	0.0	0.0	Macaca mulatta	8
+Macaca mulatta	interleaved	NUMT	0.8181	4287.6621000000005	Macaca mulatta	8
+Macaca mulatta	interleaved	L1	0.0017	8.909699999999999	Macaca mulatta	8
+Macaca mulatta	interleaved	Alu	0.004	20.964000000000002	Macaca mulatta	8
+Macaca mulatta	interleaved	LTR/ERV	0.0005	2.6205000000000003	Macaca mulatta	8
+Macaca mulatta	interleaved	DNA transposon	0.0024	12.578399999999998	Macaca mulatta	8
+Macaca mulatta	interleaved	simple/low complexity	0.0235	123.1635	Macaca mulatta	8
+Macaca mulatta	interleaved	other	0.0043	22.5363	Macaca mulatta	8
+Macaca mulatta	interleaved	lineage-specific unit sequence	0.0	0.0	Macaca mulatta	8
+Macaca mulatta	interleaved	orangutan chromosome-end domain	0.0	0.0	Macaca mulatta	8
+Macaca mulatta	interleaved	unannotated	0.01	52.410000000000004	Macaca mulatta	8
+Macaca fascicularis	interleaved	LSAU/BSAT	0.1313	684.8608	Macaca fascicularis	9
+Macaca fascicularis	interleaved	BSR/Beta	0.0	0.0	Macaca fascicularis	9
+Macaca fascicularis	interleaved	NUMT	0.8204	4279.2064	Macaca fascicularis	9
+Macaca fascicularis	interleaved	L1	0.0013	6.780799999999999	Macaca fascicularis	9
+Macaca fascicularis	interleaved	Alu	0.0043	22.4288	Macaca fascicularis	9
+Macaca fascicularis	interleaved	LTR/ERV	0.0	0.0	Macaca fascicularis	9
+Macaca fascicularis	interleaved	DNA transposon	0.0014	7.3024	Macaca fascicularis	9
+Macaca fascicularis	interleaved	simple/low complexity	0.0223	116.3168	Macaca fascicularis	9
+Macaca fascicularis	interleaved	other	0.0058	30.252799999999997	Macaca fascicularis	9
+Macaca fascicularis	interleaved	lineage-specific unit sequence	0.0	0.0	Macaca fascicularis	9
+Macaca fascicularis	interleaved	orangutan chromosome-end domain	0.0	0.0	Macaca fascicularis	9
+Macaca fascicularis	interleaved	unannotated	0.0132	68.8512	Macaca fascicularis	9
+Macaca nemestrina	interleaved	LSAU/BSAT	0.1316	688.6628	Macaca nemestrina	10
+Macaca nemestrina	interleaved	BSR/Beta	0.0	0.0	Macaca nemestrina	10
+Macaca nemestrina	interleaved	NUMT	0.8267	4326.1211	Macaca nemestrina	10
+Macaca nemestrina	interleaved	L1	0.0011	5.7563	Macaca nemestrina	10
+Macaca nemestrina	interleaved	Alu	0.0033	17.2689	Macaca nemestrina	10
+Macaca nemestrina	interleaved	LTR/ERV	0.0	0.0	Macaca nemestrina	10
+Macaca nemestrina	interleaved	DNA transposon	0.0009	4.7097	Macaca nemestrina	10
+Macaca nemestrina	interleaved	simple/low complexity	0.0231	120.8823	Macaca nemestrina	10
+Macaca nemestrina	interleaved	other	0.0041	21.4553	Macaca nemestrina	10
+Macaca nemestrina	interleaved	lineage-specific unit sequence	0.0	0.0	Macaca nemestrina	10
+Macaca nemestrina	interleaved	orangutan chromosome-end domain	0.0	0.0	Macaca nemestrina	10
+Macaca nemestrina	interleaved	unannotated	0.0091	47.6203	Macaca nemestrina	10
+Callithrix jacchus	interleaved	LSAU/BSAT	0.4839	1937.5356	Callithrix jacchus	11
+Callithrix jacchus	interleaved	BSR/Beta	0.1994	798.3976	Callithrix jacchus	11
+Callithrix jacchus	interleaved	NUMT	0.0	0.0	Callithrix jacchus	11
+Callithrix jacchus	interleaved	L1	0.1379	552.1516	Callithrix jacchus	11
+Callithrix jacchus	interleaved	Alu	0.0495	198.198	Callithrix jacchus	11
+Callithrix jacchus	interleaved	LTR/ERV	0.0683	273.4732	Callithrix jacchus	11
+Callithrix jacchus	interleaved	DNA transposon	0.0	0.0	Callithrix jacchus	11
+Callithrix jacchus	interleaved	simple/low complexity	0.0367	146.94680000000002	Callithrix jacchus	11
+Callithrix jacchus	interleaved	other	0.0176	70.4704	Callithrix jacchus	11
+Callithrix jacchus	interleaved	lineage-specific unit sequence	0.0	0.0	Callithrix jacchus	11
+Callithrix jacchus	interleaved	orangutan chromosome-end domain	0.0	0.0	Callithrix jacchus	11
+Callithrix jacchus	interleaved	unannotated	0.0066	26.4264	Callithrix jacchus	11
+Microcebus murinus	interleaved	LSAU/BSAT	0.0665	550.9525	Microcebus murinus	12
+Microcebus murinus	interleaved	BSR/Beta	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	interleaved	NUMT	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	interleaved	L1	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	interleaved	Alu	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	interleaved	LTR/ERV	0.7489	6204.6365000000005	Microcebus murinus	12
+Microcebus murinus	interleaved	DNA transposon	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	interleaved	simple/low complexity	0.0127	105.2195	Microcebus murinus	12
+Microcebus murinus	interleaved	other	0.0008	6.628	Microcebus murinus	12
+Microcebus murinus	interleaved	lineage-specific unit sequence	0.1677	1389.3944999999999	Microcebus murinus	12
+Microcebus murinus	interleaved	orangutan chromosome-end domain	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	interleaved	unannotated	0.0034	28.168999999999997	Microcebus murinus	12
+Cynocephalus volans	interleaved	LSAU/BSAT	0.0143	42.542500000000004	Cynocephalus volans	13
+Cynocephalus volans	interleaved	BSR/Beta	0.0	0.0	Cynocephalus volans	13
+Cynocephalus volans	interleaved	NUMT	0.0	0.0	Cynocephalus volans	13
+Cynocephalus volans	interleaved	L1	0.0002	0.595	Cynocephalus volans	13
+Cynocephalus volans	interleaved	Alu	0.0	0.0	Cynocephalus volans	13
+Cynocephalus volans	interleaved	LTR/ERV	0.1455	432.86249999999995	Cynocephalus volans	13
+Cynocephalus volans	interleaved	DNA transposon	0.0	0.0	Cynocephalus volans	13
+Cynocephalus volans	interleaved	simple/low complexity	0.076	226.1	Cynocephalus volans	13
+Cynocephalus volans	interleaved	other	0.0031999999999999997	9.52	Cynocephalus volans	13
+Cynocephalus volans	interleaved	lineage-specific unit sequence	0.7463	2220.2425	Cynocephalus volans	13
+Cynocephalus volans	interleaved	orangutan chromosome-end domain	0.0	0.0	Cynocephalus volans	13
+Cynocephalus volans	interleaved	unannotated	0.0146	43.435	Cynocephalus volans	13
+Homo sapiens	juxtaposed	LSAU/BSAT	0.9518	1935.9612	Homo sapiens	0
+Homo sapiens	juxtaposed	BSR/Beta	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	NUMT	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	L1	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	Alu	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	LTR/ERV	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	DNA transposon	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	simple/low complexity	0.0475	96.615	Homo sapiens	0
+Homo sapiens	juxtaposed	other	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	lineage-specific unit sequence	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	orangutan chromosome-end domain	0.0	0.0	Homo sapiens	0
+Homo sapiens	juxtaposed	unannotated	0.0007	1.4238	Homo sapiens	0
+Pan troglodytes	juxtaposed	LSAU/BSAT	0.9659	1981.0609	Pan troglodytes	1
+Pan troglodytes	juxtaposed	BSR/Beta	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	NUMT	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	L1	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	Alu	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	LTR/ERV	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	DNA transposon	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	simple/low complexity	0.0327	67.0677	Pan troglodytes	1
+Pan troglodytes	juxtaposed	other	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	lineage-specific unit sequence	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	orangutan chromosome-end domain	0.0	0.0	Pan troglodytes	1
+Pan troglodytes	juxtaposed	unannotated	0.0014	2.8714	Pan troglodytes	1
+Pan paniscus	juxtaposed	LSAU/BSAT	0.9631	1943.5357999999999	Pan paniscus	2
+Pan paniscus	juxtaposed	BSR/Beta	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	NUMT	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	L1	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	Alu	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	LTR/ERV	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	DNA transposon	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	simple/low complexity	0.0355	71.639	Pan paniscus	2
+Pan paniscus	juxtaposed	other	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	lineage-specific unit sequence	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	orangutan chromosome-end domain	0.0	0.0	Pan paniscus	2
+Pan paniscus	juxtaposed	unannotated	0.0014	2.8252	Pan paniscus	2
+Gorilla gorilla gorilla	juxtaposed	LSAU/BSAT	0.9476	1932.1564	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	BSR/Beta	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	NUMT	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	L1	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	Alu	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	LTR/ERV	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	DNA transposon	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	simple/low complexity	0.0509	103.7851	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	other	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	lineage-specific unit sequence	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	orangutan chromosome-end domain	0.0	0.0	Gorilla gorilla	3
+Gorilla gorilla gorilla	juxtaposed	unannotated	0.0015	3.0585	Gorilla gorilla	3
+Gorilla beringei beringei	juxtaposed	LSAU/BSAT	0.9476	1932.1564	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	BSR/Beta	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	NUMT	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	L1	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	Alu	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	LTR/ERV	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	DNA transposon	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	simple/low complexity	0.051	103.98899999999999	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	other	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	lineage-specific unit sequence	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	orangutan chromosome-end domain	0.0	0.0	Gorilla beringei	4
+Gorilla beringei beringei	juxtaposed	unannotated	0.0015	3.0585	Gorilla beringei	4
+Pongo abelii	juxtaposed	LSAU/BSAT	0.8466	1720.2912000000001	Pongo abelii	5
+Pongo abelii	juxtaposed	BSR/Beta	0.0	0.0	Pongo abelii	5
+Pongo abelii	juxtaposed	NUMT	0.0	0.0	Pongo abelii	5
+Pongo abelii	juxtaposed	L1	0.0013	2.6416	Pongo abelii	5
+Pongo abelii	juxtaposed	Alu	0.0298	60.5536	Pongo abelii	5
+Pongo abelii	juxtaposed	LTR/ERV	0.0	0.0	Pongo abelii	5
+Pongo abelii	juxtaposed	DNA transposon	0.0352	71.52640000000001	Pongo abelii	5
+Pongo abelii	juxtaposed	simple/low complexity	0.0357	72.5424	Pongo abelii	5
+Pongo abelii	juxtaposed	other	0.0087	17.6784	Pongo abelii	5
+Pongo abelii	juxtaposed	lineage-specific unit sequence	0.0	0.0	Pongo abelii	5
+Pongo abelii	juxtaposed	orangutan chromosome-end domain	0.04	81.28	Pongo abelii	5
+Pongo abelii	juxtaposed	unannotated	0.0027	5.486400000000001	Pongo abelii	5
+Pongo pygmaeus	juxtaposed	LSAU/BSAT	0.9438	1890.4314	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	BSR/Beta	0.0	0.0	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	NUMT	0.0	0.0	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	L1	0.0003	0.6009	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	Alu	0.0047	9.414100000000001	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	LTR/ERV	0.0	0.0	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	DNA transposon	0.0057	11.4171	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	simple/low complexity	0.0344	68.9032	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	other	0.0013	2.6039	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	lineage-specific unit sequence	0.0	0.0	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	orangutan chromosome-end domain	0.0064	12.8192	Pongo pygmaeus	6
+Pongo pygmaeus	juxtaposed	unannotated	0.0033	6.6099	Pongo pygmaeus	6
+Symphalangus syndactylus	juxtaposed	LSAU/BSAT	0.9847	1963.4918	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	BSR/Beta	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	NUMT	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	L1	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	Alu	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	LTR/ERV	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	DNA transposon	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	simple/low complexity	0.014	27.916	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	other	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	lineage-specific unit sequence	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	orangutan chromosome-end domain	0.0	0.0	Symphalangus syndactylus	7
+Symphalangus syndactylus	juxtaposed	unannotated	0.0013	2.5922	Symphalangus syndactylus	7
+Microcebus murinus	juxtaposed	LSAU/BSAT	0.0192	29.8176	Microcebus murinus	12
+Microcebus murinus	juxtaposed	BSR/Beta	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	juxtaposed	NUMT	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	juxtaposed	L1	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	juxtaposed	Alu	0.0008	1.2424	Microcebus murinus	12
+Microcebus murinus	juxtaposed	LTR/ERV	0.4591	712.9823	Microcebus murinus	12
+Microcebus murinus	juxtaposed	DNA transposon	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	juxtaposed	simple/low complexity	0.0293	45.5029	Microcebus murinus	12
+Microcebus murinus	juxtaposed	other	0.0196	30.4388	Microcebus murinus	12
+Microcebus murinus	juxtaposed	lineage-specific unit sequence	0.4637	720.1261	Microcebus murinus	12
+Microcebus murinus	juxtaposed	orangutan chromosome-end domain	0.0	0.0	Microcebus murinus	12
+Microcebus murinus	juxtaposed	unannotated	0.0084	13.0452	Microcebus murinus	12

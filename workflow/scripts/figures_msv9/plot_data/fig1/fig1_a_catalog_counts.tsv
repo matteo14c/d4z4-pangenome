@@ -1,0 +1,5 @@
+item	value	source
+assemblies described	464	pillar2_chromosome_assignment.tsv: sum of n_assemblies (463 HPRC + 1 T2T-CHM13)
+individuals	232	TableS1_assembly_features.tsv: distinct individual prefixes of the 463 HPRC assemblies
+D4Z4-like copies cataloged	242963	pillar2_chromosome_assignment.tsv: sum of n_calls (242,440 HPRC + 523 T2T-CHM13)
+copies classified into lineages	170368	core_repeat_calls.tsv (taxonomy v3): row count

@@ -1,0 +1,2 @@
+v3 tables ready in 1.6 s
+v3 profiles 32425 mismatching 0

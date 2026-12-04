@@ -1,0 +1,24 @@
+organism	architecture	spacers	median_spacer_bp	median_lsau_units	mean_lsau_units	bsr_units	spacers_with_bsr	spacers_with_lsau	median_lsau_unit_bp	label_text	species	order
+Homo sapiens	interleaved	186	7153.0	5.0	5.81	227	184	186	203.0	7,153 bp · 5 × 203 · BSR 184/186 · n = 186	Homo sapiens	0
+Pan troglodytes	interleaved	93	5786.0	6.0	5.68	96	91	93	481.0	5,786 bp · 6 × 481 · BSR 91/93 · n = 93	Pan troglodytes	1
+Pan paniscus	interleaved	55	6207.0	6.0	5.98	56	52	55	366.0	6,207 bp · 6 × 366 · BSR 52/55 · n = 55	Pan paniscus	2
+Gorilla gorilla gorilla	interleaved	12	7054.5	6.0	5.25	10	10	12	492.0	7,055 bp · 6 × 492 · BSR 10/12 · n = 12	Gorilla gorilla	3
+Gorilla beringei beringei	interleaved	12	6615.0	5.5	5.17	10	10	12	492.0	6,615 bp · 5.5 × 492 · BSR 10/12 · n = 12	Gorilla beringei	4
+Pongo abelii	interleaved	454	5502.0	9.0	9.4	0	0	454	487.0	5,502 bp · 9 × 487 · n = 454	Pongo abelii	5
+Pongo pygmaeus	interleaved	339	5496.0	9.0	8.35	0	0	339	487.0	5,496 bp · 9 × 487 · n = 339	Pongo pygmaeus	6
+Symphalangus syndactylus	interleaved	198	3395.0	9.0	9.29	0	0	198	366.0	3,395 bp · 9 × 366 · n = 198	Symphalangus syndactylus	7
+Macaca mulatta	interleaved	76	5241.0	3.0	3.09	0	0	76	198.0	5,241 bp · 3 × 198 · n = 76	Macaca mulatta	8
+Macaca fascicularis	interleaved	52	5216.0	3.0	3.02	0	0	52	198.0	5,216 bp · 3 × 198 · n = 52	Macaca fascicularis	9
+Macaca nemestrina	interleaved	291	5233.0	3.0	3.02	0	0	291	180.0	5,233 bp · 3 × 180 · n = 291	Macaca nemestrina	10
+Callithrix jacchus	interleaved	13	4004.0	7.0	6.85	13	13	13	199.0	4,004 bp · 7 × 199 · BSR 13/13 · n = 13	Callithrix jacchus	11
+Microcebus murinus	interleaved	5	8285.0	1.0	1.0	0	0	3	392.0	8,285 bp · 1 × 392 · n = 5	Microcebus murinus	12
+Cynocephalus volans	interleaved	101	2975.0	0.0	0.07	0	0	6	444.0	2,975 bp · no LSAU/BSAT · n = 101	Cynocephalus volans	13
+Homo sapiens	juxtaposed	64	2034.0	5.0	5.0	0	0	64	490.0	2,034 bp · 5 × 490 · n = 64	Homo sapiens	0
+Pan troglodytes	juxtaposed	394	2051.0	5.0	5.03	0	0	394	499.0	2,051 bp · 5 × 499 · n = 394	Pan troglodytes	1
+Pan paniscus	juxtaposed	239	2018.0	5.0	5.0	0	0	239	492.0	2,018 bp · 5 × 492 · n = 239	Pan paniscus	2
+Gorilla gorilla gorilla	juxtaposed	75	2039.0	5.0	5.01	0	0	75	501.5	2,039 bp · 5 × 502 · n = 75	Gorilla gorilla	3
+Gorilla beringei beringei	juxtaposed	34	2039.0	5.0	5.0	0	0	34	503.0	2,039 bp · 5 × 503 · n = 34	Gorilla beringei	4
+Pongo abelii	juxtaposed	185	2032.0	5.0	5.71	0	0	185	491.0	2,032 bp · 5 × 491 · n = 185	Pongo abelii	5
+Pongo pygmaeus	juxtaposed	44	2003.0	5.0	5.09	0	0	44	494.0	2,003 bp · 5 × 494 · n = 44	Pongo pygmaeus	6
+Symphalangus syndactylus	juxtaposed	167	1994.0	5.0	5.0	0	0	167	485.0	1,994 bp · 5 × 485 · n = 167	Symphalangus syndactylus	7
+Microcebus murinus	juxtaposed	15	1553.0	0.0	0.13	0	0	1	230.0	1,553 bp · no LSAU/BSAT · n = 15	Microcebus murinus	12

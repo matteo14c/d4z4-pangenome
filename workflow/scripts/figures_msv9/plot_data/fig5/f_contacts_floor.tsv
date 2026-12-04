@@ -1,0 +1,7 @@
+order	feature	kind	regions	fold	P	P_label	scale_S
+0	NOR-bearing short arms	control	5	7.41			1.0
+1	NOR-arm arrays, flanks	D4Z4-like	14	7.82	9.999e-05	P < 0.001	1.03
+2	NOR-arm arrays, inside	D4Z4-like	12	8.03	9.999e-05	P < 0.001	1.04
+3	chr1 arrays, flanks	D4Z4-like	3	4.08	9.999e-05	P < 0.001	0.7
+4	chr1 arrays, inside	D4Z4-like	2	5.18	9.999e-05	P < 0.001	0.82
+5	4q35/10q26 arrays, proximal flanks	D4Z4-like	2	1.29	0.0213979	P = 0.021	0.13

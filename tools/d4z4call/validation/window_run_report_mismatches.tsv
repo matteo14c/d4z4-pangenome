@@ -1,0 +1,4 @@
+target	column	key	published	port
+R2 window_names vs impl1	nXpos	HG00126_hap2|4q35	17	16
+R2 window_names vs impl1	n_elements	HG00126_hap2|4q35	18	17
+R3 window_names vs Data S14	nXpos	HG00126_hap2|4q35	17	16

@@ -1,0 +1,5 @@
+group	locus	distal_end	short	alleles	pct_short	median_units	source_key
+4q35 permissive	4q35	qA with a PAS (permissive)	6	138	4.3478260869565215	26.0	restricted census|short|4q35 permissive
+4q35 qA no PAS	4q35	qA without a PAS	0	7	0.0	28.0	restricted census|short|4q35 qA no PAS
+4q35 qB	4q35	qB	11	155	7.096774193548387	22.0	restricted census|short|4q35 qB
+10q26 qA	10q26	qA	62	281	22.06405693950178	20.0	restricted census|short|10q26 qA

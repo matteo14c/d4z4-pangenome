@@ -1,0 +1,17 @@
+target	column	key	published	port
+T2 impl1 labels_per_end	nXpos	HG00126_hap2|4q35	17	16
+T2 impl1 labels_per_end	nXpos	HG03583_hap2|4q35	22	21
+T2 impl1 labels_per_end	n_elements	HG00126_hap2|4q35	18	17
+T2 impl1 labels_per_end	n_elements	HG03583_hap2|4q35	23	22
+T2 impl1, frozen pattern table	nXpos	HG00126_hap2|4q35	17	16
+T2 impl1, frozen pattern table	nXpos	HG03583_hap2|4q35	22	21
+T2 impl1, frozen pattern table	n_elements	HG00126_hap2|4q35	18	17
+T2 impl1, frozen pattern table	n_elements	HG03583_hap2|4q35	23	22
+T2 impl1, ported model/composition	nXpos	HG00126_hap2|4q35	17	16
+T2 impl1, ported model/composition	nXpos	HG03583_hap2|4q35	22	21
+T2 impl1, ported model/composition	n_elements	HG00126_hap2|4q35	18	17
+T2 impl1, ported model/composition	n_elements	HG03583_hap2|4q35	23	22
+T3 Data S14	nXpos	HG00126_hap2|4q35	17	16
+T3 Data S14	nXpos	HG03583_hap2|4q35	22	21
+T3 Data S14, ported model/composition	nXpos	HG00126_hap2|4q35	17	16
+T3 Data S14, ported model/composition	nXpos	HG03583_hap2|4q35	22	21

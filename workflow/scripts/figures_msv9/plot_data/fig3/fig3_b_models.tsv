@@ -1,0 +1,19 @@
+locus	model	composition	distal	n
+10q26	arrays in cis	10-type	qA without a PAS	11
+10q26	arrays in cis	different type	qA with a PAS	1
+10q26	one array	10-type	qA without a PAS	314
+10q26	one array	4-type	qA with a PAS	1
+10q26	one array	4-type	qA without a PAS	5
+10q26	one array	4-type	qB	16
+10q26	one array	hybrid	qA with a PAS	1
+10q26	one array	hybrid	qA without a PAS	1
+4q35	arrays in cis	4-type	qA with a PAS	5
+4q35	arrays in cis	4-type	qA without a PAS	5
+4q35	arrays in cis	4-type	qB	2
+4q35	one array	10-type	qA without a PAS	1
+4q35	one array	4-type	qA with a PAS	156
+4q35	one array	4-type	qA without a PAS	10
+4q35	one array	4-type	qB	163
+4q35	one array	hybrid	qA with a PAS	6
+4q35	one array	hybrid	qA without a PAS	2
+4q35	one array	hybrid	qB	1

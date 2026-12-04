@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "d4z4call"
+version = "0.3.0"
+description = "D4Z4 arrays and placed 4q35/10q26 ends from human genome assemblies (prototype)"
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0", "numpy"]
+
+[project.scripts]
+d4z4call = "d4z4call.cli:main"
+
+[tool.setuptools]
+packages = ["d4z4call", "d4z4call.vendored"]
+
+[tool.setuptools.package-data]
+d4z4call = ["data/*.fa"]

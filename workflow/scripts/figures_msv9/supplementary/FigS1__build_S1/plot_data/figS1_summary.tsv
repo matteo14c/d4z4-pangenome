@@ -1,0 +1,25 @@
+key	value	note
+assemblies	464	464 = 463 HPRC + T2T-CHM13
+hprc_assemblies	463	
+hprc_median_n50_mb	135.4	main text L22: 135.4
+hprc_median_n90_mb	61.3	main text L22: 61.3
+hprc_median_contigs	81	main text L22: 81
+all464_median_n50_mb	135.5	2026-10-02 draft caption: 135.5
+all464_median_n90_mb	61.3	
+all464_median_contigs	81	
+hprc_n50_range_mb	104.6-156.2	
+hprc_n90_range_mb	38.0-85.8	
+hprc_contigs_range	23-205	
+t2t_n50_mb	150.6	
+t2t_n90_mb	80.5	
+t2t_contigs	25	
+copies_total	242963	main text L22: 242,963
+pooled_pct_gt10	76.1	main text L22: 76.1
+pooled_pct_1to10	21.9	
+pooled_pct_lt1	2.1	main text L22: 2.1
+median_assembly_pct_gt10	77.2	all 464
+median_assembly_pct_1to10	20.8	all 464
+median_assembly_pct_lt1	0.0	all 464
+range_assembly_pct_gt10	30.5-100.0	all 464
+range_assembly_pct_lt1	0.0-17.5	all 464
+t2t_pct_gt10	100.0	

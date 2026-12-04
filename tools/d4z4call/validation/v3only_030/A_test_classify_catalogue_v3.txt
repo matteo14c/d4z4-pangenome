@@ -1,0 +1,6 @@
+join {'both': 242963, 'left_only': 0, 'right_only': 0}
+lineage: 242963/242963 identical; mismatching 0
+sublineage: 242963/242963 identical; mismatching 0
+classification_basis: 242963/242963 identical; mismatching 0
+conditional_sublineage_assignments: 242963/242963 identical; mismatching 0
+unique_hierarchical_call: 242963/242963 identical; mismatching 0

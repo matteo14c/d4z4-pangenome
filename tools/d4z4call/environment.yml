@@ -1,0 +1,11 @@
+name: d4z4call
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - pandas>=2.2,<3   # validated with pandas 2.x; pandas 3 changes string dtypes
+  - numpy
+  - blast>=2.12
+  - mummer=3.23      # the catalogue was built with MUMmer 3.23; MUMmer 4 is not validated here
+  - pip

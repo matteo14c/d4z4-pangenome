@@ -1,0 +1,178 @@
+target	column	compared	identical	raw_text_identical	differing
+R1 window markers vs locus_markers_941	(rows)	21	21	21	0
+R1 window markers vs locus_markers_941	window_bp	21	21	21	0
+R1 window markers vs locus_markers_941	probe_aligned	21	21	21	0
+R1 window markers vs locus_markers_941	primer_hits	21	21	21	0
+R1 window markers vs locus_markers_941	sslp_status	21	21	21	0
+R1 window markers vs locus_markers_941	amp_seq	21	21	21	0
+R1 window markers vs locus_markers_941	amp_len	21	21	21	0
+R1 window markers vs locus_markers_941	primer_mismatches	21	21	21	0
+R1 window markers vs locus_markers_941	ins8	21	21	21	0
+R1 window markers vs locus_markers_941	sslp_size	21	21	21	0
+R1 window markers vs locus_markers_941	CA1	21	21	0	0
+R1 window markers vs locus_markers_941	s1571	21	21	21	0
+R1 window markers vs locus_markers_941	CA2	21	21	0	0
+R1 window markers vs locus_markers_941	s1595	21	21	21	0
+R1 window markers vs locus_markers_941	CT1	21	21	0	0
+R1 window markers vs locus_markers_941	CT2	21	21	0	0
+R1 window markers vs locus_markers_941	CT3	21	21	0	0
+R1 window markers vs locus_markers_941	spacer_1635	21	21	21	0
+R1 window markers vs locus_markers_941	parse	21	21	21	0
+R1 window markers vs locus_markers_941	D4F104S1	21	21	21	0
+R1 window markers vs locus_markers_941	D4F104S1_observed	21	21	21	0
+R2 window_names vs impl1	(rows)	20	20	20	0
+R2 window_names vs impl1	config	20	20	20	0
+R2 window_names vs impl1	composition	20	20	20	0
+R2 window_names vs impl1	model	20	20	20	0
+R2 window_names vs impl1	structure_class	20	20	20	0
+R2 window_names vs impl1	B1	20	20	20	0
+R2 window_names vs impl1	B1_anchor	20	20	20	0
+R2 window_names vs impl1	X1	20	20	20	0
+R2 window_names vs impl1	nBpos	20	20	20	0
+R2 window_names vs impl1	nBneg	20	20	20	0
+R2 window_names vs impl1	nXpos	20	19	19	1
+R2 window_names vs impl1	nXneg	20	20	20	0
+R2 window_names vs impl1	n_elements	20	19	19	1
+R2 window_names vs impl1	distal_type	20	20	20	0
+R2 window_names vs impl1	pas	20	20	20	0
+R2 window_names vs impl1	distal_qA_hits	20	20	20	0
+R2 window_names vs impl1	distal_qB_hits	20	20	20	0
+R2 window_names vs impl1	distal_variant	20	20	20	0
+R2 window_names vs impl1	prox_contig	20	20	20	0
+R2 window_names vs impl1	window_locus	20	20	20	0
+R2 window_names vs impl1	probe_loci_on_contig	20	20	20	0
+R2 window_names vs impl1	window_bp	20	20	20	0
+R2 window_names vs impl1	probe_aligned	20	20	20	0
+R2 window_names vs impl1	primer_hits	20	20	20	0
+R2 window_names vs impl1	primer_mismatches	20	20	20	0
+R2 window_names vs impl1	sslp_status	20	20	20	0
+R2 window_names vs impl1	amp_len	20	20	20	0
+R2 window_names vs impl1	ins8	20	20	20	0
+R2 window_names vs impl1	sslp_size	20	20	20	0
+R2 window_names vs impl1	sslp_composition	20	20	20	0
+R2 window_names vs impl1	D4F104S1	20	20	20	0
+R2 window_names vs impl1	D4F104S1_observed	20	20	20	0
+R2 window_names vs impl1	scorability	20	20	20	0
+R2 window_names vs impl1	name_note	20	20	20	0
+R2 window_names vs impl1	name_by_rule	20	20	20	0
+R2 window_names vs impl1	label_status	20	20	20	0
+R2 window_names vs impl1	published_label	20	20	20	0
+R2 window_names vs impl1	nearest_published	20	20	20	0
+R2 window_names vs impl1	nearest_differences	20	20	20	0
+R2 window_names vs impl1	sequence_tier	20	20	20	0
+R2 window_names vs impl1	sequence_differences	20	20	20	0
+R2 window_names vs impl1	window_scorable	20	20	20	0
+R2 window_names vs impl1	window_reading	20	20	20	0
+R2 window_names vs impl1	window_reading_rows	20	20	20	0
+R2 window_names vs impl1	window_shared_both_chromosomes	20	20	20	0
+R2 window_names vs impl1	pattern_id	20	20	20	0
+R2 window_names vs impl1	pattern_key	20	20	20	0
+R2 window_names vs impl1	amp_seq	20	20	20	0
+R3 window_names vs Data S14	(rows)	20	20	20	0
+R3 window_names vs Data S14	locus	20	20	20	0
+R3 window_names vs Data S14	end_status	20	20	20	0
+R3 window_names vs Data S14	config	20	20	20	0
+R3 window_names vs Data S14	composition	20	20	20	0
+R3 window_names vs Data S14	structure_class	20	20	20	0
+R3 window_names vs Data S14	distal_variant	20	20	20	0
+R3 window_names vs Data S14	pas	20	20	20	0
+R3 window_names vs Data S14	sslp_size	20	20	20	0
+R3 window_names vs Data S14	ins8	20	20	20	0
+R3 window_names vs Data S14	D4F104S1	20	20	20	0
+R3 window_names vs Data S14	pattern_id	20	20	20	0
+R3 window_names vs Data S14	window_class	20	20	20	0
+R3 window_names vs Data S14	window_reading	20	20	20	0
+R3 window_names vs Data S14	window_chromosome_claim	20	20	20	0
+R3 window_names vs Data S14	window_letter_claim	20	20	20	0
+R3 window_names vs Data S14	letter_agrees	20	20	20	0
+R3 window_names vs Data S14	chromosome_agrees_locus	20	20	20	0
+R3 window_names vs Data S14	chromosome_agrees_arraytype	20	20	20	0
+R3 window_names vs Data S14	name_class	20	20	20	0
+R3 window_names vs Data S14	name_by_rule	20	20	20	0
+R3 window_names vs Data S14	name_note	20	20	20	0
+R3 window_names vs Data S14	sequence_check	20	20	20	0
+R3 window_names vs Data S14	sequence_differences	20	20	20	0
+R3 window_names vs Data S14	nearest_published	20	20	20	0
+R3 window_names vs Data S14	nearest_differences	20	20	20	0
+R3 window_names vs Data S14	B1	20	20	20	0
+R3 window_names vs Data S14	X1	20	20	20	0
+R3 window_names vs Data S14	nBpos	20	20	20	0
+R3 window_names vs Data S14	nBneg	20	20	20	0
+R3 window_names vs Data S14	nXpos	20	19	19	1
+R3 window_names vs Data S14	nXneg	20	20	20	0
+R3 window_names vs Data S14	prox_contig	20	20	20	0
+R3 window_names vs Data S14	amp_seq	20	20	20	0
+R4 window_names vs census port (current tables)	(rows)	20	20	20	0
+R4 window_names vs census port (current tables)	lab	20	20	20	0
+R4 window_names vs census port (current tables)	locus	20	20	20	0
+R4 window_names vs census port (current tables)	end_status	20	20	20	0
+R4 window_names vs census port (current tables)	contigs	20	20	20	0
+R4 window_names vs census port (current tables)	config	20	20	20	0
+R4 window_names vs census port (current tables)	composition	20	20	20	0
+R4 window_names vs census port (current tables)	model	20	20	20	0
+R4 window_names vs census port (current tables)	structure_class	20	20	20	0
+R4 window_names vs census port (current tables)	B1	20	20	20	0
+R4 window_names vs census port (current tables)	B1_anchor	20	20	20	0
+R4 window_names vs census port (current tables)	X1	20	20	20	0
+R4 window_names vs census port (current tables)	nBpos	20	20	20	0
+R4 window_names vs census port (current tables)	nBneg	20	20	20	0
+R4 window_names vs census port (current tables)	nXpos	20	20	20	0
+R4 window_names vs census port (current tables)	nXneg	20	20	20	0
+R4 window_names vs census port (current tables)	n_elements	20	20	20	0
+R4 window_names vs census port (current tables)	distal_qA_hits	20	20	20	0
+R4 window_names vs census port (current tables)	distal_qB_hits	20	20	20	0
+R4 window_names vs census port (current tables)	distal_variant	20	20	20	0
+R4 window_names vs census port (current tables)	distal_type	20	20	20	0
+R4 window_names vs census port (current tables)	pas	20	20	20	0
+R4 window_names vs census port (current tables)	prox_contig	20	20	20	0
+R4 window_names vs census port (current tables)	window_locus	20	20	20	0
+R4 window_names vs census port (current tables)	probe_loci_on_contig	20	20	20	0
+R4 window_names vs census port (current tables)	window_bp	20	20	20	0
+R4 window_names vs census port (current tables)	probe_aligned	20	20	20	0
+R4 window_names vs census port (current tables)	primer_hits	20	20	20	0
+R4 window_names vs census port (current tables)	primer_mismatches	20	20	20	0
+R4 window_names vs census port (current tables)	sslp_status	20	20	20	0
+R4 window_names vs census port (current tables)	amp_len	20	20	20	0
+R4 window_names vs census port (current tables)	ins8	20	20	20	0
+R4 window_names vs census port (current tables)	sslp_size	20	20	20	0
+R4 window_names vs census port (current tables)	sslp_composition	20	20	20	0
+R4 window_names vs census port (current tables)	D4F104S1	20	20	20	0
+R4 window_names vs census port (current tables)	D4F104S1_observed	20	20	20	0
+R4 window_names vs census port (current tables)	window_scorable	20	20	20	0
+R4 window_names vs census port (current tables)	window_class	20	20	20	0
+R4 window_names vs census port (current tables)	window_reading	20	20	20	0
+R4 window_names vs census port (current tables)	window_reading_rows	20	20	20	0
+R4 window_names vs census port (current tables)	window_shared_both_chromosomes	20	20	20	0
+R4 window_names vs census port (current tables)	window_chromosome_claim	20	20	20	0
+R4 window_names vs census port (current tables)	window_letter_claim	20	20	20	0
+R4 window_names vs census port (current tables)	letter_agrees	20	20	20	0
+R4 window_names vs census port (current tables)	chromosome_agrees_locus	20	20	20	0
+R4 window_names vs census port (current tables)	chromosome_agrees_arraytype	20	20	20	0
+R4 window_names vs census port (current tables)	pattern_key	20	20	20	0
+R4 window_names vs census port (current tables)	pattern_id	20	20	20	0
+R4 window_names vs census port (current tables)	p10	20	20	20	0
+R4 window_names vs census port (current tables)	scorability	20	20	20	0
+R4 window_names vs census port (current tables)	name_class	20	20	20	0
+R4 window_names vs census port (current tables)	name_note	20	20	20	0
+R4 window_names vs census port (current tables)	name_by_rule	20	20	20	0
+R4 window_names vs census port (current tables)	label_status	20	20	20	0
+R4 window_names vs census port (current tables)	published_label	20	20	20	0
+R4 window_names vs census port (current tables)	nearest_published	20	20	20	0
+R4 window_names vs census port (current tables)	nearest_differences	20	20	20	0
+R4 window_names vs census port (current tables)	sequence_tier	20	20	20	0
+R4 window_names vs census port (current tables)	sequence_check	20	20	20	0
+R4 window_names vs census port (current tables)	sequence_differences	20	20	20	0
+R4 window_names vs census port (current tables)	amp_seq	20	20	20	0
+R5 placed_ends vs window_names	(rows)	20	20	20	0
+R5 placed_ends vs window_names	window_class	20	20	20	0
+R5 placed_ends vs window_names	window_reading	20	20	20	0
+R5 placed_ends vs window_names	pattern_id	20	20	20	0
+R5 placed_ends vs window_names	p10	20	20	20	0
+R5 placed_ends vs window_names	scorability	20	20	20	0
+R5 placed_ends vs window_names	name_class	20	20	20	0
+R5 placed_ends vs window_names	name_by_rule	20	20	20	0
+R5 placed_ends vs window_names	name_note	20	20	20	0
+R5 placed_ends vs window_names	structure_class	20	20	20	0
+R5 placed_ends vs window_names	distal_variant	20	20	20	0
+R5 placed_ends vs window_names	sslp_size	20	20	20	0
+R5 placed_ends vs window_names	D4F104S1	20	20	20	0

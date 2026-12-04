@@ -1,0 +1,43 @@
+scope	marker_set	macropopulation	ends	individuals	splits_with_heldout_ends	mean_heldout_ends_per_split	heldout_pct_mean	heldout_pct_min	heldout_pct_max	section_script_pooled_mean	section_script_pooled_min
+restricted census	two proposed positions	AFR	210	57	20	62.300000	100.000000	100.000000	100.000000		
+restricted census	two proposed positions	ALL	772	201	20	230.650000	100.000000	100.000000	100.000000	100.000000	100.000000
+restricted census	two proposed positions	AMR	154	39	20	49.800000	100.000000	100.000000	100.000000		
+restricted census	two proposed positions	EAS	174	45	20	50.650000	100.000000	100.000000	100.000000		
+restricted census	two proposed positions	EUR	91	24	20	25.250000	100.000000	100.000000	100.000000		
+restricted census	two proposed positions	NA	8	2	11	4.727273	100.000000	100.000000	100.000000		
+restricted census	two proposed positions	SAS	135	34	20	40.050000	100.000000	100.000000	100.000000		
+restricted census	15 published D4F104S1 positions	AFR	210	57	20	62.300000	83.406278	78.333333	90.566038		
+restricted census	15 published D4F104S1 positions	ALL	772	201	20	230.650000	91.701412	88.311688	93.191489	91.701412	88.311688
+restricted census	15 published D4F104S1 positions	AMR	154	39	20	49.800000	95.320244	90.000000	100.000000		
+restricted census	15 published D4F104S1 positions	EAS	174	45	20	50.650000	94.275911	88.636364	98.360656		
+restricted census	15 published D4F104S1 positions	EUR	91	24	20	25.250000	91.879278	80.000000	100.000000		
+restricted census	15 published D4F104S1 positions	NA	8	2	11	4.727273	100.000000	100.000000	100.000000		
+restricted census	15 published D4F104S1 positions	SAS	135	34	20	40.050000	96.247157	88.888889	100.000000		
+restricted census	all variable positions	AFR	210	57	20	62.300000	87.816398	83.018868	95.833333		
+restricted census	all variable positions	ALL	772	201	20	230.650000	92.302216	89.777778	94.759825	92.302216	89.777778
+restricted census	all variable positions	AMR	154	39	20	49.800000	94.263039	89.361702	100.000000		
+restricted census	all variable positions	EAS	174	45	20	50.650000	94.392417	89.583333	100.000000		
+restricted census	all variable positions	EUR	91	24	20	25.250000	95.746324	88.571429	100.000000		
+restricted census	all variable positions	NA	8	2	11	4.727273	95.454545	75.000000	100.000000		
+restricted census	all variable positions	SAS	135	34	20	40.050000	91.794097	83.333333	97.727273		
+full census	two proposed positions	AFR	260	70	20	74.000000	100.000000	100.000000	100.000000		
+full census	two proposed positions	ALL	893	232	20	265.750000	99.887423	99.619772	100.000000	99.887423	99.619772
+full census	two proposed positions	AMR	174	44	20	55.300000	100.000000	100.000000	100.000000		
+full census	two proposed positions	EAS	194	50	20	58.800000	100.000000	100.000000	100.000000		
+full census	two proposed positions	EUR	114	30	20	33.400000	98.981647	94.736842	100.000000		
+full census	two proposed positions	NA	8	2	10	5.200000	100.000000	100.000000	100.000000		
+full census	two proposed positions	SAS	143	36	20	41.650000	100.000000	100.000000	100.000000		
+full census	15 published D4F104S1 positions	AFR	260	70	20	74.000000	83.288024	76.000000	92.000000		
+full census	15 published D4F104S1 positions	ALL	893	232	20	265.750000	91.289689	88.059701	93.962264	91.289689	88.059701
+full census	15 published D4F104S1 positions	AMR	174	44	20	55.300000	94.705424	90.666667	100.000000		
+full census	15 published D4F104S1 positions	EAS	194	50	20	58.800000	94.416731	89.743590	100.000000		
+full census	15 published D4F104S1 positions	EUR	114	30	20	33.400000	92.222449	81.818182	100.000000		
+full census	15 published D4F104S1 positions	NA	8	2	10	5.200000	100.000000	100.000000	100.000000		
+full census	15 published D4F104S1 positions	SAS	143	36	20	41.650000	95.011027	90.625000	100.000000		
+full census	all variable positions	AFR	260	70	20	74.000000	89.519162	80.000000	96.923077		
+full census	all variable positions	ALL	893	232	20	265.750000	92.582006	87.924528	95.522388	92.582006	87.924528
+full census	all variable positions	AMR	174	44	20	55.300000	94.612265	90.625000	100.000000		
+full census	all variable positions	EAS	194	50	20	58.800000	94.625677	89.583333	100.000000		
+full census	all variable positions	EUR	114	30	20	33.400000	91.909706	81.818182	100.000000		
+full census	all variable positions	NA	8	2	10	5.200000	98.750000	87.500000	100.000000		
+full census	all variable positions	SAS	143	36	20	41.650000	92.424860	83.720930	97.916667		

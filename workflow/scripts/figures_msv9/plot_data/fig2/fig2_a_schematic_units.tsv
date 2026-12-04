@@ -1,0 +1,13 @@
+architecture	unit	start_bp	end_bp	unit_bp	interval_bp
+juxtaposed	1	0	3177	3177	0
+juxtaposed	2	3177	6354	3177	0
+juxtaposed	3	6354	9531	3177	0
+juxtaposed	4	9531	12708	3177	0
+juxtaposed	5	12708	15885	3177	0
+juxtaposed	6	15885	19062	3177	0
+interleaved	1	0	2397	2397	4596
+interleaved	2	6993	9390	2397	4596
+interleaved	3	13986	16383	2397	4596
+interleaved	4	20979	23376	2397	4596
+interleaved	5	27972	30369	2397	4596
+interleaved	6	34965	37362	2397	4596

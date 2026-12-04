@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use d4z4call, the figure code or the data tables, please cite the article and the archived release."
+title: "d4z4-pangenome: the d4z4call tool, figure code and data tables"
+type: software
+license: MIT
+repository-code: "https://github.com/matteo14c/d4z4-pangenome"
+doi: "10.5281/zenodo.24794904"
+version: "msv9-submission"
+date-released: "2026-12-04"
+authors:
+  - family-names: "Chiara"
+    given-names: "Matteo"
+    orcid: "https://orcid.org/0000-0003-3983-4961"
+    affiliation: "University of Milan"
+preferred-citation:
+  type: article
+  title: "The D4Z4 repeat family across the human pangenome and apes refines the model of the FSHD locus"
+  authors:
+    - family-names: "Salsi"
+      given-names: "Valentina"
+    - family-names: "Pini"
+      given-names: "Sara"
+    - family-names: "Canevotti"
+      given-names: "Alessia"
+    - family-names: "Merli"
+      given-names: "Claudia"
+    - family-names: "Horner"
+      given-names: "David S."
+    - family-names: "Pesole"
+      given-names: "Graziano"
+    - family-names: "Tupler"
+      given-names: "Rossella"
+    - family-names: "Chiara"
+      given-names: "Matteo"
+  status: submitted

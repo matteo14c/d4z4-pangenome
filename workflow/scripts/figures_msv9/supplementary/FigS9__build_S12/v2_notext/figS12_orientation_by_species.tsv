@@ -1,0 +1,24 @@
+organism	architecture	arrays	arrays_with_inversion	events	possible_sites	arrays_homogeneous
+Callithrix jacchus	interleaved	2	0	0	13	2
+Cynocephalus volans	interleaved	2	0	0	101	2
+Gorilla beringei	interleaved	2	0	0	12	2
+Gorilla beringei	juxtaposed	4	0	0	34	4
+Gorilla gorilla	interleaved	2	0	0	12	2
+Gorilla gorilla	juxtaposed	4	0	0	75	4
+Homo sapiens	interleaved	28	11	28	204	17
+Homo sapiens	juxtaposed	2	0	0	64	2
+Macaca fascicularis	interleaved	2	0	0	52	2
+Macaca mulatta	interleaved	2	1	2	77	1
+Macaca nemestrina	interleaved	15	0	0	291	15
+Microcebus murinus	interleaved	1	0	0	5	1
+Microcebus murinus	juxtaposed	1	0	0	15	1
+Pan paniscus	interleaved	9	0	0	55	9
+Pan paniscus	juxtaposed	9	0	0	239	9
+Pan troglodytes	interleaved	15	0	0	93	15
+Pan troglodytes	juxtaposed	9	0	0	394	9
+Pongo abelii	interleaved	13	0	0	454	13
+Pongo abelii	juxtaposed	7	0	0	185	7
+Pongo pygmaeus	interleaved	15	0	0	339	15
+Pongo pygmaeus	juxtaposed	2	0	0	44	2
+Symphalangus syndactylus	interleaved	10	0	0	198	10
+Symphalangus syndactylus	juxtaposed	5	0	0	167	5

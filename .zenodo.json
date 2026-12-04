@@ -1,0 +1,25 @@
+{
+  "title": "d4z4-pangenome: the d4z4call tool, figure code and data tables accompanying \"The D4Z4 repeat family across the human pangenome and apes refines the model of the FSHD locus\"",
+  "upload_type": "software",
+  "description": "The d4z4call tool, the figure scripts and the plot tables for 'The D4Z4 repeat family across the human pangenome and apes refines the model of the FSHD locus'. Code under MIT; data tables under CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Chiara, Matteo",
+      "affiliation": "University of Milan",
+      "orcid": "0000-0003-3983-4961"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "D4Z4",
+    "DUX4",
+    "FSHD",
+    "human pangenome",
+    "macrosatellite",
+    "ape genomes"
+  ],
+  "doi": "10.5281/zenodo.24794904",
+  "publication_date": "2026-12-04",
+  "version": "msv9-submission",
+  "notes": "Accompanies the article 'The D4Z4 repeat family across the human pangenome and apes refines the model of the FSHD locus' by Valentina Salsi, Sara Pini, Alessia Canevotti, Claudia Merli, David S. Horner, Graziano Pesole, Rossella Tupler and Matteo Chiara (submitted)."
+}

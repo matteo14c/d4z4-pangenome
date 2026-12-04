@@ -1,0 +1,1393 @@
+label	stage	seconds
+HG00097_hap1	copies + extract sequences	23.2
+HG00097_hap1	coding screen (ORF, blastp, PAS window)	0.8
+HG00097_hap1	total per assembly	24.1
+HG00097_hap2	copies + extract sequences	23.1
+HG00097_hap2	coding screen (ORF, blastp, PAS window)	0.9
+HG00097_hap2	total per assembly	24.0
+HG00099_hap1	copies + extract sequences	22.7
+HG00099_hap1	coding screen (ORF, blastp, PAS window)	0.6
+HG00099_hap1	total per assembly	23.3
+HG00099_hap2	copies + extract sequences	22.8
+HG00099_hap2	coding screen (ORF, blastp, PAS window)	1.1
+HG00099_hap2	total per assembly	23.8
+HG00126_hap1	copies + extract sequences	22.6
+HG00126_hap1	coding screen (ORF, blastp, PAS window)	0.8
+HG00126_hap1	total per assembly	23.5
+HG00126_hap2	copies + extract sequences	23.8
+HG00126_hap2	coding screen (ORF, blastp, PAS window)	0.6
+HG00126_hap2	total per assembly	24.5
+HG00128_hap1	copies + extract sequences	23.6
+HG00128_hap1	coding screen (ORF, blastp, PAS window)	1.0
+HG00128_hap1	total per assembly	24.6
+HG00128_hap2	copies + extract sequences	24.0
+HG00128_hap2	coding screen (ORF, blastp, PAS window)	0.7
+HG00128_hap2	total per assembly	24.7
+HG00133_hap1	copies + extract sequences	22.0
+HG00133_hap1	coding screen (ORF, blastp, PAS window)	0.8
+HG00133_hap1	total per assembly	22.8
+HG00133_hap2	copies + extract sequences	25.6
+HG00133_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00133_hap2	total per assembly	26.4
+HG00140_hap1	copies + extract sequences	24.0
+HG00140_hap1	coding screen (ORF, blastp, PAS window)	0.9
+HG00140_hap1	total per assembly	24.9
+HG00140_hap2	copies + extract sequences	24.0
+HG00140_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00140_hap2	total per assembly	24.8
+HG00146_hap1	copies + extract sequences	23.7
+HG00146_hap1	coding screen (ORF, blastp, PAS window)	0.8
+HG00146_hap1	total per assembly	24.6
+HG00146_hap2	copies + extract sequences	25.3
+HG00146_hap2	coding screen (ORF, blastp, PAS window)	1.2
+HG00146_hap2	total per assembly	26.5
+HG00232_hap1	copies + extract sequences	25.0
+HG00232_hap1	coding screen (ORF, blastp, PAS window)	0.7
+HG00232_hap1	total per assembly	25.7
+HG00232_hap2	copies + extract sequences	30.1
+HG00232_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG00232_hap2	total per assembly	31.1
+HG00235_hap1	copies + extract sequences	23.7
+HG00235_hap1	coding screen (ORF, blastp, PAS window)	0.8
+HG00235_hap1	total per assembly	24.5
+HG00235_hap2	copies + extract sequences	28.4
+HG00235_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00235_hap2	total per assembly	29.2
+HG00253_hap1	copies + extract sequences	31.0
+HG00253_hap1	coding screen (ORF, blastp, PAS window)	0.7
+HG00253_hap1	total per assembly	31.7
+HG00253_hap2	copies + extract sequences	23.1
+HG00253_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00253_hap2	total per assembly	23.9
+HG00272_hap1	copies + extract sequences	27.8
+HG00272_hap1	coding screen (ORF, blastp, PAS window)	0.9
+HG00272_hap1	total per assembly	28.7
+HG00272_hap2	copies + extract sequences	23.9
+HG00272_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00272_hap2	total per assembly	24.7
+HG00280_hap1	copies + extract sequences	26.8
+HG00280_hap1	coding screen (ORF, blastp, PAS window)	0.9
+HG00280_hap1	total per assembly	27.7
+HG00280_hap2	copies + extract sequences	23.0
+HG00280_hap2	coding screen (ORF, blastp, PAS window)	0.9
+HG00280_hap2	total per assembly	23.9
+HG00290_hap1	copies + extract sequences	22.5
+HG00290_hap1	coding screen (ORF, blastp, PAS window)	0.7
+HG00290_hap1	total per assembly	23.3
+HG00290_hap2	copies + extract sequences	22.3
+HG00290_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00290_hap2	total per assembly	23.1
+HG00320_hap1	copies + extract sequences	26.6
+HG00320_hap1	coding screen (ORF, blastp, PAS window)	0.9
+HG00320_hap1	total per assembly	27.5
+HG00320_hap2	copies + extract sequences	25.4
+HG00320_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00320_hap2	total per assembly	26.2
+HG00321_hap1	copies + extract sequences	27.6
+HG00321_hap1	coding screen (ORF, blastp, PAS window)	0.8
+HG00321_hap1	total per assembly	28.4
+HG00321_hap2	copies + extract sequences	23.8
+HG00321_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG00321_hap2	total per assembly	24.8
+HG00323_hap1	copies + extract sequences	23.3
+HG00323_hap1	coding screen (ORF, blastp, PAS window)	0.8
+HG00323_hap1	total per assembly	24.1
+HG00323_hap2	copies + extract sequences	25.5
+HG00323_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00323_hap2	total per assembly	26.2
+HG00329_hap1	copies + extract sequences	22.9
+HG00329_hap1	coding screen (ORF, blastp, PAS window)	0.7
+HG00329_hap1	total per assembly	23.6
+HG00329_hap2	copies + extract sequences	24.6
+HG00329_hap2	coding screen (ORF, blastp, PAS window)	0.9
+HG00329_hap2	total per assembly	25.5
+HG00344_hap1	copies + extract sequences	23.0
+HG00344_hap1	coding screen (ORF, blastp, PAS window)	1.0
+HG00344_hap1	total per assembly	23.9
+HG00344_hap2	copies + extract sequences	23.5
+HG00344_hap2	coding screen (ORF, blastp, PAS window)	0.7
+HG00344_hap2	total per assembly	24.2
+HG00350_hap1	copies + extract sequences	23.4
+HG00350_hap1	coding screen (ORF, blastp, PAS window)	0.7
+HG00350_hap1	total per assembly	24.1
+HG00350_hap2	copies + extract sequences	22.8
+HG00350_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG00350_hap2	total per assembly	23.6
+HG00408_mat	copies + extract sequences	23.8
+HG00408_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG00408_mat	total per assembly	24.9
+HG00408_pat	copies + extract sequences	24.2
+HG00408_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG00408_pat	total per assembly	25.1
+HG00423_mat	copies + extract sequences	24.4
+HG00423_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG00423_mat	total per assembly	25.1
+HG00423_pat	copies + extract sequences	26.0
+HG00423_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG00423_pat	total per assembly	26.7
+HG00438_mat	copies + extract sequences	25.2
+HG00438_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG00438_mat	total per assembly	25.9
+HG00438_pat	copies + extract sequences	24.2
+HG00438_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG00438_pat	total per assembly	25.0
+HG00544_mat	copies + extract sequences	22.8
+HG00544_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG00544_mat	total per assembly	23.6
+HG00544_pat	copies + extract sequences	26.0
+HG00544_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG00544_pat	total per assembly	26.9
+HG00558_mat	copies + extract sequences	22.4
+HG00558_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG00558_mat	total per assembly	23.4
+HG00558_pat	copies + extract sequences	22.8
+HG00558_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG00558_pat	total per assembly	23.9
+HG00597_mat	copies + extract sequences	22.8
+HG00597_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG00597_mat	total per assembly	23.6
+HG00597_pat	copies + extract sequences	26.2
+HG00597_pat	coding screen (ORF, blastp, PAS window)	0.6
+HG00597_pat	total per assembly	26.8
+HG005_mat	copies + extract sequences	23.1
+HG005_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG005_mat	total per assembly	23.9
+HG005_pat	copies + extract sequences	22.2
+HG005_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG005_pat	total per assembly	22.9
+HG00609_mat	copies + extract sequences	32.0
+HG00609_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG00609_mat	total per assembly	33.0
+HG00609_pat	copies + extract sequences	21.5
+HG00609_pat	coding screen (ORF, blastp, PAS window)	0.6
+HG00609_pat	total per assembly	22.2
+HG00621_mat	copies + extract sequences	25.3
+HG00621_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG00621_mat	total per assembly	25.9
+HG00621_pat	copies + extract sequences	24.7
+HG00621_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG00621_pat	total per assembly	25.7
+HG00639_mat	copies + extract sequences	23.4
+HG00639_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG00639_mat	total per assembly	24.1
+HG00639_pat	copies + extract sequences	27.8
+HG00639_pat	coding screen (ORF, blastp, PAS window)	1.2
+HG00639_pat	total per assembly	29.0
+HG00642_mat	copies + extract sequences	22.7
+HG00642_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG00642_mat	total per assembly	23.7
+HG00642_pat	copies + extract sequences	25.7
+HG00642_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG00642_pat	total per assembly	26.7
+HG00658_mat	copies + extract sequences	22.9
+HG00658_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG00658_mat	total per assembly	23.8
+HG00658_pat	copies + extract sequences	24.3
+HG00658_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG00658_pat	total per assembly	25.2
+HG00673_mat	copies + extract sequences	22.2
+HG00673_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG00673_mat	total per assembly	23.0
+HG00673_pat	copies + extract sequences	21.1
+HG00673_pat	coding screen (ORF, blastp, PAS window)	0.6
+HG00673_pat	total per assembly	21.8
+HG00706_mat	copies + extract sequences	22.4
+HG00706_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG00706_mat	total per assembly	23.0
+HG00706_pat	copies + extract sequences	21.6
+HG00706_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG00706_pat	total per assembly	22.3
+HG00733_mat	copies + extract sequences	22.5
+HG00733_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG00733_mat	total per assembly	23.2
+HG00733_pat	copies + extract sequences	21.7
+HG00733_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG00733_pat	total per assembly	22.7
+HG00735_mat	copies + extract sequences	23.3
+HG00735_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG00735_mat	total per assembly	24.0
+HG00735_pat	copies + extract sequences	24.7
+HG00735_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG00735_pat	total per assembly	25.6
+HG00738_mat	copies + extract sequences	23.0
+HG00738_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG00738_mat	total per assembly	23.6
+HG00738_pat	copies + extract sequences	22.4
+HG00738_pat	coding screen (ORF, blastp, PAS window)	0.6
+HG00738_pat	total per assembly	22.9
+HG00741_mat	copies + extract sequences	27.8
+HG00741_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG00741_mat	total per assembly	28.6
+HG00741_pat	copies + extract sequences	22.9
+HG00741_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG00741_pat	total per assembly	23.8
+HG01071_mat	copies + extract sequences	24.1
+HG01071_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG01071_mat	total per assembly	24.8
+HG01071_pat	copies + extract sequences	22.2
+HG01071_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG01071_pat	total per assembly	22.9
+HG01074_mat	copies + extract sequences	24.0
+HG01074_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG01074_mat	total per assembly	24.9
+HG01074_pat	copies + extract sequences	20.9
+HG01074_pat	coding screen (ORF, blastp, PAS window)	0.6
+HG01074_pat	total per assembly	21.6
+HG01081_mat	copies + extract sequences	24.2
+HG01081_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG01081_mat	total per assembly	25.0
+HG01081_pat	copies + extract sequences	22.4
+HG01081_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG01081_pat	total per assembly	23.2
+HG01099_mat	copies + extract sequences	28.7
+HG01099_mat	coding screen (ORF, blastp, PAS window)	1.4
+HG01099_mat	total per assembly	30.1
+HG01099_pat	copies + extract sequences	21.0
+HG01099_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG01099_pat	total per assembly	21.8
+HG01106_mat	copies + extract sequences	26.2
+HG01106_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG01106_mat	total per assembly	27.1
+HG01106_pat	copies + extract sequences	25.1
+HG01106_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG01106_pat	total per assembly	26.2
+HG01109_mat	copies + extract sequences	21.7
+HG01109_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG01109_mat	total per assembly	22.7
+HG01109_pat	copies + extract sequences	23.4
+HG01109_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG01109_pat	total per assembly	24.3
+HG01123_mat	copies + extract sequences	24.4
+HG01123_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG01123_mat	total per assembly	25.4
+HG01123_pat	copies + extract sequences	25.6
+HG01123_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG01123_pat	total per assembly	26.5
+HG01150_mat	copies + extract sequences	39.1
+HG01150_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG01150_mat	total per assembly	40.2
+HG01150_pat	copies + extract sequences	87.5
+HG01150_pat	coding screen (ORF, blastp, PAS window)	1.2
+HG01150_pat	total per assembly	88.6
+HG01167_hap1	copies + extract sequences	69.6
+HG01167_hap1	coding screen (ORF, blastp, PAS window)	3.9
+HG01167_hap1	total per assembly	73.5
+HG01167_hap2	copies + extract sequences	40.5
+HG01167_hap2	coding screen (ORF, blastp, PAS window)	1.2
+HG01167_hap2	total per assembly	41.6
+HG01175_mat	copies + extract sequences	55.8
+HG01175_mat	coding screen (ORF, blastp, PAS window)	3.3
+HG01175_mat	total per assembly	59.1
+HG01175_pat	copies + extract sequences	39.8
+HG01175_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG01175_pat	total per assembly	40.9
+HG01192_mat	copies + extract sequences	165.0
+HG01192_mat	coding screen (ORF, blastp, PAS window)	1.8
+HG01192_mat	total per assembly	166.7
+HG01192_pat	copies + extract sequences	73.6
+HG01192_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG01192_pat	total per assembly	74.6
+HG01243_mat	copies + extract sequences	36.3
+HG01243_mat	coding screen (ORF, blastp, PAS window)	1.9
+HG01243_mat	total per assembly	38.2
+HG01243_pat	copies + extract sequences	38.7
+HG01243_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG01243_pat	total per assembly	39.8
+HG01252_mat	copies + extract sequences	39.9
+HG01252_mat	coding screen (ORF, blastp, PAS window)	1.3
+HG01252_mat	total per assembly	41.2
+HG01252_pat	copies + extract sequences	38.0
+HG01252_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG01252_pat	total per assembly	39.2
+HG01255_mat	copies + extract sequences	80.4
+HG01255_mat	coding screen (ORF, blastp, PAS window)	4.0
+HG01255_mat	total per assembly	84.4
+HG01255_pat	copies + extract sequences	38.7
+HG01255_pat	coding screen (ORF, blastp, PAS window)	1.3
+HG01255_pat	total per assembly	40.0
+HG01258_mat	copies + extract sequences	20.6
+HG01258_mat	coding screen (ORF, blastp, PAS window)	2.2
+HG01258_mat	total per assembly	22.8
+HG01258_pat	copies + extract sequences	35.9
+HG01258_pat	coding screen (ORF, blastp, PAS window)	1.3
+HG01258_pat	total per assembly	37.3
+HG01261_mat	copies + extract sequences	39.1
+HG01261_mat	coding screen (ORF, blastp, PAS window)	1.3
+HG01261_mat	total per assembly	40.4
+HG01261_pat	copies + extract sequences	38.2
+HG01261_pat	coding screen (ORF, blastp, PAS window)	1.2
+HG01261_pat	total per assembly	39.4
+HG01346_mat	copies + extract sequences	37.3
+HG01346_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG01346_mat	total per assembly	38.4
+HG01346_pat	copies + extract sequences	180.2
+HG01346_pat	coding screen (ORF, blastp, PAS window)	1.4
+HG01346_pat	total per assembly	181.6
+HG01358_mat	copies + extract sequences	180.5
+HG01358_mat	coding screen (ORF, blastp, PAS window)	1.4
+HG01358_mat	total per assembly	181.9
+HG01358_pat	copies + extract sequences	41.5
+HG01358_pat	coding screen (ORF, blastp, PAS window)	1.3
+HG01358_pat	total per assembly	42.8
+HG01361_mat	copies + extract sequences	176.9
+HG01361_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG01361_mat	total per assembly	177.9
+HG01361_pat	copies + extract sequences	43.2
+HG01361_pat	coding screen (ORF, blastp, PAS window)	2.5
+HG01361_pat	total per assembly	45.7
+HG01433_mat	copies + extract sequences	44.8
+HG01433_mat	coding screen (ORF, blastp, PAS window)	3.4
+HG01433_mat	total per assembly	48.2
+HG01433_pat	copies + extract sequences	55.3
+HG01433_pat	coding screen (ORF, blastp, PAS window)	1.5
+HG01433_pat	total per assembly	56.8
+HG01496_mat	copies + extract sequences	41.7
+HG01496_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG01496_mat	total per assembly	42.9
+HG01496_pat	copies + extract sequences	43.3
+HG01496_pat	coding screen (ORF, blastp, PAS window)	2.0
+HG01496_pat	total per assembly	45.4
+HG01530_hap1	copies + extract sequences	178.5
+HG01530_hap1	coding screen (ORF, blastp, PAS window)	1.2
+HG01530_hap1	total per assembly	179.7
+HG01530_hap2	copies + extract sequences	42.8
+HG01530_hap2	coding screen (ORF, blastp, PAS window)	1.9
+HG01530_hap2	total per assembly	44.8
+HG01784_hap1	copies + extract sequences	189.4
+HG01784_hap1	coding screen (ORF, blastp, PAS window)	1.2
+HG01784_hap1	total per assembly	190.6
+HG01784_hap2	copies + extract sequences	187.7
+HG01784_hap2	coding screen (ORF, blastp, PAS window)	1.4
+HG01784_hap2	total per assembly	189.0
+HG01786_hap1	copies + extract sequences	149.4
+HG01786_hap1	coding screen (ORF, blastp, PAS window)	5.3
+HG01786_hap1	total per assembly	154.7
+HG01786_hap2	copies + extract sequences	186.3
+HG01786_hap2	coding screen (ORF, blastp, PAS window)	1.7
+HG01786_hap2	total per assembly	188.0
+HG01884_mat	copies + extract sequences	188.7
+HG01884_mat	coding screen (ORF, blastp, PAS window)	1.2
+HG01884_mat	total per assembly	190.0
+HG01884_pat	copies + extract sequences	188.4
+HG01884_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG01884_pat	total per assembly	189.5
+HG01891_mat	copies + extract sequences	41.0
+HG01891_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG01891_mat	total per assembly	42.1
+HG01891_pat	copies + extract sequences	182.2
+HG01891_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG01891_pat	total per assembly	183.3
+HG01928_mat	copies + extract sequences	190.3
+HG01928_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG01928_mat	total per assembly	191.3
+HG01928_pat	copies + extract sequences	183.8
+HG01928_pat	coding screen (ORF, blastp, PAS window)	1.9
+HG01928_pat	total per assembly	185.7
+HG01934_mat	copies + extract sequences	172.7
+HG01934_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG01934_mat	total per assembly	173.7
+HG01934_pat	copies + extract sequences	164.2
+HG01934_pat	coding screen (ORF, blastp, PAS window)	1.6
+HG01934_pat	total per assembly	165.9
+HG01940_mat	copies + extract sequences	210.7
+HG01940_mat	coding screen (ORF, blastp, PAS window)	1.3
+HG01940_mat	total per assembly	212.0
+HG01940_pat	copies + extract sequences	236.9
+HG01940_pat	coding screen (ORF, blastp, PAS window)	4.1
+HG01940_pat	total per assembly	241.0
+HG01943_mat	copies + extract sequences	43.9
+HG01943_mat	coding screen (ORF, blastp, PAS window)	1.4
+HG01943_mat	total per assembly	45.3
+HG01943_pat	copies + extract sequences	227.7
+HG01943_pat	coding screen (ORF, blastp, PAS window)	1.3
+HG01943_pat	total per assembly	229.0
+HG01952_mat	copies + extract sequences	187.8
+HG01952_mat	coding screen (ORF, blastp, PAS window)	1.3
+HG01952_mat	total per assembly	189.0
+HG01952_pat	copies + extract sequences	175.0
+HG01952_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG01952_pat	total per assembly	176.1
+HG01960_mat	copies + extract sequences	44.8
+HG01960_mat	coding screen (ORF, blastp, PAS window)	1.5
+HG01960_mat	total per assembly	46.3
+HG01960_pat	copies + extract sequences	239.9
+HG01960_pat	coding screen (ORF, blastp, PAS window)	3.9
+HG01960_pat	total per assembly	243.8
+HG01969_mat	copies + extract sequences	238.8
+HG01969_mat	coding screen (ORF, blastp, PAS window)	3.0
+HG01969_mat	total per assembly	241.8
+HG01969_pat	copies + extract sequences	54.1
+HG01969_pat	coding screen (ORF, blastp, PAS window)	2.2
+HG01969_pat	total per assembly	56.4
+HG01975_mat	copies + extract sequences	54.9
+HG01975_mat	coding screen (ORF, blastp, PAS window)	1.3
+HG01975_mat	total per assembly	56.2
+HG01975_pat	copies + extract sequences	53.9
+HG01975_pat	coding screen (ORF, blastp, PAS window)	2.2
+HG01975_pat	total per assembly	56.1
+HG01978_mat	copies + extract sequences	54.8
+HG01978_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG01978_mat	total per assembly	55.9
+HG01978_pat	copies + extract sequences	53.4
+HG01978_pat	coding screen (ORF, blastp, PAS window)	3.5
+HG01978_pat	total per assembly	56.9
+HG01981_mat	copies + extract sequences	232.5
+HG01981_mat	coding screen (ORF, blastp, PAS window)	4.4
+HG01981_mat	total per assembly	236.9
+HG01981_pat	copies + extract sequences	239.4
+HG01981_pat	coding screen (ORF, blastp, PAS window)	4.1
+HG01981_pat	total per assembly	243.5
+HG01993_mat	copies + extract sequences	52.9
+HG01993_mat	coding screen (ORF, blastp, PAS window)	3.3
+HG01993_mat	total per assembly	56.3
+HG01993_pat	copies + extract sequences	55.5
+HG01993_pat	coding screen (ORF, blastp, PAS window)	1.4
+HG01993_pat	total per assembly	56.9
+HG02004_mat	copies + extract sequences	240.7
+HG02004_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG02004_mat	total per assembly	241.9
+HG02004_pat	copies + extract sequences	53.2
+HG02004_pat	coding screen (ORF, blastp, PAS window)	2.1
+HG02004_pat	total per assembly	55.3
+HG02015_mat	copies + extract sequences	243.5
+HG02015_mat	coding screen (ORF, blastp, PAS window)	4.0
+HG02015_mat	total per assembly	247.5
+HG02015_pat	copies + extract sequences	52.0
+HG02015_pat	coding screen (ORF, blastp, PAS window)	3.9
+HG02015_pat	total per assembly	55.9
+HG02027_mat	copies + extract sequences	50.8
+HG02027_mat	coding screen (ORF, blastp, PAS window)	2.6
+HG02027_mat	total per assembly	53.4
+HG02027_pat	copies + extract sequences	49.1
+HG02027_pat	coding screen (ORF, blastp, PAS window)	2.3
+HG02027_pat	total per assembly	51.4
+HG02040_hap1	copies + extract sequences	198.8
+HG02040_hap1	coding screen (ORF, blastp, PAS window)	5.4
+HG02040_hap1	total per assembly	204.2
+HG02040_hap2	copies + extract sequences	50.2
+HG02040_hap2	coding screen (ORF, blastp, PAS window)	4.5
+HG02040_hap2	total per assembly	54.7
+HG02055_mat	copies + extract sequences	51.8
+HG02055_mat	coding screen (ORF, blastp, PAS window)	3.9
+HG02055_mat	total per assembly	55.7
+HG02055_pat	copies + extract sequences	52.6
+HG02055_pat	coding screen (ORF, blastp, PAS window)	2.9
+HG02055_pat	total per assembly	55.5
+HG02056_mat	copies + extract sequences	50.7
+HG02056_mat	coding screen (ORF, blastp, PAS window)	2.0
+HG02056_mat	total per assembly	52.7
+HG02071_mat	copies + extract sequences	237.5
+HG02071_mat	coding screen (ORF, blastp, PAS window)	3.7
+HG02071_mat	total per assembly	241.2
+HG02071_pat	copies + extract sequences	231.6
+HG02071_pat	coding screen (ORF, blastp, PAS window)	1.6
+HG02071_pat	total per assembly	233.2
+HG02074_mat	copies + extract sequences	52.5
+HG02074_mat	coding screen (ORF, blastp, PAS window)	3.8
+HG02074_mat	total per assembly	56.3
+HG02074_pat	copies + extract sequences	233.7
+HG02074_pat	coding screen (ORF, blastp, PAS window)	3.1
+HG02074_pat	total per assembly	236.8
+HG02080_mat	copies + extract sequences	168.9
+HG02080_mat	coding screen (ORF, blastp, PAS window)	1.9
+HG02080_mat	total per assembly	170.8
+HG02080_pat	copies + extract sequences	243.2
+HG02080_pat	coding screen (ORF, blastp, PAS window)	1.2
+HG02080_pat	total per assembly	244.4
+HG02083_mat	copies + extract sequences	244.4
+HG02083_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG02083_mat	total per assembly	245.4
+HG02083_pat	copies + extract sequences	236.8
+HG02083_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG02083_pat	total per assembly	237.8
+HG02109_mat	copies + extract sequences	245.9
+HG02109_mat	coding screen (ORF, blastp, PAS window)	2.2
+HG02109_mat	total per assembly	248.0
+HG02109_pat	copies + extract sequences	246.7
+HG02109_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG02109_pat	total per assembly	247.7
+HG02129_mat	copies + extract sequences	246.5
+HG02129_mat	coding screen (ORF, blastp, PAS window)	1.9
+HG02129_mat	total per assembly	248.4
+HG02129_pat	copies + extract sequences	232.6
+HG02129_pat	coding screen (ORF, blastp, PAS window)	2.1
+HG02129_pat	total per assembly	234.7
+HG02132_mat	copies + extract sequences	191.2
+HG02132_mat	coding screen (ORF, blastp, PAS window)	3.1
+HG02132_mat	total per assembly	194.4
+HG02132_pat	copies + extract sequences	208.0
+HG02132_pat	coding screen (ORF, blastp, PAS window)	2.0
+HG02132_pat	total per assembly	210.0
+HG02135_mat	copies + extract sequences	248.2
+HG02135_mat	coding screen (ORF, blastp, PAS window)	1.6
+HG02135_mat	total per assembly	249.8
+HG02135_pat	copies + extract sequences	245.5
+HG02135_pat	coding screen (ORF, blastp, PAS window)	1.7
+HG02135_pat	total per assembly	247.2
+HG02145_mat	copies + extract sequences	256.9
+HG02145_mat	coding screen (ORF, blastp, PAS window)	3.2
+HG02145_mat	total per assembly	260.1
+HG02145_pat	copies + extract sequences	242.8
+HG02145_pat	coding screen (ORF, blastp, PAS window)	5.0
+HG02145_pat	total per assembly	247.8
+HG02148_mat	copies + extract sequences	180.1
+HG02148_mat	coding screen (ORF, blastp, PAS window)	1.2
+HG02148_mat	total per assembly	181.3
+HG02148_pat	copies + extract sequences	253.2
+HG02148_pat	coding screen (ORF, blastp, PAS window)	5.5
+HG02148_pat	total per assembly	258.7
+HG02155_hap1	copies + extract sequences	256.4
+HG02155_hap1	coding screen (ORF, blastp, PAS window)	3.4
+HG02155_hap1	total per assembly	259.8
+HG02155_hap2	copies + extract sequences	206.4
+HG02155_hap2	coding screen (ORF, blastp, PAS window)	2.7
+HG02155_hap2	total per assembly	209.1
+HG02165_hap1	copies + extract sequences	194.4
+HG02165_hap1	coding screen (ORF, blastp, PAS window)	1.6
+HG02165_hap1	total per assembly	196.0
+HG02165_hap2	copies + extract sequences	229.7
+HG02165_hap2	coding screen (ORF, blastp, PAS window)	1.5
+HG02165_hap2	total per assembly	231.2
+HG02178_hap1	copies + extract sequences	196.4
+HG02178_hap1	coding screen (ORF, blastp, PAS window)	0.9
+HG02178_hap1	total per assembly	197.3
+HG02178_hap2	copies + extract sequences	193.0
+HG02178_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG02178_hap2	total per assembly	194.0
+HG02257_mat	copies + extract sequences	192.0
+HG02257_mat	coding screen (ORF, blastp, PAS window)	1.2
+HG02257_mat	total per assembly	193.2
+HG02257_pat	copies + extract sequences	17.8
+HG02257_pat	coding screen (ORF, blastp, PAS window)	2.7
+HG02257_pat	total per assembly	20.5
+HG02258_mat	copies + extract sequences	190.3
+HG02258_mat	coding screen (ORF, blastp, PAS window)	1.2
+HG02258_mat	total per assembly	191.5
+HG02258_pat	copies + extract sequences	187.3
+HG02258_pat	coding screen (ORF, blastp, PAS window)	1.7
+HG02258_pat	total per assembly	188.9
+HG02273_hap1	copies + extract sequences	192.4
+HG02273_hap1	coding screen (ORF, blastp, PAS window)	1.1
+HG02273_hap1	total per assembly	193.5
+HG02273_hap2	copies + extract sequences	193.3
+HG02273_hap2	coding screen (ORF, blastp, PAS window)	1.2
+HG02273_hap2	total per assembly	194.5
+HG02280_mat	copies + extract sequences	231.6
+HG02280_mat	coding screen (ORF, blastp, PAS window)	1.3
+HG02280_mat	total per assembly	232.9
+HG02280_pat	copies + extract sequences	241.7
+HG02280_pat	coding screen (ORF, blastp, PAS window)	3.9
+HG02280_pat	total per assembly	245.6
+HG02293_mat	copies + extract sequences	194.9
+HG02293_mat	coding screen (ORF, blastp, PAS window)	2.4
+HG02293_mat	total per assembly	197.3
+HG02293_pat	copies + extract sequences	191.1
+HG02293_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG02293_pat	total per assembly	192.1
+HG02300_mat	copies + extract sequences	249.5
+HG02300_mat	coding screen (ORF, blastp, PAS window)	5.0
+HG02300_mat	total per assembly	254.5
+HG02300_pat	copies + extract sequences	189.4
+HG02300_pat	coding screen (ORF, blastp, PAS window)	3.8
+HG02300_pat	total per assembly	193.1
+HG02391_hap1	copies + extract sequences	247.0
+HG02391_hap1	coding screen (ORF, blastp, PAS window)	1.5
+HG02391_hap1	total per assembly	248.5
+HG02391_hap2	copies + extract sequences	226.0
+HG02391_hap2	coding screen (ORF, blastp, PAS window)	3.2
+HG02391_hap2	total per assembly	229.2
+HG02392_hap1	copies + extract sequences	241.7
+HG02392_hap1	coding screen (ORF, blastp, PAS window)	1.5
+HG02392_hap1	total per assembly	243.2
+HG02392_hap2	copies + extract sequences	245.4
+HG02392_hap2	coding screen (ORF, blastp, PAS window)	3.7
+HG02392_hap2	total per assembly	249.1
+HG02451_mat	copies + extract sequences	255.3
+HG02451_mat	coding screen (ORF, blastp, PAS window)	2.0
+HG02451_mat	total per assembly	257.3
+HG02451_pat	copies + extract sequences	255.2
+HG02451_pat	coding screen (ORF, blastp, PAS window)	1.2
+HG02451_pat	total per assembly	256.4
+HG02486_mat	copies + extract sequences	208.9
+HG02486_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG02486_mat	total per assembly	209.9
+HG02486_pat	copies + extract sequences	242.1
+HG02486_pat	coding screen (ORF, blastp, PAS window)	2.4
+HG02486_pat	total per assembly	244.6
+HG02514_mat	copies + extract sequences	251.6
+HG02514_mat	coding screen (ORF, blastp, PAS window)	1.6
+HG02514_mat	total per assembly	253.1
+HG02514_pat	copies + extract sequences	190.6
+HG02514_pat	coding screen (ORF, blastp, PAS window)	3.1
+HG02514_pat	total per assembly	193.7
+HG02523_mat	copies + extract sequences	253.5
+HG02523_mat	coding screen (ORF, blastp, PAS window)	4.0
+HG02523_mat	total per assembly	257.5
+HG02523_pat	copies + extract sequences	254.2
+HG02523_pat	coding screen (ORF, blastp, PAS window)	2.8
+HG02523_pat	total per assembly	257.0
+HG02559_mat	copies + extract sequences	253.0
+HG02559_mat	coding screen (ORF, blastp, PAS window)	2.4
+HG02559_mat	total per assembly	255.4
+HG02559_pat	copies + extract sequences	249.6
+HG02559_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG02559_pat	total per assembly	250.7
+HG02572_mat	copies + extract sequences	248.3
+HG02572_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG02572_mat	total per assembly	249.3
+HG02572_pat	copies + extract sequences	242.0
+HG02572_pat	coding screen (ORF, blastp, PAS window)	2.1
+HG02572_pat	total per assembly	244.1
+HG02583_hap1	copies + extract sequences	247.1
+HG02583_hap1	coding screen (ORF, blastp, PAS window)	2.3
+HG02583_hap1	total per assembly	249.3
+HG02583_hap2	copies + extract sequences	248.4
+HG02583_hap2	coding screen (ORF, blastp, PAS window)	0.9
+HG02583_hap2	total per assembly	249.3
+HG02602_mat	copies + extract sequences	248.6
+HG02602_mat	coding screen (ORF, blastp, PAS window)	1.8
+HG02602_mat	total per assembly	250.4
+HG02602_pat	copies + extract sequences	207.3
+HG02602_pat	coding screen (ORF, blastp, PAS window)	3.2
+HG02602_pat	total per assembly	210.5
+HG02615_mat	copies + extract sequences	246.0
+HG02615_mat	coding screen (ORF, blastp, PAS window)	3.0
+HG02615_mat	total per assembly	249.0
+HG02615_pat	copies + extract sequences	242.4
+HG02615_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG02615_pat	total per assembly	243.5
+HG02622_mat	copies + extract sequences	154.2
+HG02622_mat	coding screen (ORF, blastp, PAS window)	1.3
+HG02622_mat	total per assembly	155.5
+HG02622_pat	copies + extract sequences	145.8
+HG02622_pat	coding screen (ORF, blastp, PAS window)	1.9
+HG02622_pat	total per assembly	147.7
+HG02630_mat	copies + extract sequences	203.4
+HG02630_mat	coding screen (ORF, blastp, PAS window)	1.8
+HG02630_mat	total per assembly	205.2
+HG02630_pat	copies + extract sequences	232.7
+HG02630_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG02630_pat	total per assembly	233.8
+HG02647_mat	copies + extract sequences	169.3
+HG02647_mat	coding screen (ORF, blastp, PAS window)	4.0
+HG02647_mat	total per assembly	173.3
+HG02647_pat	copies + extract sequences	188.8
+HG02647_pat	coding screen (ORF, blastp, PAS window)	2.9
+HG02647_pat	total per assembly	191.8
+HG02668_mat	copies + extract sequences	146.6
+HG02668_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG02668_mat	total per assembly	147.5
+HG02668_pat	copies + extract sequences	146.3
+HG02668_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG02668_pat	total per assembly	147.3
+HG02698_mat	copies + extract sequences	143.2
+HG02698_mat	coding screen (ORF, blastp, PAS window)	2.8
+HG02698_mat	total per assembly	146.0
+HG02698_pat	copies + extract sequences	144.2
+HG02698_pat	coding screen (ORF, blastp, PAS window)	2.7
+HG02698_pat	total per assembly	147.0
+HG02717_mat	copies + extract sequences	220.7
+HG02717_mat	coding screen (ORF, blastp, PAS window)	2.7
+HG02717_mat	total per assembly	223.4
+HG02717_pat	copies + extract sequences	140.2
+HG02717_pat	coding screen (ORF, blastp, PAS window)	3.7
+HG02717_pat	total per assembly	143.9
+HG02723_mat	copies + extract sequences	215.5
+HG02723_mat	coding screen (ORF, blastp, PAS window)	1.6
+HG02723_mat	total per assembly	217.1
+HG02723_pat	copies + extract sequences	144.7
+HG02723_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG02723_pat	total per assembly	145.8
+HG02735_mat	copies + extract sequences	135.2
+HG02735_mat	coding screen (ORF, blastp, PAS window)	4.0
+HG02735_mat	total per assembly	139.2
+HG02735_pat	copies + extract sequences	141.7
+HG02735_pat	coding screen (ORF, blastp, PAS window)	1.3
+HG02735_pat	total per assembly	143.0
+HG02738_mat	copies + extract sequences	139.7
+HG02738_mat	coding screen (ORF, blastp, PAS window)	4.8
+HG02738_mat	total per assembly	144.6
+HG02738_pat	copies + extract sequences	187.9
+HG02738_pat	coding screen (ORF, blastp, PAS window)	2.1
+HG02738_pat	total per assembly	190.0
+HG02809_mat	copies + extract sequences	183.3
+HG02809_mat	coding screen (ORF, blastp, PAS window)	1.2
+HG02809_mat	total per assembly	184.5
+HG02809_pat	copies + extract sequences	179.8
+HG02809_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG02809_pat	total per assembly	180.7
+HG02818_mat	copies + extract sequences	157.1
+HG02818_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG02818_mat	total per assembly	158.1
+HG02818_pat	copies + extract sequences	158.4
+HG02818_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG02818_pat	total per assembly	159.2
+HG02841_mat	copies + extract sequences	148.1
+HG02841_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG02841_mat	total per assembly	149.2
+HG02841_pat	copies + extract sequences	148.0
+HG02841_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG02841_pat	total per assembly	149.0
+HG02886_mat	copies + extract sequences	138.4
+HG02886_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG02886_mat	total per assembly	139.2
+HG02886_pat	copies + extract sequences	131.6
+HG02886_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG02886_pat	total per assembly	132.5
+HG02922_hap1	copies + extract sequences	137.7
+HG02922_hap1	coding screen (ORF, blastp, PAS window)	1.0
+HG02922_hap1	total per assembly	138.7
+HG02922_hap2	copies + extract sequences	116.0
+HG02922_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG02922_hap2	total per assembly	117.0
+HG02965_hap1	copies + extract sequences	124.1
+HG02965_hap1	coding screen (ORF, blastp, PAS window)	0.7
+HG02965_hap1	total per assembly	124.7
+HG02965_hap2	copies + extract sequences	122.5
+HG02965_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG02965_hap2	total per assembly	123.5
+HG02976_hap1	copies + extract sequences	118.6
+HG02976_hap1	coding screen (ORF, blastp, PAS window)	0.8
+HG02976_hap1	total per assembly	119.3
+HG02976_hap2	copies + extract sequences	122.4
+HG02976_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG02976_hap2	total per assembly	123.3
+HG02984_mat	copies + extract sequences	118.7
+HG02984_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG02984_mat	total per assembly	119.7
+HG02984_pat	copies + extract sequences	115.9
+HG02984_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG02984_pat	total per assembly	116.7
+HG03017_mat	copies + extract sequences	105.9
+HG03017_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG03017_mat	total per assembly	107.0
+HG03017_pat	copies + extract sequences	116.6
+HG03017_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG03017_pat	total per assembly	117.4
+HG03041_mat	copies + extract sequences	113.8
+HG03041_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG03041_mat	total per assembly	114.7
+HG03041_pat	copies + extract sequences	108.8
+HG03041_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG03041_pat	total per assembly	109.7
+HG03050_mat	copies + extract sequences	109.3
+HG03050_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG03050_mat	total per assembly	110.0
+HG03050_pat	copies + extract sequences	103.2
+HG03050_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG03050_pat	total per assembly	104.0
+HG03098_mat	copies + extract sequences	104.1
+HG03098_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG03098_mat	total per assembly	104.9
+HG03098_pat	copies + extract sequences	94.5
+HG03098_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG03098_pat	total per assembly	95.4
+HG03130_hap1	copies + extract sequences	35.8
+HG03130_hap1	coding screen (ORF, blastp, PAS window)	1.4
+HG03130_hap1	total per assembly	37.2
+HG03130_hap2	copies + extract sequences	28.0
+HG03130_hap2	coding screen (ORF, blastp, PAS window)	1.1
+HG03130_hap2	total per assembly	29.0
+HG03139_hap1	copies + extract sequences	18.6
+HG03139_hap1	coding screen (ORF, blastp, PAS window)	1.4
+HG03139_hap1	total per assembly	20.0
+HG03139_hap2	copies + extract sequences	18.9
+HG03139_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG03139_hap2	total per assembly	19.9
+HG03195_hap1	copies + extract sequences	19.1
+HG03195_hap1	coding screen (ORF, blastp, PAS window)	1.8
+HG03195_hap1	total per assembly	21.0
+HG03195_hap2	copies + extract sequences	19.4
+HG03195_hap2	coding screen (ORF, blastp, PAS window)	2.3
+HG03195_hap2	total per assembly	21.6
+HG03209_hap1	copies + extract sequences	19.1
+HG03209_hap1	coding screen (ORF, blastp, PAS window)	1.4
+HG03209_hap1	total per assembly	20.5
+HG03209_hap2	copies + extract sequences	18.5
+HG03209_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG03209_hap2	total per assembly	19.6
+HG03225_hap1	copies + extract sequences	17.4
+HG03225_hap1	coding screen (ORF, blastp, PAS window)	0.9
+HG03225_hap1	total per assembly	18.3
+HG03225_hap2	copies + extract sequences	19.8
+HG03225_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG03225_hap2	total per assembly	20.8
+HG03239_mat	copies + extract sequences	20.6
+HG03239_mat	coding screen (ORF, blastp, PAS window)	1.2
+HG03239_mat	total per assembly	21.8
+HG03239_pat	copies + extract sequences	21.0
+HG03239_pat	coding screen (ORF, blastp, PAS window)	1.2
+HG03239_pat	total per assembly	22.2
+HG03270_hap1	copies + extract sequences	20.5
+HG03270_hap1	coding screen (ORF, blastp, PAS window)	0.9
+HG03270_hap1	total per assembly	21.4
+HG03270_hap2	copies + extract sequences	23.1
+HG03270_hap2	coding screen (ORF, blastp, PAS window)	2.4
+HG03270_hap2	total per assembly	25.5
+HG03369_hap1	copies + extract sequences	20.6
+HG03369_hap1	coding screen (ORF, blastp, PAS window)	1.1
+HG03369_hap1	total per assembly	21.7
+HG03369_hap2	copies + extract sequences	19.3
+HG03369_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG03369_hap2	total per assembly	20.1
+HG03453_mat	copies + extract sequences	17.8
+HG03453_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG03453_mat	total per assembly	18.9
+HG03453_pat	copies + extract sequences	19.0
+HG03453_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG03453_pat	total per assembly	19.9
+HG03470_hap1	copies + extract sequences	18.6
+HG03470_hap1	coding screen (ORF, blastp, PAS window)	1.3
+HG03470_hap1	total per assembly	19.9
+HG03470_hap2	copies + extract sequences	19.5
+HG03470_hap2	coding screen (ORF, blastp, PAS window)	1.7
+HG03470_hap2	total per assembly	21.3
+HG03471_hap1	copies + extract sequences	16.7
+HG03471_hap1	coding screen (ORF, blastp, PAS window)	1.2
+HG03471_hap1	total per assembly	17.9
+HG03471_hap2	copies + extract sequences	19.3
+HG03471_hap2	coding screen (ORF, blastp, PAS window)	0.9
+HG03471_hap2	total per assembly	20.2
+HG03486_mat	copies + extract sequences	17.3
+HG03486_mat	coding screen (ORF, blastp, PAS window)	1.2
+HG03486_mat	total per assembly	18.6
+HG03486_pat	copies + extract sequences	19.2
+HG03486_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG03486_pat	total per assembly	20.1
+HG03516_mat	copies + extract sequences	19.6
+HG03516_mat	coding screen (ORF, blastp, PAS window)	2.2
+HG03516_mat	total per assembly	21.8
+HG03516_pat	copies + extract sequences	18.9
+HG03516_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG03516_pat	total per assembly	19.9
+HG03521_hap1	copies + extract sequences	19.4
+HG03521_hap1	coding screen (ORF, blastp, PAS window)	1.7
+HG03521_hap1	total per assembly	21.0
+HG03521_hap2	copies + extract sequences	19.8
+HG03521_hap2	coding screen (ORF, blastp, PAS window)	0.9
+HG03521_hap2	total per assembly	20.7
+HG03540_mat	copies + extract sequences	19.7
+HG03540_mat	coding screen (ORF, blastp, PAS window)	1.1
+HG03540_mat	total per assembly	20.8
+HG03540_pat	copies + extract sequences	18.1
+HG03540_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG03540_pat	total per assembly	19.2
+HG03579_mat	copies + extract sequences	18.4
+HG03579_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG03579_mat	total per assembly	19.4
+HG03579_pat	copies + extract sequences	17.8
+HG03579_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG03579_pat	total per assembly	18.5
+HG03583_hap1	copies + extract sequences	18.3
+HG03583_hap1	coding screen (ORF, blastp, PAS window)	1.0
+HG03583_hap1	total per assembly	19.3
+HG03583_hap2	copies + extract sequences	18.9
+HG03583_hap2	coding screen (ORF, blastp, PAS window)	0.9
+HG03583_hap2	total per assembly	19.7
+HG03654_mat	copies + extract sequences	19.4
+HG03654_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG03654_mat	total per assembly	20.2
+HG03654_pat	copies + extract sequences	18.8
+HG03654_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG03654_pat	total per assembly	19.8
+HG03669_mat	copies + extract sequences	20.2
+HG03669_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG03669_mat	total per assembly	21.0
+HG03669_pat	copies + extract sequences	18.3
+HG03669_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG03669_pat	total per assembly	19.1
+HG03688_mat	copies + extract sequences	18.7
+HG03688_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG03688_mat	total per assembly	19.7
+HG03688_pat	copies + extract sequences	18.6
+HG03688_pat	coding screen (ORF, blastp, PAS window)	1.2
+HG03688_pat	total per assembly	19.8
+HG03704_mat	copies + extract sequences	19.5
+HG03704_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG03704_mat	total per assembly	20.4
+HG03704_pat	copies + extract sequences	17.9
+HG03704_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG03704_pat	total per assembly	18.6
+HG03710_mat	copies + extract sequences	18.9
+HG03710_mat	coding screen (ORF, blastp, PAS window)	1.2
+HG03710_mat	total per assembly	20.1
+HG03710_pat	copies + extract sequences	18.0
+HG03710_pat	coding screen (ORF, blastp, PAS window)	1.0
+HG03710_pat	total per assembly	19.0
+HG03742_hap1	copies + extract sequences	19.5
+HG03742_hap1	coding screen (ORF, blastp, PAS window)	0.9
+HG03742_hap1	total per assembly	20.4
+HG03742_hap2	copies + extract sequences	20.4
+HG03742_hap2	coding screen (ORF, blastp, PAS window)	1.0
+HG03742_hap2	total per assembly	21.4
+HG03784_hap1	copies + extract sequences	20.1
+HG03784_hap1	coding screen (ORF, blastp, PAS window)	1.0
+HG03784_hap1	total per assembly	21.1
+HG03784_hap2	copies + extract sequences	19.8
+HG03784_hap2	coding screen (ORF, blastp, PAS window)	0.8
+HG03784_hap2	total per assembly	20.6
+HG03804_mat	copies + extract sequences	19.4
+HG03804_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG03804_mat	total per assembly	20.3
+HG03804_pat	copies + extract sequences	20.2
+HG03804_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG03804_pat	total per assembly	20.9
+HG03816_mat	copies + extract sequences	19.0
+HG03816_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG03816_mat	total per assembly	19.6
+HG03816_pat	copies + extract sequences	19.5
+HG03816_pat	coding screen (ORF, blastp, PAS window)	1.1
+HG03816_pat	total per assembly	20.5
+HG03831_mat	copies + extract sequences	21.2
+HG03831_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG03831_mat	total per assembly	22.2
+HG03831_pat	copies + extract sequences	19.9
+HG03831_pat	coding screen (ORF, blastp, PAS window)	0.9
+HG03831_pat	total per assembly	20.8
+HG03834_mat	copies + extract sequences	20.9
+HG03834_mat	coding screen (ORF, blastp, PAS window)	1.0
+HG03834_mat	total per assembly	21.9
+HG03834_pat	copies + extract sequences	19.9
+HG03834_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG03834_pat	total per assembly	20.6
+HG03874_hap1	copies + extract sequences	20.7
+HG03874_hap1	coding screen (ORF, blastp, PAS window)	0.7
+HG03874_hap1	total per assembly	21.3
+HG03874_hap2	copies + extract sequences	21.5
+HG03874_hap2	coding screen (ORF, blastp, PAS window)	0.6
+HG03874_hap2	total per assembly	22.1
+HG03927_mat	copies + extract sequences	21.0
+HG03927_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG03927_mat	total per assembly	21.8
+HG03927_pat	copies + extract sequences	20.4
+HG03927_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG03927_pat	total per assembly	21.1
+HG03942_mat	copies + extract sequences	20.3
+HG03942_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG03942_mat	total per assembly	21.1
+HG03942_pat	copies + extract sequences	20.2
+HG03942_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG03942_pat	total per assembly	21.0
+HG04115_mat	copies + extract sequences	20.9
+HG04115_mat	coding screen (ORF, blastp, PAS window)	0.9
+HG04115_mat	total per assembly	21.8
+HG04115_pat	copies + extract sequences	19.6
+HG04115_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG04115_pat	total per assembly	20.3
+HG04157_mat	copies + extract sequences	20.2
+HG04157_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG04157_mat	total per assembly	21.0
+HG04157_pat	copies + extract sequences	19.8
+HG04157_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG04157_pat	total per assembly	20.7
+HG04160_mat	copies + extract sequences	21.0
+HG04160_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG04160_mat	total per assembly	21.8
+HG04160_pat	copies + extract sequences	20.6
+HG04160_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG04160_pat	total per assembly	21.4
+HG04184_mat	copies + extract sequences	20.5
+HG04184_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG04184_mat	total per assembly	21.3
+HG04184_pat	copies + extract sequences	20.7
+HG04184_pat	coding screen (ORF, blastp, PAS window)	0.6
+HG04184_pat	total per assembly	21.2
+HG04187_mat	copies + extract sequences	20.8
+HG04187_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG04187_mat	total per assembly	21.5
+HG04187_pat	copies + extract sequences	20.6
+HG04187_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG04187_pat	total per assembly	21.3
+HG04199_mat	copies + extract sequences	21.9
+HG04199_mat	coding screen (ORF, blastp, PAS window)	0.6
+HG04199_mat	total per assembly	22.5
+HG04199_pat	copies + extract sequences	20.7
+HG04199_pat	coding screen (ORF, blastp, PAS window)	0.8
+HG04199_pat	total per assembly	21.5
+HG04204_mat	copies + extract sequences	21.7
+HG04204_mat	coding screen (ORF, blastp, PAS window)	0.8
+HG04204_mat	total per assembly	22.5
+HG04204_pat	copies + extract sequences	21.0
+HG04204_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG04204_pat	total per assembly	21.6
+HG04228_mat	copies + extract sequences	21.2
+HG04228_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG04228_mat	total per assembly	21.9
+HG04228_pat	copies + extract sequences	19.8
+HG04228_pat	coding screen (ORF, blastp, PAS window)	0.6
+HG04228_pat	total per assembly	20.4
+HG06807_mat	copies + extract sequences	20.9
+HG06807_mat	coding screen (ORF, blastp, PAS window)	0.7
+HG06807_mat	total per assembly	21.6
+HG06807_pat	copies + extract sequences	21.3
+HG06807_pat	coding screen (ORF, blastp, PAS window)	0.7
+HG06807_pat	total per assembly	22.0
+NA18505_hap1	copies + extract sequences	21.6
+NA18505_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18505_hap1	total per assembly	22.4
+NA18505_hap2	copies + extract sequences	21.3
+NA18505_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18505_hap2	total per assembly	22.0
+NA18508_hap1	copies + extract sequences	21.2
+NA18508_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA18508_hap1	total per assembly	21.8
+NA18508_hap2	copies + extract sequences	21.7
+NA18508_hap2	coding screen (ORF, blastp, PAS window)	0.8
+NA18508_hap2	total per assembly	22.5
+NA18522_hap1	copies + extract sequences	20.9
+NA18522_hap1	coding screen (ORF, blastp, PAS window)	1.0
+NA18522_hap1	total per assembly	21.9
+NA18522_hap2	copies + extract sequences	21.7
+NA18522_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18522_hap2	total per assembly	22.4
+NA18565_hap1	copies + extract sequences	21.0
+NA18565_hap1	coding screen (ORF, blastp, PAS window)	0.9
+NA18565_hap1	total per assembly	21.9
+NA18565_hap2	copies + extract sequences	21.0
+NA18565_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18565_hap2	total per assembly	21.6
+NA18570_hap1	copies + extract sequences	20.7
+NA18570_hap1	coding screen (ORF, blastp, PAS window)	0.5
+NA18570_hap1	total per assembly	21.2
+NA18570_hap2	copies + extract sequences	21.4
+NA18570_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18570_hap2	total per assembly	22.1
+NA18608_hap1	copies + extract sequences	20.3
+NA18608_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18608_hap1	total per assembly	21.2
+NA18608_hap2	copies + extract sequences	21.0
+NA18608_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA18608_hap2	total per assembly	21.5
+NA18620_hap1	copies + extract sequences	19.8
+NA18620_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA18620_hap1	total per assembly	20.5
+NA18620_hap2	copies + extract sequences	20.7
+NA18620_hap2	coding screen (ORF, blastp, PAS window)	0.8
+NA18620_hap2	total per assembly	21.5
+NA18747_hap1	copies + extract sequences	20.6
+NA18747_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18747_hap1	total per assembly	21.4
+NA18747_hap2	copies + extract sequences	20.9
+NA18747_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA18747_hap2	total per assembly	21.5
+NA18879_hap1	copies + extract sequences	21.1
+NA18879_hap1	coding screen (ORF, blastp, PAS window)	1.1
+NA18879_hap1	total per assembly	22.2
+NA18879_hap2	copies + extract sequences	21.3
+NA18879_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18879_hap2	total per assembly	22.0
+NA18906_mat	copies + extract sequences	20.4
+NA18906_mat	coding screen (ORF, blastp, PAS window)	0.9
+NA18906_mat	total per assembly	21.3
+NA18906_pat	copies + extract sequences	20.2
+NA18906_pat	coding screen (ORF, blastp, PAS window)	0.6
+NA18906_pat	total per assembly	20.9
+NA18940_hap1	copies + extract sequences	20.7
+NA18940_hap1	coding screen (ORF, blastp, PAS window)	0.5
+NA18940_hap1	total per assembly	21.2
+NA18940_hap2	copies + extract sequences	21.1
+NA18940_hap2	coding screen (ORF, blastp, PAS window)	0.4
+NA18940_hap2	total per assembly	21.5
+NA18943_hap1	copies + extract sequences	21.0
+NA18943_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA18943_hap1	total per assembly	21.5
+NA18943_hap2	copies + extract sequences	21.2
+NA18943_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18943_hap2	total per assembly	21.9
+NA18944_hap1	copies + extract sequences	20.9
+NA18944_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18944_hap1	total per assembly	21.8
+NA18944_hap2	copies + extract sequences	21.6
+NA18944_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA18944_hap2	total per assembly	22.2
+NA18945_hap1	copies + extract sequences	21.6
+NA18945_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18945_hap1	total per assembly	22.4
+NA18945_hap2	copies + extract sequences	21.3
+NA18945_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA18945_hap2	total per assembly	21.9
+NA18948_hap1	copies + extract sequences	20.6
+NA18948_hap1	coding screen (ORF, blastp, PAS window)	0.5
+NA18948_hap1	total per assembly	21.1
+NA18948_hap2	copies + extract sequences	21.7
+NA18948_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18948_hap2	total per assembly	22.4
+NA18952_hap1	copies + extract sequences	20.2
+NA18952_hap1	coding screen (ORF, blastp, PAS window)	0.7
+NA18952_hap1	total per assembly	20.9
+NA18952_hap2	copies + extract sequences	20.6
+NA18952_hap2	coding screen (ORF, blastp, PAS window)	0.5
+NA18952_hap2	total per assembly	21.1
+NA18959_hap1	copies + extract sequences	20.3
+NA18959_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA18959_hap1	total per assembly	20.9
+NA18959_hap2	copies + extract sequences	21.7
+NA18959_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18959_hap2	total per assembly	22.4
+NA18960_hap1	copies + extract sequences	21.0
+NA18960_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18960_hap1	total per assembly	21.8
+NA18960_hap2	copies + extract sequences	20.9
+NA18960_hap2	coding screen (ORF, blastp, PAS window)	0.5
+NA18960_hap2	total per assembly	21.4
+NA18967_hap1	copies + extract sequences	21.2
+NA18967_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18967_hap1	total per assembly	21.9
+NA18967_hap2	copies + extract sequences	20.8
+NA18967_hap2	coding screen (ORF, blastp, PAS window)	0.5
+NA18967_hap2	total per assembly	21.3
+NA18970_hap1	copies + extract sequences	21.5
+NA18970_hap1	coding screen (ORF, blastp, PAS window)	0.7
+NA18970_hap1	total per assembly	22.2
+NA18970_hap2	copies + extract sequences	21.5
+NA18970_hap2	coding screen (ORF, blastp, PAS window)	0.9
+NA18970_hap2	total per assembly	22.4
+NA18971_hap1	copies + extract sequences	20.0
+NA18971_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18971_hap1	total per assembly	20.7
+NA18971_hap2	copies + extract sequences	20.1
+NA18971_hap2	coding screen (ORF, blastp, PAS window)	0.5
+NA18971_hap2	total per assembly	20.6
+NA18974_hap1	copies + extract sequences	20.4
+NA18974_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA18974_hap1	total per assembly	21.0
+NA18974_hap2	copies + extract sequences	20.4
+NA18974_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA18974_hap2	total per assembly	21.0
+NA18976_hap1	copies + extract sequences	20.1
+NA18976_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA18976_hap1	total per assembly	20.7
+NA18976_hap2	copies + extract sequences	20.8
+NA18976_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18976_hap2	total per assembly	21.5
+NA18982_hap1	copies + extract sequences	21.1
+NA18982_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA18982_hap1	total per assembly	21.9
+NA18982_hap2	copies + extract sequences	21.2
+NA18982_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA18982_hap2	total per assembly	21.9
+NA18983_hap1	copies + extract sequences	20.3
+NA18983_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA18983_hap1	total per assembly	20.9
+NA18983_hap2	copies + extract sequences	21.0
+NA18983_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA18983_hap2	total per assembly	21.8
+NA19036_hap1	copies + extract sequences	20.7
+NA19036_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA19036_hap1	total per assembly	21.5
+NA19036_hap2	copies + extract sequences	20.7
+NA19036_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA19036_hap2	total per assembly	21.4
+NA19043_hap1	copies + extract sequences	20.3
+NA19043_hap1	coding screen (ORF, blastp, PAS window)	0.9
+NA19043_hap1	total per assembly	21.2
+NA19043_hap2	copies + extract sequences	20.9
+NA19043_hap2	coding screen (ORF, blastp, PAS window)	0.9
+NA19043_hap2	total per assembly	21.8
+NA19087_hap1	copies + extract sequences	20.9
+NA19087_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA19087_hap1	total per assembly	21.5
+NA19087_hap2	copies + extract sequences	20.7
+NA19087_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA19087_hap2	total per assembly	21.4
+NA19159_hap1	copies + extract sequences	21.8
+NA19159_hap1	coding screen (ORF, blastp, PAS window)	0.9
+NA19159_hap1	total per assembly	22.7
+NA19159_hap2	copies + extract sequences	20.8
+NA19159_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA19159_hap2	total per assembly	21.4
+NA19185_hap1	copies + extract sequences	21.2
+NA19185_hap1	coding screen (ORF, blastp, PAS window)	0.9
+NA19185_hap1	total per assembly	22.2
+NA19185_hap2	copies + extract sequences	21.6
+NA19185_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA19185_hap2	total per assembly	22.3
+NA19240_mat	copies + extract sequences	20.7
+NA19240_mat	coding screen (ORF, blastp, PAS window)	0.6
+NA19240_mat	total per assembly	21.3
+NA19240_pat	copies + extract sequences	21.5
+NA19240_pat	coding screen (ORF, blastp, PAS window)	0.8
+NA19240_pat	total per assembly	22.3
+NA19338_hap1	copies + extract sequences	20.8
+NA19338_hap1	coding screen (ORF, blastp, PAS window)	0.9
+NA19338_hap1	total per assembly	21.7
+NA19338_hap2	copies + extract sequences	21.4
+NA19338_hap2	coding screen (ORF, blastp, PAS window)	0.8
+NA19338_hap2	total per assembly	22.2
+NA19391_hap1	copies + extract sequences	21.4
+NA19391_hap1	coding screen (ORF, blastp, PAS window)	0.9
+NA19391_hap1	total per assembly	22.2
+NA19391_hap2	copies + extract sequences	21.2
+NA19391_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA19391_hap2	total per assembly	21.9
+NA19443_hap1	copies + extract sequences	21.0
+NA19443_hap1	coding screen (ORF, blastp, PAS window)	1.0
+NA19443_hap1	total per assembly	22.0
+NA19443_hap2	copies + extract sequences	20.4
+NA19443_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA19443_hap2	total per assembly	21.0
+NA19468_hap1	copies + extract sequences	21.2
+NA19468_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA19468_hap1	total per assembly	22.0
+NA19468_hap2	copies + extract sequences	20.8
+NA19468_hap2	coding screen (ORF, blastp, PAS window)	0.9
+NA19468_hap2	total per assembly	21.8
+NA19682_hap1	copies + extract sequences	20.4
+NA19682_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA19682_hap1	total per assembly	21.2
+NA19682_hap2	copies + extract sequences	21.3
+NA19682_hap2	coding screen (ORF, blastp, PAS window)	0.8
+NA19682_hap2	total per assembly	22.1
+NA19700_hap1	copies + extract sequences	20.7
+NA19700_hap1	coding screen (ORF, blastp, PAS window)	0.9
+NA19700_hap1	total per assembly	21.6
+NA19700_hap2	copies + extract sequences	21.0
+NA19700_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA19700_hap2	total per assembly	21.6
+NA19776_hap1	copies + extract sequences	21.1
+NA19776_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA19776_hap1	total per assembly	21.8
+NA19776_hap2	copies + extract sequences	21.4
+NA19776_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA19776_hap2	total per assembly	22.1
+NA19835_hap1	copies + extract sequences	20.8
+NA19835_hap1	coding screen (ORF, blastp, PAS window)	0.5
+NA19835_hap1	total per assembly	21.4
+NA19835_hap2	copies + extract sequences	20.9
+NA19835_hap2	coding screen (ORF, blastp, PAS window)	0.9
+NA19835_hap2	total per assembly	21.8
+NA19909_hap1	copies + extract sequences	20.9
+NA19909_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA19909_hap1	total per assembly	21.5
+NA19909_hap2	copies + extract sequences	20.9
+NA19909_hap2	coding screen (ORF, blastp, PAS window)	0.8
+NA19909_hap2	total per assembly	21.7
+NA20129_mat	copies + extract sequences	21.1
+NA20129_mat	coding screen (ORF, blastp, PAS window)	0.8
+NA20129_mat	total per assembly	21.9
+NA20129_pat	copies + extract sequences	20.8
+NA20129_pat	coding screen (ORF, blastp, PAS window)	0.8
+NA20129_pat	total per assembly	21.6
+NA20282_hap1	copies + extract sequences	21.1
+NA20282_hap1	coding screen (ORF, blastp, PAS window)	0.7
+NA20282_hap1	total per assembly	21.9
+NA20282_hap2	copies + extract sequences	20.7
+NA20282_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA20282_hap2	total per assembly	21.4
+NA20346_hap1	copies + extract sequences	20.3
+NA20346_hap1	coding screen (ORF, blastp, PAS window)	0.7
+NA20346_hap1	total per assembly	21.0
+NA20346_hap2	copies + extract sequences	20.9
+NA20346_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA20346_hap2	total per assembly	21.4
+NA20503_hap1	copies + extract sequences	21.3
+NA20503_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA20503_hap1	total per assembly	21.9
+NA20503_hap2	copies + extract sequences	21.4
+NA20503_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA20503_hap2	total per assembly	22.1
+NA20752_hap1	copies + extract sequences	20.1
+NA20752_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA20752_hap1	total per assembly	20.8
+NA20752_hap2	copies + extract sequences	20.7
+NA20752_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA20752_hap2	total per assembly	21.4
+NA20762_hap1	copies + extract sequences	20.7
+NA20762_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA20762_hap1	total per assembly	21.3
+NA20762_hap2	copies + extract sequences	21.2
+NA20762_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA20762_hap2	total per assembly	21.8
+NA20799_hap1	copies + extract sequences	20.9
+NA20799_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA20799_hap1	total per assembly	21.8
+NA20799_hap2	copies + extract sequences	20.7
+NA20799_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA20799_hap2	total per assembly	21.4
+NA20805_hap1	copies + extract sequences	20.3
+NA20805_hap1	coding screen (ORF, blastp, PAS window)	0.7
+NA20805_hap1	total per assembly	21.1
+NA20805_hap2	copies + extract sequences	21.0
+NA20805_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA20805_hap2	total per assembly	21.7
+NA20806_hap1	copies + extract sequences	20.3
+NA20806_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA20806_hap1	total per assembly	20.9
+NA20806_hap2	copies + extract sequences	21.3
+NA20806_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA20806_hap2	total per assembly	21.9
+NA20809_hap1	copies + extract sequences	19.6
+NA20809_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA20809_hap1	total per assembly	20.4
+NA20809_hap2	copies + extract sequences	19.8
+NA20809_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA20809_hap2	total per assembly	20.5
+NA20827_hap1	copies + extract sequences	20.3
+NA20827_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA20827_hap1	total per assembly	20.8
+NA20827_hap2	copies + extract sequences	20.7
+NA20827_hap2	coding screen (ORF, blastp, PAS window)	0.5
+NA20827_hap2	total per assembly	21.2
+NA20850_hap1	copies + extract sequences	20.1
+NA20850_hap1	coding screen (ORF, blastp, PAS window)	0.8
+NA20850_hap1	total per assembly	20.8
+NA20850_hap2	copies + extract sequences	20.6
+NA20850_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA20850_hap2	total per assembly	21.2
+NA20870_hap1	copies + extract sequences	19.7
+NA20870_hap1	coding screen (ORF, blastp, PAS window)	0.7
+NA20870_hap1	total per assembly	20.3
+NA20870_hap2	copies + extract sequences	20.0
+NA20870_hap2	coding screen (ORF, blastp, PAS window)	0.4
+NA20870_hap2	total per assembly	20.5
+NA20905_hap1	copies + extract sequences	19.5
+NA20905_hap1	coding screen (ORF, blastp, PAS window)	0.5
+NA20905_hap1	total per assembly	20.0
+NA20905_hap2	copies + extract sequences	20.1
+NA20905_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA20905_hap2	total per assembly	20.7
+NA21093_hap1	copies + extract sequences	19.6
+NA21093_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA21093_hap1	total per assembly	20.2
+NA21093_hap2	copies + extract sequences	19.7
+NA21093_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA21093_hap2	total per assembly	20.4
+NA21102_hap1	copies + extract sequences	19.7
+NA21102_hap1	coding screen (ORF, blastp, PAS window)	0.6
+NA21102_hap1	total per assembly	20.3
+NA21102_hap2	copies + extract sequences	19.4
+NA21102_hap2	coding screen (ORF, blastp, PAS window)	0.5
+NA21102_hap2	total per assembly	20.0
+NA21106_hap1	copies + extract sequences	19.5
+NA21106_hap1	coding screen (ORF, blastp, PAS window)	0.5
+NA21106_hap1	total per assembly	19.9
+NA21106_hap2	copies + extract sequences	19.7
+NA21106_hap2	coding screen (ORF, blastp, PAS window)	0.5
+NA21106_hap2	total per assembly	20.2
+NA21110_hap1	copies + extract sequences	19.6
+NA21110_hap1	coding screen (ORF, blastp, PAS window)	0.5
+NA21110_hap1	total per assembly	20.0
+NA21110_hap2	copies + extract sequences	19.7
+NA21110_hap2	coding screen (ORF, blastp, PAS window)	0.7
+NA21110_hap2	total per assembly	20.4
+NA21144_hap1	copies + extract sequences	19.8
+NA21144_hap1	coding screen (ORF, blastp, PAS window)	0.5
+NA21144_hap1	total per assembly	20.3
+NA21144_hap2	copies + extract sequences	19.3
+NA21144_hap2	coding screen (ORF, blastp, PAS window)	0.6
+NA21144_hap2	total per assembly	19.8
+NA21309_mat	copies + extract sequences	18.9
+NA21309_mat	coding screen (ORF, blastp, PAS window)	0.6
+NA21309_mat	total per assembly	19.4
+NA21309_pat	copies + extract sequences	19.2
+NA21309_pat	coding screen (ORF, blastp, PAS window)	0.6
+NA21309_pat	total per assembly	19.7
+T2T	copies + extract sequences	18.5
+T2T	coding screen (ORF, blastp, PAS window)	0.6
+T2T	total per assembly	19.1
+hg002v1.1_mat	copies + extract sequences	20.6
+hg002v1.1_mat	coding screen (ORF, blastp, PAS window)	0.5
+hg002v1.1_mat	total per assembly	21.2
+hg002v1.1_pat	copies + extract sequences	20.1
+hg002v1.1_pat	coding screen (ORF, blastp, PAS window)	0.7
+hg002v1.1_pat	total per assembly	20.7

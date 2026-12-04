@@ -1,0 +1,67 @@
+scope	threshold_units	macropopulation	allele_class	short	alleles	fraction	wilson_low	wilson_high
+restricted census	10	all	10q26 qA	62	281	0.220641	17.6103	27.2713
+restricted census	10	all	4q35 permissive	6	138	0.0434783	2.00762	9.16089
+restricted census	10	all	4q35 qA no PAS	0	7	0.0	0.0	35.4339
+restricted census	10	all	4q35 qB	11	155	0.0709677	4.0086	12.2602
+restricted census	10	AFR	10q26 qA	9	70	0.128571	6.91402	22.665
+restricted census	10	AFR	4q35 permissive	3	60	0.05	1.71492	13.7007
+restricted census	10	AFR	4q35 qA no PAS	0	3	0.0	0.0	56.1506
+restricted census	10	AFR	4q35 qB	3	8	0.375	13.6842	69.4262
+restricted census	10	AMR	10q26 qA	22	59	0.372881	26.0838	50.0466
+restricted census	10	AMR	4q35 permissive	0	16	0.0	0.0	19.3613
+restricted census	10	AMR	4q35 qA no PAS	0	2	0.0	0.0	65.7628
+restricted census	10	AMR	4q35 qB	1	46	0.0217391	0.384776	11.3356
+restricted census	10	EAS	10q26 qA	18	67	0.268657	17.7221	38.5183
+restricted census	10	EAS	4q35 permissive	2	25	0.08	2.22199	24.9665
+restricted census	10	EAS	4q35 qB	6	49	0.122449	5.73475	24.2447
+restricted census	10	EUR	10q26 qA	6	33	0.181818	8.61065	34.3886
+restricted census	10	EUR	4q35 permissive	0	10	0.0	-2.77556e-15	27.754
+restricted census	10	EUR	4q35 qA no PAS	0	2	0.0	0.0	65.7628
+restricted census	10	EUR	4q35 qB	1	22	0.0454545	0.806922	21.7985
+restricted census	10	SAS	10q26 qA	6	49	0.122449	5.73475	24.2447
+restricted census	10	SAS	4q35 permissive	1	25	0.04	0.709605	19.5445
+restricted census	10	SAS	4q35 qB	0	28	0.0	0.0	12.0647
+restricted census	8	all	10q26 qA	46	281	0.163701	12.5028	21.1445
+restricted census	8	all	4q35 permissive	3	138	0.0217391	0.742026	6.19642
+restricted census	8	all	4q35 qA no PAS	0	7	0.0	0.0	35.4339
+restricted census	8	all	4q35 qB	3	155	0.0193548	0.660376	5.53548
+restricted census	8	AFR	10q26 qA	4	70	0.0571429	2.24434	13.7921
+restricted census	8	AFR	4q35 permissive	1	60	0.0166667	0.294808	8.85534
+restricted census	8	AFR	4q35 qA no PAS	0	3	0.0	0.0	56.1506
+restricted census	8	AFR	4q35 qB	1	8	0.125	2.24169	47.0895
+restricted census	8	AMR	10q26 qA	19	59	0.322034	21.6874	44.8952
+restricted census	8	AMR	4q35 permissive	0	16	0.0	0.0	19.3613
+restricted census	8	AMR	4q35 qA no PAS	0	2	0.0	0.0	65.7628
+restricted census	8	AMR	4q35 qB	0	46	0.0	-6.93889e-16	7.70762
+restricted census	8	EAS	10q26 qA	13	67	0.19403	11.7051	30.4193
+restricted census	8	EAS	4q35 permissive	1	25	0.04	0.709605	19.5445
+restricted census	8	EAS	4q35 qB	1	49	0.0204082	0.361158	10.6938
+restricted census	8	EUR	10q26 qA	6	33	0.181818	8.61065	34.3886
+restricted census	8	EUR	4q35 permissive	0	10	0.0	-2.77556e-15	27.754
+restricted census	8	EUR	4q35 qA no PAS	0	2	0.0	0.0	65.7628
+restricted census	8	EUR	4q35 qB	1	22	0.0454545	0.806922	21.7985
+restricted census	8	SAS	10q26 qA	3	49	0.0612245	2.10398	16.5207
+restricted census	8	SAS	4q35 permissive	1	25	0.04	0.709605	19.5445
+restricted census	8	SAS	4q35 qB	0	28	0.0	0.0	12.0647
+restricted census	6	all	10q26 qA	19	281	0.0676157	4.37105	10.3184
+restricted census	6	all	4q35 permissive	0	138	0.0	0.0	2.70837
+restricted census	6	all	4q35 qA no PAS	0	7	0.0	0.0	35.4339
+restricted census	6	all	4q35 qB	3	155	0.0193548	0.660376	5.53548
+restricted census	6	AFR	10q26 qA	2	70	0.0285714	0.787045	9.83244
+restricted census	6	AFR	4q35 permissive	0	60	0.0	-6.93889e-16	6.01739
+restricted census	6	AFR	4q35 qA no PAS	0	3	0.0	0.0	56.1506
+restricted census	6	AFR	4q35 qB	1	8	0.125	2.24169	47.0895
+restricted census	6	AMR	10q26 qA	5	59	0.0847458	3.67415	18.352
+restricted census	6	AMR	4q35 permissive	0	16	0.0	0.0	19.3613
+restricted census	6	AMR	4q35 qA no PAS	0	2	0.0	0.0	65.7628
+restricted census	6	AMR	4q35 qB	0	46	0.0	-6.93889e-16	7.70762
+restricted census	6	EAS	10q26 qA	4	67	0.0597015	2.3459	14.3697
+restricted census	6	EAS	4q35 permissive	0	25	0.0	0.0	13.3196
+restricted census	6	EAS	4q35 qB	1	49	0.0204082	0.361158	10.6938
+restricted census	6	EUR	10q26 qA	5	33	0.151515	6.65036	30.9202
+restricted census	6	EUR	4q35 permissive	0	10	0.0	-2.77556e-15	27.754
+restricted census	6	EUR	4q35 qA no PAS	0	2	0.0	0.0	65.7628
+restricted census	6	EUR	4q35 qB	1	22	0.0454545	0.806922	21.7985
+restricted census	6	SAS	10q26 qA	2	49	0.0408163	1.12654	13.7133
+restricted census	6	SAS	4q35 permissive	0	25	0.0	0.0	13.3196
+restricted census	6	SAS	4q35 qB	0	28	0.0	0.0	12.0647

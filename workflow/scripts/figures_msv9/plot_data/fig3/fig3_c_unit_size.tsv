@@ -1,0 +1,743 @@
+lab	locus	group	unit_size	contig_classes	n_contigs	allele_status	composition	distal
+HG00097_hap1	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG00099_hap2	4q35	complete chromosome end	23.0	C	1	complete	4-type	qB
+HG00128_hap1	4q35	complete chromosome end	30.0	C	1	complete	4-type	qA PAS+
+HG00128_hap2	4q35	complete chromosome end	12.0	C	1	complete	4-type	qB
+HG00133_hap1	4q35	complete chromosome end	36.0	C	1	complete	4-type	qA PAS+
+HG00133_hap2	4q35	complete chromosome end	31.0	C	1	complete	4-type	qB
+HG00140_hap1	4q35	complete chromosome end	37.0	C	1	complete	4-type	qB
+HG00140_hap2	4q35	complete chromosome end	38.0	C	1	complete	4-type	qB
+HG00146_hap2	4q35	complete chromosome end	33.0	C	1	complete	4-type	qB
+HG00232_hap1	4q35	complete chromosome end	24.0	C	1	complete	4-type	qB
+HG00232_hap2	4q35	complete chromosome end	31.0	C	1	complete	4-type	qA PAS-
+HG00253_hap1	4q35	complete chromosome end	21.0	C	1	complete	4-type	qB
+HG00272_hap1	4q35	complete chromosome end	47.0	C	1	complete	4-type	qB
+HG00272_hap2	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+HG00280_hap1	4q35	complete chromosome end	29.0	C	1	complete	4-type	qA PAS+
+HG00290_hap2	4q35	complete chromosome end	24.0	C	1	complete	4-type	qB
+HG00320_hap1	4q35	complete chromosome end	26.0	C	1	complete	4-type	qA PAS+
+HG00320_hap2	4q35	complete chromosome end	21.0	C	1	complete	4-type	qB
+HG00321_hap1	4q35	complete chromosome end	20.0	C	1	complete	4-type	qA PAS+
+HG00321_hap2	4q35	complete chromosome end	25.0	C	1	complete	4-type	qA PAS+
+HG00350_hap1	4q35	complete chromosome end	34.0	C	1	complete	4-type	qB
+HG00350_hap2	4q35	complete chromosome end	17.0	C	1	complete	4-type	qA PAS+
+HG00408_mat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG00408_pat	4q35	complete chromosome end	12.0	C	1	complete	4-type	qA PAS+
+HG00423_mat	4q35	complete chromosome end	10.0	C	1	complete	4-type	qB
+HG00423_pat	4q35	complete chromosome end	9.0	C	1	complete	4-type	qB
+HG00438_mat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qA PAS+
+HG00438_pat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qA PAS+
+HG00544_mat	4q35	complete chromosome end	20.0	C	1	complete	4-type	qA PAS+
+HG00544_pat	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+HG00558_mat	4q35	complete chromosome end	34.0	C	1	complete	4-type	qA PAS+
+HG00558_pat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+HG00597_mat	4q35	complete chromosome end	22.0	C	1	complete	4-type	qA PAS+
+HG00597_pat	4q35	complete chromosome end	31.0	C	1	complete	4-type	qB
+HG005_mat	4q35	complete chromosome end	55.0	C	1	complete	4-type	qB
+HG005_pat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+HG00609_mat	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+HG00609_pat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG00621_mat	4q35	complete chromosome end	15.0	C	1	complete	4-type	qB
+HG00621_pat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qA PAS+
+HG00639_mat	4q35	complete chromosome end	31.0	C	1	complete	4-type	qA PAS+
+HG00639_pat	4q35	complete chromosome end	40.0	C	1	complete	4-type	qA PAS+
+HG00642_mat	4q35	complete chromosome end	26.0	C	1	complete	4-type	qB
+HG00658_mat	4q35	complete chromosome end	15.0	C	1	complete	4-type	qB
+HG00658_pat	4q35	complete chromosome end	22.0	C	1	complete	4-type	qB
+HG00673_mat	4q35	complete chromosome end	24.0	C	1	complete	4-type	qB
+HG00673_pat	4q35	complete chromosome end	20.0	C	1	complete	4-type	qB
+HG00706_mat	4q35	complete chromosome end	24.0	C	1	complete	4-type	qB
+HG00706_pat	4q35	complete chromosome end	21.0	C	1	complete	4-type	qB
+HG00733_mat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG00735_mat	4q35	complete chromosome end	46.0	C	1	complete	4-type	qB
+HG00735_pat	4q35	complete chromosome end	33.0	C	1	complete	4-type	qA PAS+
+HG00741_mat	4q35	complete chromosome end	10.0	C	1	complete	4-type	qB
+HG00741_pat	4q35	complete chromosome end	36.0	C	1	complete	4-type	qA PAS+
+HG01071_mat	4q35	complete chromosome end	41.0	C	1	complete	4-type	qA PAS+
+HG01071_pat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qA PAS-
+HG01074_mat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+HG01074_pat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG01081_mat	4q35	complete chromosome end	20.0	C	1	complete	4-type	qA PAS+
+HG01081_pat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+HG01099_pat	4q35	complete chromosome end	31.0	C	1	complete	4-type	qB
+HG01106_mat	4q35	complete chromosome end	15.0	C	1	complete	4-type	qB
+HG01109_mat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+HG01123_mat	4q35	complete chromosome end	47.0	C	1	complete	4-type	qB
+HG01123_pat	4q35	complete chromosome end	26.0	C	1	complete	4-type	qB
+HG01150_pat	4q35	complete chromosome end	44.0	C	1	complete	4-type	qA PAS+
+HG01167_hap1	4q35	complete chromosome end	22.0	C	1	complete	4-type	qB
+HG01167_hap2	4q35	complete chromosome end	29.0	C	1	complete	4-type	qB
+HG01175_mat	4q35	complete chromosome end	51.0	C	1	complete	4-type	qA PAS+
+HG01175_pat	4q35	complete chromosome end	32.0	C	1	complete	4-type	qB
+HG01192_mat	4q35	complete chromosome end	29.0	C	1	complete	4-type	qA PAS+
+HG01192_pat	4q35	complete chromosome end	33.0	C	1	complete	4-type	qB
+HG01243_pat	4q35	complete chromosome end	20.0	C	1	complete	4-type	qB
+HG01252_pat	4q35	complete chromosome end	29.0	C	1	complete	4-type	qB
+HG01255_pat	4q35	complete chromosome end	18.0	C	1	complete	4-type	qA PAS+
+HG01258_mat	4q35	complete chromosome end	40.0	C	1	complete	4-type	qB
+HG01258_pat	4q35	complete chromosome end	20.0	C	1	complete	4-type	qB
+HG01261_mat	4q35	complete chromosome end	32.0	C	1	complete	4-type	qB
+HG01261_pat	4q35	complete chromosome end	22.0	C	1	complete	4-type	qB
+HG01346_mat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qB
+HG01346_pat	4q35	complete chromosome end	35.0	C	1	complete	4-type	qB
+HG01358_mat	4q35	complete chromosome end	27.0	C	1	complete	4-type	qB
+HG01358_pat	4q35	complete chromosome end	25.0	C	1	complete	4-type	qA PAS+
+HG01361_mat	4q35	complete chromosome end	30.0	C	1	complete	4-type	qB
+HG01361_pat	4q35	complete chromosome end	52.0	C	1	complete	4-type	qB
+HG01433_mat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qB
+HG01496_mat	4q35	complete chromosome end	20.0	C	1	complete	4-type	qA PAS-
+HG01496_pat	4q35	complete chromosome end	68.0	C	1	complete	4-type	qB
+HG01530_hap1	4q35	complete chromosome end	10.0	C	1	complete	4-type	qB
+HG01530_hap2	4q35	complete chromosome end	32.0	C	1	complete	4-type	qA PAS+
+HG01784_hap1	4q35	complete chromosome end	14.0	C	1	complete	4-type	qB
+HG01786_hap1	4q35	complete chromosome end	15.0	C	1	complete	4-type	qB
+HG01884_mat	4q35	complete chromosome end	50.0	C	1	complete	4-type	qA PAS+
+HG01884_pat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qB
+HG01891_pat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qA PAS+
+HG01934_mat	4q35	complete chromosome end	40.0	C	1	complete	4-type	qA PAS+
+HG01934_pat	4q35	complete chromosome end	30.0	C	1	complete	4-type	qB
+HG01940_mat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG01940_pat	4q35	complete chromosome end	21.0	C	1	complete	4-type	qB
+HG01943_mat	4q35	complete chromosome end	21.0	C	1	complete	4-type	qB
+HG01943_pat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qB
+HG01952_mat	4q35	complete chromosome end	29.0	C	1	complete	4-type	qB
+HG01960_mat	4q35	complete chromosome end	57.0	C	1	complete	4-type	qA PAS+
+HG01960_pat	4q35	complete chromosome end	34.0	C	1	complete	4-type	qB
+HG01969_pat	4q35	complete chromosome end	16.0	C	1	complete	4-type	qB
+HG01975_mat	4q35	complete chromosome end	27.0	C	1	complete	4-type	qB
+HG01975_pat	4q35	complete chromosome end	38.0	C	1	complete	4-type	qB
+HG01978_mat	4q35	complete chromosome end	52.0	C	1	complete	4-type	qB
+HG01978_pat	4q35	complete chromosome end	29.0	C	1	complete	4-type	qB
+HG01981_mat	4q35	complete chromosome end	56.0	C	1	complete	4-type	qB
+HG01981_pat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qB
+HG01993_mat	4q35	complete chromosome end	30.0	C	1	complete	4-type	qB
+HG01993_pat	4q35	complete chromosome end	30.0	C	1	complete	4-type	qB
+HG02004_mat	4q35	complete chromosome end	42.0	C	1	complete	4-type	qB
+HG02015_mat	4q35	complete chromosome end	36.0	C	1	complete	4-type	qA PAS+
+HG02015_pat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG02027_mat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qA PAS+
+HG02027_pat	4q35	complete chromosome end	32.0	C	1	complete	4-type	qA PAS+
+HG02040_hap1	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+HG02055_mat	4q35	complete chromosome end	26.0	C	1	complete	4-type	qA PAS+
+HG02055_pat	4q35	complete chromosome end	47.0	C	1	complete	4-type	qA PAS+
+HG02056_mat	4q35	complete chromosome end	21.0	C	1	complete	4-type	qB
+HG02071_mat	4q35	complete chromosome end	10.0	C	1	complete	4-type	qB
+HG02071_pat	4q35	complete chromosome end	8.0	C	1	complete	4-type	qA PAS+
+HG02074_mat	4q35	complete chromosome end	15.0	C	1	complete	4-type	qB
+HG02074_pat	4q35	complete chromosome end	44.0	C	1	complete	4-type	qB
+HG02080_mat	4q35	complete chromosome end	10.0	C	1	complete	4-type	qA PAS+
+HG02080_pat	4q35	complete chromosome end	18.0	C	1	complete	4-type	qB
+HG02083_mat	4q35	complete chromosome end	25.0	C	1	complete	4-type	qA PAS+
+HG02083_pat	4q35	complete chromosome end	16.0	C	1	complete	4-type	qA PAS+
+HG02109_mat	4q35	complete chromosome end	37.0	C	1	complete	4-type	qA PAS+
+HG02109_pat	4q35	complete chromosome end	22.0	C	1	complete	4-type	qA PAS+
+HG02129_mat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qB
+HG02129_pat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qA PAS+
+HG02132_mat	4q35	complete chromosome end	15.0	C	1	complete	4-type	qA PAS+
+HG02132_pat	4q35	complete chromosome end	15.0	C	1	complete	4-type	qB
+HG02135_mat	4q35	complete chromosome end	26.0	C	1	complete	4-type	qA PAS+
+HG02135_pat	4q35	complete chromosome end	26.0	C	1	complete	4-type	qA PAS+
+HG02145_mat	4q35	complete chromosome end	33.0	C	1	complete	4-type	qA PAS+
+HG02145_pat	4q35	complete chromosome end	11.0	C	1	complete	4-type	qB
+HG02148_mat	4q35	complete chromosome end	16.0	C	1	complete	4-type	qA PAS+
+HG02155_hap1	4q35	complete chromosome end	32.0	C	1	complete	4-type	qA PAS+
+HG02155_hap2	4q35	complete chromosome end	14.0	C	1	complete	4-type	qB
+HG02165_hap1	4q35	complete chromosome end	22.0	C	1	complete	4-type	qB
+HG02165_hap2	4q35	complete chromosome end	22.0	C	1	complete	4-type	qB
+HG02178_hap1	4q35	complete chromosome end	10.0	C	1	complete	4-type	qB
+HG02178_hap2	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG02257_pat	4q35	complete chromosome end	37.0	C	1	complete	4-type	qA PAS+
+HG02258_mat	4q35	complete chromosome end	47.0	C	1	complete	4-type	qA PAS+
+HG02258_pat	4q35	complete chromosome end	53.0	C	1	complete	4-type	qA PAS+
+HG02273_hap1	4q35	complete chromosome end	29.0	C	1	complete	4-type	qB
+HG02273_hap2	4q35	complete chromosome end	28.0	C	1	complete	4-type	qB
+HG02280_mat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qB
+HG02280_pat	4q35	complete chromosome end	25.0	C	1	complete	4-type	qA PAS+
+HG02300_mat	4q35	complete chromosome end	41.0	C	1	complete	4-type	qB
+HG02300_pat	4q35	complete chromosome end	36.0	C	1	complete	4-type	qB
+HG02391_hap1	4q35	complete chromosome end	27.0	C	1	complete	4-type	qB
+HG02391_hap2	4q35	complete chromosome end	16.0	C	1	complete	4-type	qB
+HG02392_hap1	4q35	complete chromosome end	15.0	C	1	complete	4-type	qB
+HG02451_mat	4q35	complete chromosome end	24.0	C	1	complete	4-type	qA PAS+
+HG02486_mat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qA PAS+
+HG02514_mat	4q35	complete chromosome end	12.0	C	1	complete	4-type	qA PAS+
+HG02523_mat	4q35	complete chromosome end	12.0	C	1	complete	4-type	qB
+HG02559_mat	4q35	complete chromosome end	32.0	C	1	complete	4-type	qA PAS+
+HG02559_pat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qA PAS+
+HG02572_mat	4q35	complete chromosome end	60.0	C	1	complete	4-type	qA PAS+
+HG02572_pat	4q35	complete chromosome end	22.0	C	1	complete	4-type	qA PAS+
+HG02583_hap1	4q35	complete chromosome end	33.0	C	1	complete	4-type	qA PAS+
+HG02583_hap2	4q35	complete chromosome end	30.0	C	1	complete	4-type	qA PAS+
+HG02602_pat	4q35	complete chromosome end	18.0	C	1	complete	4-type	qB
+HG02615_mat	4q35	complete chromosome end	60.0	C	1	complete	4-type	qA PAS+
+HG02615_pat	4q35	complete chromosome end	16.0	C	1	complete	4-type	qA PAS+
+HG02622_mat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qA PAS+
+HG02630_mat	4q35	complete chromosome end	9.0	C	1	complete	4-type	qB
+HG02630_pat	4q35	complete chromosome end	25.0	C	1	complete	4-type	qA PAS+
+HG02647_pat	4q35	complete chromosome end	33.0	C	1	complete	4-type	qA PAS+
+HG02698_pat	4q35	complete chromosome end	35.0	C	1	complete	4-type	qB
+HG02717_mat	4q35	complete chromosome end	25.0	C	1	complete	4-type	qA PAS+
+HG02717_pat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qA PAS+
+HG02723_mat	4q35	complete chromosome end	21.0	C	1	complete	4-type	qA PAS+
+HG02723_pat	4q35	complete chromosome end	88.0	C	1	complete	4-type	qA PAS+
+HG02735_pat	4q35	complete chromosome end	29.0	C	1	complete	4-type	qB
+HG02738_mat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qB
+HG02809_mat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qA PAS+
+HG02809_pat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qA PAS+
+HG02818_mat	4q35	complete chromosome end	34.0	C	1	complete	4-type	qA PAS-
+HG02818_pat	4q35	complete chromosome end	53.0	C	1	complete	4-type	qA PAS+
+HG02886_mat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG02922_hap2	4q35	complete chromosome end	46.0	C	1	complete	4-type	qA PAS+
+HG02965_hap1	4q35	complete chromosome end	31.0	C	1	complete	4-type	qA PAS+
+HG02965_hap2	4q35	complete chromosome end	21.0	C	1	complete	4-type	qA PAS+
+HG03017_mat	4q35	complete chromosome end	24.0	C	1	complete	4-type	qB
+HG03017_pat	4q35	complete chromosome end	48.0	C	1	complete	4-type	qB
+HG03041_pat	4q35	complete chromosome end	16.0	C	1	complete	4-type	qA PAS+
+HG03050_pat	4q35	complete chromosome end	73.0	C	1	complete	4-type	qA PAS+
+HG03098_pat	4q35	complete chromosome end	19.0	C	1	complete	4-type	qA PAS+
+HG03130_hap1	4q35	complete chromosome end	19.0	C	1	complete	4-type	qA PAS+
+HG03139_hap1	4q35	complete chromosome end	46.0	C	1	complete	4-type	qA PAS+
+HG03139_hap2	4q35	complete chromosome end	9.0	C	1	complete	4-type	qA PAS+
+HG03195_hap1	4q35	complete chromosome end	27.0	C	1	complete	4-type	qA PAS+
+HG03195_hap2	4q35	complete chromosome end	70.0	C	1	complete	4-type	qA PAS+
+HG03209_hap1	4q35	complete chromosome end	35.0	C	1	complete	4-type	qA PAS+
+HG03209_hap2	4q35	complete chromosome end	16.0	C	1	complete	4-type	qA PAS-
+HG03225_hap1	4q35	complete chromosome end	18.0	C	1	complete	4-type	qA PAS+
+HG03239_pat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG03369_hap2	4q35	complete chromosome end	25.0	C	1	complete	4-type	qA PAS+
+HG03470_hap1	4q35	complete chromosome end	8.0	C	1	complete	4-type	qA PAS+
+HG03470_hap2	4q35	complete chromosome end	34.0	C	1	complete	4-type	qA PAS+
+HG03471_hap1	4q35	complete chromosome end	36.0	C	1	complete	4-type	qA PAS+
+HG03471_hap2	4q35	complete chromosome end	31.0	C	1	complete	4-type	qA PAS+
+HG03486_mat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+HG03486_pat	4q35	complete chromosome end	22.0	C	1	complete	4-type	qA PAS+
+HG03516_pat	4q35	complete chromosome end	6.0	C	1	complete	4-type	qB
+HG03521_hap1	4q35	complete chromosome end	10.0	C	1	complete	4-type	qA PAS+
+HG03521_hap2	4q35	complete chromosome end	40.0	C	1	complete	4-type	qA PAS+
+HG03540_mat	4q35	complete chromosome end	18.0	C	1	complete	4-type	qA PAS-
+HG03540_pat	4q35	complete chromosome end	9.0	C	1	complete	4-type	qB
+HG03579_mat	4q35	complete chromosome end	49.0	C	1	complete	4-type	qB
+HG03579_pat	4q35	complete chromosome end	16.0	C	1	complete	4-type	qA PAS+
+HG03654_mat	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+HG03669_pat	4q35	complete chromosome end	28.0	C	1	complete	4-type	qA PAS+
+HG03688_mat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qB
+HG03688_pat	4q35	complete chromosome end	30.0	C	1	complete	4-type	qA PAS+
+HG03704_pat	4q35	complete chromosome end	38.0	C	1	complete	4-type	qA PAS+
+HG03710_mat	4q35	complete chromosome end	21.0	C	1	complete	4-type	qA PAS+
+HG03710_pat	4q35	complete chromosome end	36.0	C	1	complete	4-type	qA PAS+
+HG03742_hap1	4q35	complete chromosome end	58.0	C	1	complete	4-type	qB
+HG03742_hap2	4q35	complete chromosome end	18.0	C	1	complete	4-type	qA PAS+
+HG03784_hap1	4q35	complete chromosome end	37.0	C	1	complete	4-type	qA PAS+
+HG03804_mat	4q35	complete chromosome end	40.0	C	1	complete	4-type	qA PAS+
+HG03804_pat	4q35	complete chromosome end	13.0	C	1	complete	4-type	qA PAS+
+HG03816_mat	4q35	complete chromosome end	39.0	C	1	complete	4-type	qA PAS+
+HG03831_mat	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+HG03831_pat	4q35	complete chromosome end	26.0	C	1	complete	4-type	qB
+HG03834_mat	4q35	complete chromosome end	43.0	C	1	complete	4-type	qA PAS+
+HG03834_pat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+HG03874_hap1	4q35	complete chromosome end	12.0	C	1	complete	4-type	qB
+HG03874_hap2	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+HG03927_mat	4q35	complete chromosome end	32.0	C	1	complete	4-type	qB
+HG03927_pat	4q35	complete chromosome end	27.0	C	1	complete	4-type	qB
+HG03942_mat	4q35	complete chromosome end	34.0	C	1	complete	4-type	qA PAS+
+HG04115_mat	4q35	complete chromosome end	32.0	C	1	complete	4-type	qA PAS+
+HG04115_pat	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+HG04160_mat	4q35	complete chromosome end	61.0	C	1	complete	4-type	qA PAS+
+HG04160_pat	4q35	complete chromosome end	61.0	C	1	complete	4-type	qA PAS+
+HG04184_pat	4q35	complete chromosome end	8.0	C	1	complete	4-type	qA PAS+
+HG04187_mat	4q35	complete chromosome end	27.0	C	1	complete	4-type	qA PAS+
+HG04187_pat	4q35	complete chromosome end	47.0	C	1	complete	4-type	qA PAS+
+HG04199_pat	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+HG04204_mat	4q35	complete chromosome end	46.0	C	1	complete	4-type	qA PAS+
+HG04204_pat	4q35	complete chromosome end	12.0	C	1	complete	4-type	qB
+HG04228_mat	4q35	complete chromosome end	18.0	C	1	complete	4-type	qB
+HG04228_pat	4q35	complete chromosome end	14.0	C	1	complete	4-type	qA PAS+
+HG06807_pat	4q35	complete chromosome end	32.0	C	1	complete	4-type	qA PAS+
+NA18505_hap1	4q35	complete chromosome end	14.0	C	1	complete	4-type	qA PAS+
+NA18505_hap2	4q35	complete chromosome end	8.0	C	1	complete	4-type	qB
+NA18508_hap1	4q35	complete chromosome end	7.0	C	1	complete	4-type	qB
+NA18522_hap2	4q35	complete chromosome end	28.0	C	1	complete	4-type	qA PAS+
+NA18565_hap1	4q35	complete chromosome end	22.0	C	1	complete	4-type	qB
+NA18565_hap2	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+NA18570_hap2	4q35	complete chromosome end	40.0	C	1	complete	4-type	qA PAS+
+NA18608_hap2	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+NA18620_hap1	4q35	complete chromosome end	20.0	C	1	complete	4-type	qA PAS+
+NA18747_hap1	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+NA18747_hap2	4q35	complete chromosome end	12.0	C	1	complete	4-type	qA PAS+
+NA18879_hap1	4q35	complete chromosome end	77.0	C	1	complete	4-type	qA PAS+
+NA18879_hap2	4q35	complete chromosome end	20.0	C	1	complete	4-type	qA PAS+
+NA18906_pat	4q35	complete chromosome end	19.0	C	1	complete	4-type	qA PAS+
+NA18943_hap2	4q35	complete chromosome end	24.0	C	1	complete	4-type	qB
+NA18948_hap1	4q35	complete chromosome end	20.0	C	1	complete	4-type	qA PAS+
+NA18948_hap2	4q35	complete chromosome end	19.0	C	1	complete	4-type	qA PAS+
+NA18960_hap1	4q35	complete chromosome end	11.0	C	1	complete	4-type	qA PAS+
+NA18960_hap2	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+NA18967_hap1	4q35	complete chromosome end	16.0	C	1	complete	4-type	qB
+NA18971_hap1	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+NA18971_hap2	4q35	complete chromosome end	19.0	C	1	complete	4-type	qB
+NA18974_hap1	4q35	complete chromosome end	13.0	C	1	complete	4-type	qB
+NA18974_hap2	4q35	complete chromosome end	23.0	C	1	complete	4-type	qB
+NA18976_hap1	4q35	complete chromosome end	5.0	C	1	complete	4-type	qB
+NA18976_hap2	4q35	complete chromosome end	13.0	C	1	complete	4-type	qA PAS+
+NA18982_hap2	4q35	complete chromosome end	15.0	C	1	complete	4-type	qA PAS+
+NA18983_hap1	4q35	complete chromosome end	26.0	C	1	complete	4-type	qB
+NA18983_hap2	4q35	complete chromosome end	16.0	C	1	complete	4-type	qB
+NA19087_hap1	4q35	complete chromosome end	10.0	C	1	complete	4-type	qB
+NA19087_hap2	4q35	complete chromosome end	26.0	C	1	complete	4-type	qB
+NA19159_hap1	4q35	complete chromosome end	57.0	C	1	complete	4-type	qA PAS+
+NA19159_hap2	4q35	complete chromosome end	9.0	C	1	complete	4-type	qB
+NA19185_hap1	4q35	complete chromosome end	49.0	C	1	complete	4-type	qA PAS+
+NA19338_hap1	4q35	complete chromosome end	27.0	C	1	complete	4-type	qA PAS+
+NA19391_hap2	4q35	complete chromosome end	28.0	C	1	complete	4-type	qA PAS+
+NA19682_hap1	4q35	complete chromosome end	40.0	C	1	complete	4-type	qA PAS+
+NA19700_hap1	4q35	complete chromosome end	23.0	C	1	complete	4-type	qA PAS+
+NA19776_hap1	4q35	complete chromosome end	20.0	C	1	complete	4-type	qB
+NA19776_hap2	4q35	complete chromosome end	21.0	C	1	complete	4-type	qB
+NA19835_hap1	4q35	complete chromosome end	18.0	C	1	complete	4-type	qA PAS+
+NA19909_hap1	4q35	complete chromosome end	44.0	C	1	complete	4-type	qB
+NA19909_hap2	4q35	complete chromosome end	41.0	C	1	complete	4-type	qA PAS+
+NA20129_mat	4q35	complete chromosome end	26.0	C	1	complete	4-type	qA PAS+
+NA20129_pat	4q35	complete chromosome end	41.0	C	1	complete	4-type	qA PAS+
+NA20282_hap2	4q35	complete chromosome end	20.0	C	1	complete	4-type	qA PAS+
+NA20503_hap1	4q35	complete chromosome end	28.0	C	1	complete	4-type	qB
+NA20752_hap1	4q35	complete chromosome end	28.0	C	1	complete	4-type	qB
+NA20752_hap2	4q35	complete chromosome end	15.0	C	1	complete	4-type	qB
+NA20762_hap1	4q35	complete chromosome end	9.0	C	1	complete	4-type	qA PAS-
+NA20799_hap1	4q35	complete chromosome end	9.0	C	1	complete	4-type	qA PAS-
+NA20805_hap2	4q35	complete chromosome end	46.0	C	1	complete	4-type	qB
+NA20806_hap1	4q35	complete chromosome end	16.0	C	1	complete	4-type	qB
+NA20806_hap2	4q35	complete chromosome end	42.0	C	1	complete	4-type	qA PAS+
+NA20809_hap2	4q35	complete chromosome end	27.0	C	1	complete	4-type	qB
+NA20827_hap2	4q35	complete chromosome end	6.0	C	1	complete	4-type	qB
+NA20850_hap1	4q35	complete chromosome end	46.0	C	1	complete	4-type	qB
+NA20850_hap2	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+NA20870_hap1	4q35	complete chromosome end	28.0	C	1	complete	4-type	qA PAS-
+NA20870_hap2	4q35	complete chromosome end	40.0	C	1	complete	4-type	qA PAS-
+NA20905_hap1	4q35	complete chromosome end	31.0	C	1	complete	4-type	qB
+NA20905_hap2	4q35	complete chromosome end	12.0	C	1	complete	4-type	qB
+NA21093_hap1	4q35	complete chromosome end	49.0	C	1	complete	4-type	qA PAS+
+NA21093_hap2	4q35	complete chromosome end	42.0	C	1	complete	4-type	qA PAS+
+NA21102_hap1	4q35	complete chromosome end	25.0	C	1	complete	4-type	qA PAS+
+NA21102_hap2	4q35	complete chromosome end	17.0	C	1	complete	4-type	qB
+NA21106_hap1	4q35	complete chromosome end	21.0	C	1	complete	4-type	qA PAS+
+NA21106_hap2	4q35	complete chromosome end	12.0	C	1	complete	4-type	qB
+NA21110_hap1	4q35	complete chromosome end	11.0	C	1	complete	4-type	qB
+NA21110_hap2	4q35	complete chromosome end	27.0	C	1	complete	4-type	qB
+NA21144_hap1	4q35	complete chromosome end	11.0	C	1	complete	4-type	qB
+NA21309_mat	4q35	complete chromosome end	34.0	C	1	complete	4-type	qA PAS+
+NA21309_pat	4q35	complete chromosome end	17.0	C	1	complete	4-type	qA PAS+
+hg002v1.1_mat	4q35	complete chromosome end	42.0	C	1	complete	4-type	qA PAS+
+hg002v1.1_pat	4q35	complete chromosome end	26.0	C	1	complete	4-type	qB
+HG00097_hap2	4q35	joined from two or more contigs	54.0	Dt+P	2	joined	4-type	qA PAS+
+HG00253_hap2	4q35	joined from two or more contigs	30.0	Dt+P	2	joined	4-type	qA PAS+
+HG00329_hap1	4q35	joined from two or more contigs	16.0	Dt+P	2	joined	4-type	qA PAS+
+HG00738_pat	4q35	joined from two or more contigs	13.0	Dt+P	2	joined	4-type	qB
+HG01106_pat	4q35	joined from two or more contigs	30.0	Dt+P	2	joined	4-type	qA PAS+
+HG01150_mat	4q35	joined from two or more contigs	47.0	D+P	2	joined, telomere not assembled	4-type	qA PAS+
+HG01252_mat	4q35	joined from two or more contigs	31.0	Dt+P	2	joined	4-type	qA PAS+
+HG01255_mat	4q35	joined from two or more contigs	27.0	Dt+P	2	joined	4-type	qB
+HG01786_hap2	4q35	joined from two or more contigs	37.0	Dt+P	2	joined	4-type	qA PAS+
+HG01952_pat	4q35	joined from two or more contigs	53.0	Dt+P	2	joined	4-type	qB
+HG01969_mat	4q35	joined from two or more contigs	27.0	Dt+P	2	joined	4-type	qB
+HG02004_pat	4q35	joined from two or more contigs	30.0	Dt+P	2	joined	4-type	qB
+HG02148_pat	4q35	joined from two or more contigs	29.0	Dt+P	2	joined	4-type	qB
+HG02486_pat	4q35	joined from two or more contigs	29.0	Dt+P	2	joined	4-type	qA PAS+
+HG02514_pat	4q35	joined from two or more contigs	32.0	Dt+P	2	joined	4-type	qA PAS+
+HG02602_mat	4q35	joined from two or more contigs	42.0	Dt+P	2	joined	4-type	qA PAS+
+HG02647_mat	4q35	joined from two or more contigs	55.0	Dt+P	2	joined	4-type	qA PAS+
+HG02735_mat	4q35	joined from two or more contigs	39.0	Dt+P	2	joined	4-type	qA PAS+
+HG02922_hap1	4q35	joined from two or more contigs	71.0	D+P	2	joined, telomere not assembled	4-type	qA PAS+
+HG02984_pat	4q35	joined from two or more contigs	55.0	Dt+P	2	joined	4-type	qA PAS+
+HG03050_mat	4q35	joined from two or more contigs	32.0	Dt+P	2	joined	4-type	qA PAS+
+HG03225_hap2	4q35	joined from two or more contigs	48.0	Dt+P	2	joined	4-type	qA PAS+
+HG03239_mat	4q35	joined from two or more contigs	20.0	Dt+P	2	joined	4-type	qA PAS+
+HG03270_hap1	4q35	joined from two or more contigs	29.0	Dt+P	2	joined	4-type	qA PAS-
+HG03270_hap2	4q35	joined from two or more contigs	60.0	A+A+Dt+P	4	joined	4-type	qA PAS+
+HG03453_mat	4q35	joined from two or more contigs	34.0	Dt+P	2	joined	4-type	qA PAS+
+HG03669_mat	4q35	joined from two or more contigs	30.0	Dt+P	2	joined	4-type	qB
+HG03784_hap2	4q35	joined from two or more contigs	34.0	Dt+P	2	joined	4-type	qB
+HG03816_pat	4q35	joined from two or more contigs	14.0	Dt+P	2	joined	4-type	qB
+HG04157_pat	4q35	joined from two or more contigs	56.0	A+Dt+P	3	joined	4-type	qA PAS+
+HG04184_mat	4q35	joined from two or more contigs	28.0	D+P	2	joined, telomere not assembled	4-type	qA PAS+
+HG04199_mat	4q35	joined from two or more contigs	27.0	Dt+P	2	joined	4-type	qB
+NA18943_hap1	4q35	joined from two or more contigs	44.0	Dt+P	2	joined	4-type	qB
+NA18944_hap1	4q35	joined from two or more contigs	27.0	Dt+P	2	joined	4-type	qB
+NA18945_hap1	4q35	joined from two or more contigs	19.0	Dt+P	2	joined	4-type	qB
+NA18952_hap1	4q35	joined from two or more contigs	15.0	Dt+P	2	joined	4-type	qB
+NA18970_hap1	4q35	joined from two or more contigs	24.0	Dt+P	2	joined	4-type	qA PAS+
+NA18970_hap2	4q35	joined from two or more contigs	60.0	A+Dt+P	3	joined	4-type	qB
+NA19036_hap1	4q35	joined from two or more contigs	57.0	Dt+P	2	joined	4-type	qA PAS+
+NA19043_hap1	4q35	joined from two or more contigs	67.0	A+Dt+P	3	joined	4-type	qA PAS-
+NA19240_mat	4q35	joined from two or more contigs	38.0	Dt+P	2	joined	4-type	qA PAS+
+NA19391_hap1	4q35	joined from two or more contigs	26.0	Dt+P	2	joined	4-type	qA PAS+
+NA20346_hap1	4q35	joined from two or more contigs	15.0	Dt+P	2	joined	4-type	qA PAS+
+NA20805_hap1	4q35	joined from two or more contigs	47.0	D+P	2	joined, telomere not assembled	4-type	qA PAS+
+HG00097_hap1	10q26	complete chromosome end	35.0	C	1	complete	10-type	qA
+HG00097_hap2	10q26	complete chromosome end	28.0	C	1	complete	10-type	qA
+HG00099_hap1	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG00099_hap2	10q26	complete chromosome end	60.0	C	1	complete	10-type	qA
+HG00126_hap2	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG00128_hap1	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG00128_hap2	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+HG00133_hap1	10q26	complete chromosome end	37.0	C	1	complete	10-type	qA
+HG00133_hap2	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG00140_hap1	10q26	complete chromosome end	27.0	C	1	complete	10-type	qA
+HG00140_hap2	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG00232_hap1	10q26	complete chromosome end	5.0	C	1	complete	10-type	qA
+HG00253_hap1	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG00253_hap2	10q26	complete chromosome end	19.0	C	1	complete	10-type	qA
+HG00272_hap1	10q26	complete chromosome end	28.0	C	1	complete	10-type	qA
+HG00280_hap1	10q26	complete chromosome end	42.0	C	1	complete	10-type	qA
+HG00280_hap2	10q26	complete chromosome end	29.0	C	1	complete	10-type	qA
+HG00290_hap2	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+HG00320_hap2	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG00321_hap1	10q26	complete chromosome end	37.0	C	1	complete	10-type	qA
+HG00321_hap2	10q26	complete chromosome end	23.0	C	1	complete	10-type	qA
+HG00329_hap1	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+HG00344_hap2	10q26	complete chromosome end	27.0	C	1	complete	10-type	qA
+HG00350_hap1	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+HG00350_hap2	10q26	complete chromosome end	27.0	C	1	complete	10-type	qA
+HG00423_mat	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+HG00423_pat	10q26	complete chromosome end	36.0	C	1	complete	10-type	qA
+HG00438_mat	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+HG00438_pat	10q26	complete chromosome end	15.0	C	1	complete	10-type	qA
+HG00558_mat	10q26	complete chromosome end	25.0	C	1	complete	10-type	qA
+HG00597_mat	10q26	complete chromosome end	35.0	C	1	complete	10-type	qA
+HG00597_pat	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+HG005_mat	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+HG00609_mat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG00609_pat	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG00621_mat	10q26	complete chromosome end	19.0	C	1	complete	10-type	qA
+HG00621_pat	10q26	complete chromosome end	10.0	C	1	complete	10-type	qA
+HG00639_mat	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG00639_pat	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+HG00658_mat	10q26	complete chromosome end	15.0	C	1	complete	10-type	qA
+HG00658_pat	10q26	complete chromosome end	23.0	C	1	complete	10-type	qA
+HG00673_mat	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG00673_pat	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+HG00706_mat	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG00733_mat	10q26	complete chromosome end	11.0	C	1	complete	10-type	qA
+HG00735_mat	10q26	complete chromosome end	4.0	C	1	complete	10-type	qA
+HG00735_pat	10q26	complete chromosome end	25.0	C	1	complete	10-type	qA
+HG00738_pat	10q26	complete chromosome end	29.0	C	1	complete	10-type	qA
+HG00741_mat	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG00741_pat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01071_mat	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG01071_pat	10q26	complete chromosome end	36.0	C	1	complete	10-type	qA
+HG01074_mat	10q26	complete chromosome end	19.0	C	1	complete	10-type	qA
+HG01074_pat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01081_mat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG01081_pat	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG01099_pat	10q26	complete chromosome end	37.0	C	1	complete	10-type	qA
+HG01106_mat	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+HG01106_pat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG01109_mat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01109_pat	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+HG01123_pat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01150_mat	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+HG01150_pat	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+HG01167_hap2	10q26	complete chromosome end	23.0	C	1	complete	10-type	qA
+HG01175_mat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01192_mat	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+HG01243_mat	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+HG01243_pat	10q26	complete chromosome end	20.0	C	1	complete	10-type	qA
+HG01252_mat	10q26	complete chromosome end	5.0	C	1	complete	10-type	qA
+HG01252_pat	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+HG01255_mat	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+HG01255_pat	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+HG01261_mat	10q26	complete chromosome end	29.0	C	1	complete	10-type	qA
+HG01261_pat	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+HG01346_mat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01358_mat	10q26	complete chromosome end	5.0	C	1	complete	10-type	qA
+HG01358_pat	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+HG01361_mat	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+HG01361_pat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01433_mat	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG01496_mat	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG01530_hap1	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+HG01530_hap2	10q26	complete chromosome end	32.0	C	1	complete	10-type	qA
+HG01784_hap2	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+HG01786_hap1	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+HG01786_hap2	10q26	complete chromosome end	25.0	C	1	complete	10-type	qA
+HG01884_mat	10q26	complete chromosome end	5.0	C	1	complete	10-type	qA
+HG01884_pat	10q26	complete chromosome end	11.0	C	1	complete	10-type	qA
+HG01891_pat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG01928_mat	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+HG01928_pat	10q26	complete chromosome end	27.0	C	1	complete	10-type	qA
+HG01934_mat	10q26	complete chromosome end	3.0	C	1	complete	10-type	qA
+HG01934_pat	10q26	complete chromosome end	5.0	C	1	complete	10-type	qA
+HG01943_mat	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+HG01943_pat	10q26	complete chromosome end	24.0	C	1	complete	10-type	qA
+HG01952_mat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01952_pat	10q26	complete chromosome end	20.0	C	1	complete	10-type	qA
+HG01960_pat	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+HG01969_mat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG01969_pat	10q26	complete chromosome end	28.0	C	1	complete	10-type	qA
+HG01975_pat	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG01978_mat	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+HG01978_pat	10q26	complete chromosome end	23.0	C	1	complete	10-type	qA
+HG01981_pat	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG01993_mat	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+HG01993_pat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG02004_mat	10q26	complete chromosome end	23.0	C	1	complete	10-type	qA
+HG02004_pat	10q26	complete chromosome end	25.0	C	1	complete	10-type	qA
+HG02015_mat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG02027_mat	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG02027_pat	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+HG02040_hap1	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+HG02040_hap2	10q26	complete chromosome end	4.0	C	1	complete	10-type	qA
+HG02055_mat	10q26	complete chromosome end	27.0	C	1	complete	10-type	qA
+HG02055_pat	10q26	complete chromosome end	33.0	C	1	complete	10-type	qA
+HG02056_mat	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG02071_mat	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG02071_pat	10q26	complete chromosome end	5.0	C	1	complete	10-type	qA
+HG02074_pat	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG02080_mat	10q26	complete chromosome end	25.0	C	1	complete	10-type	qA
+HG02080_pat	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+HG02109_pat	10q26	complete chromosome end	33.0	C	1	complete	10-type	qA
+HG02129_pat	10q26	complete chromosome end	55.0	C	1	complete	10-type	qA
+HG02132_mat	10q26	complete chromosome end	10.0	C	1	complete	10-type	qA
+HG02135_pat	10q26	complete chromosome end	15.0	C	1	complete	10-type	qA
+HG02145_mat	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+HG02145_pat	10q26	complete chromosome end	34.0	C	1	complete	10-type	qA
+HG02148_mat	10q26	complete chromosome end	29.0	C	1	complete	10-type	qA
+HG02148_pat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG02155_hap1	10q26	complete chromosome end	10.0	C	1	complete	10-type	qA
+HG02155_hap2	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG02165_hap1	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG02165_hap2	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG02178_hap1	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG02178_hap2	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG02257_mat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG02257_pat	10q26	complete chromosome end	15.0	C	1	complete	10-type	qA
+HG02258_mat	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG02273_hap1	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG02273_hap2	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG02293_mat	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG02293_pat	10q26	complete chromosome end	29.0	C	1	complete	10-type	qA
+HG02300_mat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG02300_pat	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG02391_hap2	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG02451_mat	10q26	complete chromosome end	25.0	C	1	complete	10-type	qA
+HG02486_mat	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+HG02486_pat	10q26	complete chromosome end	30.0	C	1	complete	10-type	qA
+HG02514_mat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG02514_pat	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+HG02523_mat	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG02559_pat	10q26	complete chromosome end	28.0	C	1	complete	10-type	qA
+HG02572_mat	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+HG02602_mat	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG02602_pat	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG02615_pat	10q26	complete chromosome end	10.0	C	1	complete	10-type	qA
+HG02630_mat	10q26	complete chromosome end	10.0	C	1	complete	10-type	qA
+HG02630_pat	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+HG02647_mat	10q26	complete chromosome end	30.0	C	1	complete	10-type	qA
+HG02647_pat	10q26	complete chromosome end	40.0	C	1	complete	10-type	qA
+HG02698_pat	10q26	complete chromosome end	11.0	C	1	complete	10-type	qA
+HG02717_mat	10q26	complete chromosome end	41.0	C	1	complete	10-type	qA
+HG02717_pat	10q26	complete chromosome end	77.0	C	1	complete	10-type	qA
+HG02723_mat	10q26	complete chromosome end	32.0	C	1	complete	10-type	qA
+HG02735_mat	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+HG02735_pat	10q26	complete chromosome end	20.0	C	1	complete	10-type	qA
+HG02738_mat	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+HG02738_pat	10q26	complete chromosome end	36.0	C	1	complete	10-type	qA
+HG02809_mat	10q26	complete chromosome end	8.0	C	1	complete	10-type	qA
+HG02809_pat	10q26	complete chromosome end	49.0	C	1	complete	10-type	qA
+HG02841_mat	10q26	complete chromosome end	44.0	C	1	complete	10-type	qA
+HG02886_mat	10q26	complete chromosome end	10.0	C	1	complete	10-type	qA
+HG02922_hap1	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+HG02965_hap1	10q26	complete chromosome end	43.0	C	1	complete	10-type	qA
+HG02984_mat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG03017_mat	10q26	complete chromosome end	42.0	C	1	complete	10-type	qA
+HG03017_pat	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+HG03041_pat	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+HG03050_mat	10q26	complete chromosome end	65.0	C	1	complete	10-type	qA
+HG03050_pat	10q26	complete chromosome end	20.0	C	1	complete	10-type	qA
+HG03098_pat	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG03130_hap1	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG03130_hap2	10q26	complete chromosome end	45.0	C	1	complete	10-type	qA
+HG03139_hap2	10q26	complete chromosome end	31.0	C	1	complete	10-type	qA
+HG03209_hap1	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG03225_hap1	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG03225_hap2	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+HG03239_mat	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+HG03239_pat	10q26	complete chromosome end	34.0	C	1	complete	10-type	qA
+HG03270_hap1	10q26	complete chromosome end	11.0	C	1	complete	10-type	qA
+HG03270_hap2	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+HG03369_hap1	10q26	complete chromosome end	32.0	C	1	complete	10-type	qA
+HG03369_hap2	10q26	complete chromosome end	29.0	C	1	complete	10-type	qA
+HG03453_mat	10q26	complete chromosome end	56.0	C	1	complete	10-type	qA
+HG03470_hap1	10q26	complete chromosome end	31.0	C	1	complete	10-type	qA
+HG03471_hap1	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG03471_hap2	10q26	complete chromosome end	29.0	C	1	complete	10-type	qA
+HG03486_mat	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG03486_pat	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG03516_mat	10q26	complete chromosome end	77.0	C	1	complete	10-type	qA
+HG03516_pat	10q26	complete chromosome end	32.0	C	1	complete	10-type	qA
+HG03521_hap1	10q26	complete chromosome end	29.0	C	1	complete	10-type	qA
+HG03540_pat	10q26	complete chromosome end	49.0	C	1	complete	10-type	qA
+HG03579_mat	10q26	complete chromosome end	39.0	C	1	complete	10-type	qA
+HG03579_pat	10q26	complete chromosome end	25.0	C	1	complete	10-type	qA
+HG03654_mat	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+HG03654_pat	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+HG03669_mat	10q26	complete chromosome end	23.0	C	1	complete	10-type	qA
+HG03669_pat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG03688_pat	10q26	complete chromosome end	30.0	C	1	complete	10-type	qA
+HG03704_mat	10q26	complete chromosome end	24.0	C	1	complete	10-type	qA
+HG03710_mat	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+HG03742_hap1	10q26	complete chromosome end	10.0	C	1	complete	10-type	qA
+HG03742_hap2	10q26	complete chromosome end	25.0	C	1	complete	10-type	qA
+HG03784_hap1	10q26	complete chromosome end	15.0	C	1	complete	10-type	qA
+HG03804_mat	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG03816_pat	10q26	complete chromosome end	46.0	C	1	complete	10-type	qA
+HG03831_pat	10q26	complete chromosome end	27.0	C	1	complete	10-type	qA
+HG03834_pat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+HG03874_hap1	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+HG03874_hap2	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG03927_mat	10q26	complete chromosome end	5.0	C	1	complete	10-type	qA
+HG03927_pat	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+HG04115_pat	10q26	complete chromosome end	24.0	C	1	complete	10-type	qA
+HG04157_pat	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+HG04184_pat	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+HG04187_mat	10q26	complete chromosome end	31.0	C	1	complete	10-type	qA
+HG04187_pat	10q26	complete chromosome end	38.0	C	1	complete	10-type	qA
+HG04199_mat	10q26	complete chromosome end	20.0	C	1	complete	10-type	qA
+HG04204_mat	10q26	complete chromosome end	33.0	C	1	complete	10-type	qA
+HG04228_pat	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+HG06807_pat	10q26	complete chromosome end	20.0	C	1	complete	10-type	qA
+NA18508_hap2	10q26	complete chromosome end	31.0	C	1	complete	10-type	qA
+NA18565_hap2	10q26	complete chromosome end	9.0	C	1	complete	10-type	qA
+NA18570_hap1	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+NA18608_hap1	10q26	complete chromosome end	19.0	C	1	complete	10-type	qA
+NA18608_hap2	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+NA18620_hap1	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+NA18620_hap2	10q26	complete chromosome end	28.0	C	1	complete	10-type	qA
+NA18747_hap2	10q26	complete chromosome end	4.0	C	1	complete	10-type	qA
+NA18879_hap2	10q26	complete chromosome end	19.0	C	1	complete	10-type	qA
+NA18906_pat	10q26	complete chromosome end	59.0	C	1	complete	10-type	qA
+NA18943_hap1	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+NA18943_hap2	10q26	complete chromosome end	15.0	C	1	complete	10-type	qA
+NA18944_hap1	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+NA18945_hap1	10q26	complete chromosome end	24.0	C	1	complete	10-type	qA
+NA18945_hap2	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+NA18948_hap1	10q26	complete chromosome end	20.0	C	1	complete	10-type	qA
+NA18952_hap1	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+NA18952_hap2	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+NA18959_hap2	10q26	complete chromosome end	5.0	C	1	complete	10-type	qA
+NA18967_hap2	10q26	complete chromosome end	15.0	C	1	complete	10-type	qA
+NA18970_hap2	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+NA18971_hap1	10q26	complete chromosome end	7.0	C	1	complete	10-type	qA
+NA18971_hap2	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+NA18974_hap1	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+NA18974_hap2	10q26	complete chromosome end	11.0	C	1	complete	10-type	qA
+NA18976_hap1	10q26	complete chromosome end	28.0	C	1	complete	10-type	qA
+NA18976_hap2	10q26	complete chromosome end	27.0	C	1	complete	10-type	qA
+NA18982_hap1	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+NA18982_hap2	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+NA18983_hap1	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+NA18983_hap2	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+NA19043_hap1	10q26	complete chromosome end	44.0	C	1	complete	10-type	qA
+NA19043_hap2	10q26	complete chromosome end	47.0	C	1	complete	10-type	qA
+NA19087_hap1	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+NA19087_hap2	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+NA19159_hap1	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+NA19159_hap2	10q26	complete chromosome end	26.0	C	1	complete	10-type	qA
+NA19185_hap2	10q26	complete chromosome end	23.0	C	1	complete	10-type	qA
+NA19240_mat	10q26	complete chromosome end	37.0	C	1	complete	10-type	qA
+NA19240_pat	10q26	complete chromosome end	37.0	C	1	complete	10-type	qA
+NA19338_hap2	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+NA19391_hap1	10q26	complete chromosome end	12.0	C	1	complete	10-type	qA
+NA19443_hap1	10q26	complete chromosome end	59.0	C	1	complete	10-type	qA
+NA19468_hap1	10q26	complete chromosome end	33.0	C	1	complete	10-type	qA
+NA19700_hap1	10q26	complete chromosome end	31.0	C	1	complete	10-type	qA
+NA19700_hap2	10q26	complete chromosome end	43.0	C	1	complete	10-type	qA
+NA19776_hap2	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+NA19835_hap2	10q26	complete chromosome end	33.0	C	1	complete	10-type	qA
+NA19909_hap1	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+NA19909_hap2	10q26	complete chromosome end	55.0	C	1	complete	10-type	qA
+NA20129_pat	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+NA20282_hap2	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+NA20346_hap1	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+NA20346_hap2	10q26	complete chromosome end	15.0	C	1	complete	10-type	qA
+NA20503_hap1	10q26	complete chromosome end	18.0	C	1	complete	10-type	qA
+NA20503_hap2	10q26	complete chromosome end	14.0	C	1	complete	10-type	qA
+NA20752_hap2	10q26	complete chromosome end	19.0	C	1	complete	10-type	qA
+NA20762_hap1	10q26	complete chromosome end	30.0	C	1	complete	10-type	qA
+NA20762_hap2	10q26	complete chromosome end	46.0	C	1	complete	10-type	qA
+NA20799_hap2	10q26	complete chromosome end	30.0	C	1	complete	10-type	qA
+NA20805_hap1	10q26	complete chromosome end	23.0	C	1	complete	10-type	qA
+NA20805_hap2	10q26	complete chromosome end	13.0	C	1	complete	10-type	qA
+NA20806_hap1	10q26	complete chromosome end	28.0	C	1	complete	10-type	qA
+NA20809_hap2	10q26	complete chromosome end	38.0	C	1	complete	10-type	qA
+NA20827_hap1	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+NA20827_hap2	10q26	complete chromosome end	6.0	C	1	complete	10-type	qA
+NA20850_hap2	10q26	complete chromosome end	46.0	C	1	complete	10-type	qA
+NA20870_hap2	10q26	complete chromosome end	3.0	C	1	complete	10-type	qA
+NA20905_hap1	10q26	complete chromosome end	11.0	C	1	complete	10-type	qA
+NA20905_hap2	10q26	complete chromosome end	10.0	C	1	complete	10-type	qA
+NA21093_hap1	10q26	complete chromosome end	64.0	C	1	complete	10-type	qA
+NA21093_hap2	10q26	complete chromosome end	64.0	C	1	complete	10-type	qA
+NA21102_hap2	10q26	complete chromosome end	20.0	C	1	complete	10-type	qA
+NA21106_hap1	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+NA21110_hap1	10q26	complete chromosome end	35.0	C	1	complete	10-type	qA
+NA21110_hap2	10q26	complete chromosome end	21.0	C	1	complete	10-type	qA
+NA21144_hap1	10q26	complete chromosome end	16.0	C	1	complete	10-type	qA
+NA21144_hap2	10q26	complete chromosome end	36.0	C	1	complete	10-type	qA
+NA21309_pat	10q26	complete chromosome end	22.0	C	1	complete	10-type	qA
+hg002v1.1_mat	10q26	complete chromosome end	32.0	C	1	complete	10-type	qA
+hg002v1.1_pat	10q26	complete chromosome end	17.0	C	1	complete	10-type	qA
+HG00146_hap1	10q26	joined from two or more contigs	50.0	Dt+P	2	joined	10-type	qA
+HG00290_hap1	10q26	joined from two or more contigs	43.0	Dt+P	2	joined	10-type	qA
+HG00320_hap1	10q26	joined from two or more contigs	22.0	D+P	2	joined, telomere not assembled	10-type	qA
+HG00323_hap2	10q26	joined from two or more contigs	43.0	Dt+P	2	joined	10-type	qA
+HG00408_mat	10q26	joined from two or more contigs	51.0	A+Dt+P	3	joined	10-type	qA
+HG00408_pat	10q26	joined from two or more contigs	17.0	Dt+P	2	joined	10-type	qA
+HG00544_mat	10q26	joined from two or more contigs	24.0	Dt+P	2	joined	10-type	qA
+HG00544_pat	10q26	joined from two or more contigs	17.0	Dt+P	2	joined	10-type	qA
+HG00558_pat	10q26	joined from two or more contigs	69.0	Dt+P	2	joined	10-type	qA
+HG00706_pat	10q26	joined from two or more contigs	32.0	Dt+P	2	joined	10-type	qA
+HG01167_hap1	10q26	joined from two or more contigs	21.0	Dt+P	2	joined	10-type	qA
+HG01192_pat	10q26	joined from two or more contigs	28.0	D+P	2	joined, telomere not assembled	10-type	qA
+HG01258_pat	10q26	joined from two or more contigs	32.0	Dt+P	2	joined	10-type	qA
+HG01784_hap1	10q26	joined from two or more contigs	38.0	Dt+P	2	joined	10-type	qA
+HG01891_mat	10q26	joined from two or more contigs	32.0	Dt+P	2	joined	10-type	qA
+HG01960_mat	10q26	joined from two or more contigs	21.0	Dt+P	2	joined	10-type	qA
+HG01981_mat	10q26	joined from two or more contigs	49.0	Dt+P	2	joined	10-type	qA
+HG02015_pat	10q26	joined from two or more contigs	63.0	A+Dt+P	3	joined	10-type	qA
+HG02074_mat	10q26	joined from two or more contigs	47.0	A+Dt+P	3	joined	10-type	qA
+HG02083_mat	10q26	joined from two or more contigs	13.0	Dt+P	2	joined	10-type	qA
+HG02083_pat	10q26	joined from two or more contigs	16.0	Dt+P	2	joined	10-type	qA
+HG02109_mat	10q26	joined from two or more contigs	13.0	Dt+P	2	joined	10-type	qA
+HG02132_pat	10q26	joined from two or more contigs	24.0	Dt+P	2	joined	10-type	qA
+HG02135_mat	10q26	joined from two or more contigs	19.0	Dt+P	2	joined	10-type	qA
+HG02280_mat	10q26	joined from two or more contigs	41.0	Dt+P	2	joined	10-type	qA
+HG02391_hap1	10q26	joined from two or more contigs	26.0	Dt+P	2	joined	10-type	qA
+HG02392_hap2	10q26	joined from two or more contigs	37.0	Dt+P	2	joined	10-type	qA
+HG02559_mat	10q26	joined from two or more contigs	46.0	Dt+P	2	joined	10-type	qA
+HG02583_hap1	10q26	joined from two or more contigs	23.0	Dt+P	2	joined	10-type	qA
+HG02583_hap2	10q26	joined from two or more contigs	31.0	Dt+P	2	joined	10-type	qA
+HG02615_mat	10q26	joined from two or more contigs	20.0	Dt+P	2	joined	10-type	qA
+HG02622_mat	10q26	joined from two or more contigs	24.0	Dt+P	2	joined	10-type	qA
+HG02818_pat	10q26	joined from two or more contigs	23.0	Dt+P	2	joined	10-type	qA
+HG02886_pat	10q26	joined from two or more contigs	40.0	D+P	2	joined, telomere not assembled	10-type	qA
+HG02922_hap2	10q26	joined from two or more contigs	38.0	Dt+P	2	joined	10-type	qA
+HG03041_mat	10q26	joined from two or more contigs	33.0	Dt+P	2	joined	10-type	qA
+HG03139_hap1	10q26	joined from two or more contigs	18.0	Dt+P	2	joined	10-type	qA PAS+
+HG03195_hap1	10q26	joined from two or more contigs	14.0	Dt+P	2	joined	10-type	qA
+HG03195_hap2	10q26	joined from two or more contigs	53.0	A+Dt+P	3	joined	10-type	qA
+HG03209_hap2	10q26	joined from two or more contigs	44.0	Dt+P	2	joined	10-type	qA
+HG03521_hap2	10q26	joined from two or more contigs	28.0	Dt+P	2	joined	10-type	qA
+HG03540_mat	10q26	joined from two or more contigs	47.0	Dt+P	2	joined	10-type	qA
+HG03804_pat	10q26	joined from two or more contigs	23.0	Dt+P	2	joined	10-type	qA
+HG03831_mat	10q26	joined from two or more contigs	49.0	Dt+P	2	joined	10-type	qA
+HG03834_mat	10q26	joined from two or more contigs	16.0	Dt+P	2	joined	10-type	qA
+HG03942_pat	10q26	joined from two or more contigs	14.0	Dt+P	2	joined	10-type	qA
+HG04204_pat	10q26	joined from two or more contigs	15.0	Dt+P	2	joined	10-type	qA
+NA18505_hap1	10q26	joined from two or more contigs	54.0	Dt+P	2	joined	10-type	qA
+NA18505_hap2	10q26	joined from two or more contigs	10.0	Dt+P	2	joined	10-type	qA
+NA18906_mat	10q26	joined from two or more contigs	67.0	A+Dt+P	3	joined	10-type	qA
+NA19391_hap2	10q26	joined from two or more contigs	9.0	Dt+P	2	joined	10-type	qA
+NA19682_hap1	10q26	joined from two or more contigs	42.0	Dt+P	2	joined	10-type	qA
+NA19835_hap1	10q26	joined from two or more contigs	14.0	Dt+P	2	joined	10-type	qA
+NA20129_mat	10q26	joined from two or more contigs	34.0	Dt+P	2	joined	10-type	qA
+NA21309_mat	10q26	joined from two or more contigs	14.0	Dt+P	2	joined	10-type	qA

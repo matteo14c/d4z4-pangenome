@@ -1,0 +1,175 @@
+level	lineage	lineage_copy_count	n_clusters_containing_lineage	observed	null_mean	null_sd	z_descriptive	empirical_p_value	bh_fdr_within_test_family	permutations	alternative_direction	tested	degenerate	status	major
+lineage	L01	24870.0	1156.0	23659.0	23659.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L01
+lineage	L02	32755.0	14218.0	5632.0	5240.30715	55.8655775	7.011345225	9.999900001e-06	5.555500001e-05	100000	higher	True	False	FDR < 0.05	L02
+lineage	L03	9767.0	4621.0	3367.0	959.61781	26.55942923	90.64133757	9.999900001e-06	5.555500001e-05	100000	higher	True	False	FDR < 0.05	L03
+lineage	L04	9155.0	8386.0	12.0	118.27901	9.883064475	-10.75364936	1.0	1.0	100000	higher	True	False	not significant	L04
+lineage	L05	7243.0	4485.0	159.0	842.57993	22.71816038	-30.08958113	1.0	1.0	100000	higher	True	False	not significant	L05
+lineage	L06	5698.0	4353.0	2.0	265.51203	14.47687726	-18.20227009	1.0	1.0	100000	higher	True	False	not significant	L06
+lineage	L07	5201.0	4818.0	78.0	109.31302	8.575246847	-3.651559023	0.9999500005	1.0	100000	higher	True	False	not significant	L07
+lineage	L08	4331.0	3424.0	1.0	196.24847	12.32701394	-15.8390727	1.0	1.0	100000	higher	True	False	not significant	L08
+lineage	L09	5037.0	3853.0	436.0	187.22856	12.56773808	19.79444817	9.999900001e-06	5.555500001e-05	100000	higher	True	False	FDR < 0.05	L09
+lineage	L10	4594.0	4213.0	1.0	37.43242	5.728568141	-6.359777715	1.0	1.0	100000	higher	True	False	not significant	L10
+lineage	L11	3558.0	3546.0	5.0	3.8383	1.316523114	0.8824000031	0.2949870501	0.7762817108	100000	higher	True	False	not significant	L11
+lineage	L12	4860.0	3846.0	263.0	183.96384	11.68260213	6.765287317	9.999900001e-06	5.555500001e-05	100000	higher	True	False	FDR < 0.05	L12
+lineage	L13	5077.0	5068.0	1.0	1.29428	1.029378104	-0.2858813479	0.7609823902	1.0	100000	higher	True	False	not significant	L13
+lineage	L14	4721.0	4713.0	3.0	1.20012	0.9997359579	1.80035537	0.103298967	0.3562033345	100000	higher	True	False	not significant	L14
+lineage	L15	3007.0	2791.0	0.0	30.53169	4.931798429	-6.190782215	1.0	1.0	100000	higher	True	False	not significant	L15
+lineage	l16	3185.0	2670.0	3.0	65.53238	7.45470667	-8.388308591	1.0	1.0	100000	higher	True	False	not significant	l16
+lineage	l17	3157.0	2233.0	457.0	166.09941	11.18828529	26.00046232	9.999900001e-06	5.555500001e-05	100000	higher	True	False	FDR < 0.05	l17
+lineage	l18	3006.0	1608.0	1397.0	222.65784	13.24607287	88.65587343	9.999900001e-06	5.555500001e-05	100000	higher	True	False	FDR < 0.05	l18
+lineage	l19	2919.0	2912.0	7.0	1.44731	1.062912868	5.224031216	2.99997e-05	0.0001428557143	100000	higher	True	False	FDR < 0.05	l19
+lineage	l20	1589.0	1588.0	0.0	0.07333	0.2606774081	-0.2813055436	1.0	1.0	100000	higher	True	False	not significant	l20
+lineage	l21	1013.0	1013.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l21
+lineage	l22	1329.0	1329.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l22
+lineage	l23	1042.0	1041.0	1.0	0.1382	0.3451097796	2.497176408	0.1382086179	0.406495935	100000	higher	True	False	not significant	l23
+lineage	l24	955.0	950.0	0.0	1.06983	0.8745020132	-1.223359105	1.0	1.0	100000	higher	True	False	not significant	l24
+lineage	l25	907.0	903.0	4.0	0.61908	0.721900238	4.683361803	0.000499995	0.0020833125	100000	higher	True	False	FDR < 0.05	l25
+sub-lineage	L01.s01	10712.0	588.0	10024.0	9939.9694	5.980067194	14.05178191	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L01
+sub-lineage	L01.s02	2587.0	240.0	1760.0	1497.87331	14.06940865	18.63096713	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L01
+sub-lineage	L01.s03	2479.0	174.0	1804.0	1616.29776	12.55938131	14.94518204	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L01
+sub-lineage	L01.s04	2694.0	149.0	2220.0	2101.65134	9.73966407	12.15120554	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L01
+sub-lineage	L01.s05	2215.0	348.0	1297.0	1187.46127	11.21242882	9.769402489	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L01
+sub-lineage	L01.s06	1506.0	282.0	664.0	493.0643	12.34103259	13.85100466	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L01
+sub-lineage	L01.s07	667.0	139.0	229.0	154.12946	8.584918177	8.721171065	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L01
+sub-lineage	L01.s08	645.0	82.0	337.0	267.67363	7.695551483	9.008629226	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L01
+sub-lineage	L02.s01	7185.0	6612.0	4.0	73.92815	7.947262898	-8.799023122	1.0	1.0	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s02	2952.0	2948.0	4.0	1.10363	0.893594328	3.241258264	0.005889941101	0.05677516996	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s03	2942.0	2937.0	4.0	1.44896	0.9597473201	2.65803295	0.0193498065	0.1537525165	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s04	2338.0	2334.0	3.0	0.39077	0.5896175092	4.4252926	0.0031699683	0.03213692001	100000	higher	True	False	FDR < 0.05	L02
+sub-lineage	L02.s05	2381.0	2378.0	2.0	0.53057	0.6549545596	2.243560226	0.08069919301	0.5047992073	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s06	1883.0	1883.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L02
+sub-lineage	L02.s07	2149.0	2146.0	2.0	0.53172	0.6513016518	2.254377823	0.07870921291	0.5047992073	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s08	1905.0	1901.0	3.0	0.76101	0.7058426028	3.172081129	0.0116798832	0.1056580203	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s09	721.0	714.0	7.0	2.86899	1.242773664	3.324024414	0.0011899881	0.0148875107	100000	higher	True	False	FDR < 0.05	L02
+sub-lineage	L02.s10	1955.0	1954.0	0.0	0.10953	0.3123030245	-0.3507170646	1.0	1.0	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s11	1468.0	1468.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L02
+sub-lineage	L02.s12	1663.0	1661.0	1.0	0.46694	0.598804673	0.8902068137	0.4121158788	1.0	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s13	1328.0	1319.0	2.0	1.33517	1.050357592	0.6329558667	0.3948660513	1.0	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s14	1145.0	1143.0	2.0	0.37049	0.5493333777	2.96634078	0.0342796572	0.2399576004	100000	higher	True	False	not significant	L02
+sub-lineage	L02.s15	740.0	740.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L02
+sub-lineage	L03.s01	1071.0	1068.0	2.0	0.44817	0.5888239559	2.635473615	0.0459895401	0.3108258572	100000	higher	True	False	not significant	L03
+sub-lineage	L03.s02	1112.0	1101.0	10.0	3.07702	1.377747408	5.02485431	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L03
+sub-lineage	L03.s03	1895.0	1892.0	2.0	0.2948	0.5156287036	3.307030792	0.027199728	0.1999180008	100000	higher	True	False	not significant	L03
+sub-lineage	L03.s04	1877.0	1875.0	1.0	0.15126	0.3726934563	2.277313931	0.1460085399	0.7597612519	100000	higher	True	False	not significant	L03
+sub-lineage	L03.s05	1294.0	1292.0	0.0	0.12315	0.341444106	-0.3606739664	1.0	1.0	100000	higher	True	False	not significant	L03
+sub-lineage	L03.s06	883.0	881.0	0.0	0.12352	0.3411199343	-0.362101383	1.0	1.0	100000	higher	True	False	not significant	L03
+sub-lineage	L03.s07	867.0	867.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L03
+sub-lineage	L03.s08	768.0	768.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L03
+sub-lineage	L04.s01	2872.0	2860.0	11.0	3.44721	1.531186865	4.932637663	1.99998e-05	0.0003178346595	100000	higher	True	False	FDR < 0.05	L04
+sub-lineage	L04.s02	1958.0	1957.0	0.0	0.10923	0.3119275671	-0.3501774499	1.0	1.0	100000	higher	True	False	not significant	L04
+sub-lineage	L04.s03	1902.0	1902.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L04
+sub-lineage	L04.s04	928.0	927.0	0.0	0.05792	0.2335921095	-0.2479535809	1.0	1.0	100000	higher	True	False	not significant	L04
+sub-lineage	L04.s05	753.0	752.0	1.0	0.20143	0.4010685167	1.991106174	0.2014379856	0.8840535474	100000	higher	True	False	not significant	L04
+sub-lineage	L04.s06	742.0	742.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L04
+sub-lineage	L05.s01	1918.0	1914.0	4.0	1.09029	0.8533801708	3.40962926	0.0030599694	0.03213692001	100000	higher	True	False	FDR < 0.05	L05
+sub-lineage	L05.s02	1876.0	1875.0	1.0	0.17958	0.3838372358	2.137416393	0.1795882041	0.8799822001	100000	higher	True	False	not significant	L05
+sub-lineage	L05.s03	1489.0	1335.0	154.0	57.02585	5.043538617	19.22740309	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L05
+sub-lineage	L05.s04	1068.0	1068.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L05
+sub-lineage	L05.s05	892.0	889.0	0.0	0.42533	0.6041393805	-0.7040262789	1.0	1.0	100000	higher	True	False	not significant	L05
+sub-lineage	L06.s01	728.0	724.0	0.0	1.33737	0.9395698394	-1.423385409	1.0	1.0	100000	higher	True	False	not significant	L06
+sub-lineage	L06.s02	1703.0	1701.0	2.0	0.80083	0.6919113463	1.733126659	0.1596284037	0.8091508739	100000	higher	True	False	not significant	L06
+sub-lineage	L06.s03	931.0	906.0	0.0	4.90004	1.996483909	-2.454334832	1.0	1.0	100000	higher	True	False	not significant	L06
+sub-lineage	L06.s04	907.0	907.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L06
+sub-lineage	L06.s05	880.0	589.0	0.0	38.03231	5.723328233	-6.645138711	1.0	1.0	100000	higher	True	False	not significant	L06
+sub-lineage	L06.s06	549.0	549.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L06
+sub-lineage	L07.s01	1333.0	1330.0	0.0	0.42319	0.6031087994	-0.7016810241	1.0	1.0	100000	higher	True	False	not significant	L07
+sub-lineage	L07.s02	492.0	415.0	77.0	11.22118	2.804884919	23.45152186	9.999900001e-06	0.0001729394471	100000	higher	True	False	FDR < 0.05	L07
+sub-lineage	L07.s03	1161.0	1160.0	1.0	0.14151	0.348546869	2.463054689	0.1415185848	0.7597612519	100000	higher	True	False	not significant	L07
+sub-lineage	L07.s04	150.0	144.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L07
+sub-lineage	L07.s05	749.0	749.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L07
+sub-lineage	L07.s06	727.0	727.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L07
+sub-lineage	L07.s07	589.0	589.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L07
+sub-lineage	L08.s01	702.0	701.0	1.0	0.40075	0.4900504438	1.222833297	0.4007559924	1.0	100000	higher	True	False	not significant	L08
+sub-lineage	L08.s02	1078.0	1077.0	0.0	0.17711	0.3817617685	-0.4639280688	1.0	1.0	100000	higher	True	False	not significant	L08
+sub-lineage	L08.s03	739.0	739.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L08
+sub-lineage	L08.s04	906.0	906.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L08
+sub-lineage	L08.s05	906.0	906.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L08
+sub-lineage	L09.s01	1895.0	1894.0	0.0	0.07631	0.2654934724	-0.287427029	1.0	1.0	100000	higher	True	False	not significant	L09
+sub-lineage	L09.s02	637.0	637.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L09
+sub-lineage	L09.s03	750.0	750.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L09
+sub-lineage	L09.s04	745.0	740.0	0.0	0.65676	0.7538343999	-0.8712258291	1.0	1.0	100000	higher	True	False	not significant	L09
+sub-lineage	L09.s05	569.0	569.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L09
+sub-lineage	L09.s06	441.0	436.0	0.0	1.0673	0.8684530557	-1.228966831	1.0	1.0	100000	higher	True	False	not significant	L09
+sub-lineage	L10.s01	2172.0	2171.0	0.0	0.08604	0.280423106	-0.3068220776	1.0	1.0	100000	higher	True	False	not significant	L10
+sub-lineage	L10.s02	1040.0	1039.0	1.0	0.18981	0.3921506903	2.066017019	0.1898181018	0.8840535474	100000	higher	True	False	not significant	L10
+sub-lineage	L10.s03	3.0	3.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L10
+sub-lineage	L10.s04	640.0	640.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L10
+sub-lineage	L10.s05	739.0	739.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L10
+sub-lineage	L11.s01	719.0	715.0	0.0	1.33203	0.9431362993	-1.412340932	1.0	1.0	100000	higher	True	False	not significant	L11
+sub-lineage	L11.s02	873.0	870.0	0.0	0.1912	0.4235593937	-0.4514124886	1.0	1.0	100000	higher	True	False	not significant	L11
+sub-lineage	L11.s03	589.0	589.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L11
+sub-lineage	L11.s04	456.0	456.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L11
+sub-lineage	L11.s05	332.0	332.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L11
+sub-lineage	L11.s06	6.0	3.0	3.0	2.0016	0.6334962036	1.576015759	0.2014679853	0.8840535474	100000	higher	True	False	not significant	L11
+sub-lineage	L11.s07	297.0	295.0	2.0	0.3125	0.5128584113	3.290381834	0.024099759	0.1840345233	100000	higher	True	False	not significant	L11
+sub-lineage	L11.s08	270.0	270.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L11
+sub-lineage	L11.s09	16.0	16.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L11
+sub-lineage	L12.s01	1341.0	1339.0	1.0	0.14699	0.3679455665	2.318304874	0.14199858	0.7597612519	100000	higher	True	False	not significant	L12
+sub-lineage	L12.s02	1339.0	1339.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L12
+sub-lineage	L12.s03	792.0	790.0	1.0	0.48	0.5969757114	0.871057214	0.4266157338	1.0	100000	higher	True	False	not significant	L12
+sub-lineage	L12.s04	1095.0	1095.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L12
+sub-lineage	L12.s05	293.0	293.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L12
+sub-lineage	L13.s01	2261.0	2260.0	0.0	0.12815	0.3342567539	-0.3833879152	1.0	1.0	100000	higher	True	False	not significant	L13
+sub-lineage	L13.s02	454.0	454.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L13
+sub-lineage	L13.s03	450.0	450.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L13
+sub-lineage	L13.s04	403.0	403.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L13
+sub-lineage	L13.s05	440.0	440.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L13
+sub-lineage	L13.s06	295.0	294.0	1.0	0.21391	0.4100640339	1.916993286	0.2139178608	0.9114761025	100000	higher	True	False	not significant	L13
+sub-lineage	L13.s07	291.0	291.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L13
+sub-lineage	L13.s08	275.0	269.0	0.0	0.88205	0.845492636	-1.043237945	1.0	1.0	100000	higher	True	False	not significant	L13
+sub-lineage	L13.s09	208.0	208.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L13
+sub-lineage	L14.s01	1800.0	1800.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L14
+sub-lineage	L14.s02	939.0	938.0	1.0	0.28735	0.4525262175	1.574825883	0.2873571264	1.0	100000	higher	True	False	not significant	L14
+sub-lineage	L14.s03	743.0	738.0	0.0	0.66106	0.7570070518	-0.8732547451	1.0	1.0	100000	higher	True	False	not significant	L14
+sub-lineage	L14.s04	453.0	451.0	2.0	0.25559	0.4710029213	3.703607602	0.015799842	0.1308493957	100000	higher	True	False	not significant	L14
+sub-lineage	L14.s05	293.0	293.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L14
+sub-lineage	L14.s06	292.0	292.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L14
+sub-lineage	L14.s07	201.0	201.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L14
+sub-lineage	L15.s01	1038.0	1038.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L15
+sub-lineage	L15.s02	0.0	0.0	0.0	0.0	0.0				100000	higher	False	False	not tested (no labelled slot)	L15
+sub-lineage	L15.s03	925.0	925.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L15
+sub-lineage	L15.s04	758.0	542.0	0.0	30.50219	4.935086139	-6.180680365	1.0	1.0	100000	higher	True	False	not significant	L15
+sub-lineage	L15.s05	286.0	286.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	L15
+sub-lineage	l16.s01	879.0	857.0	0.0	2.27948	1.423007705	-1.601874671	1.0	1.0	100000	higher	True	False	not significant	l16
+sub-lineage	l16.s02	306.0	306.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l16
+sub-lineage	l16.s03	456.0	456.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l16
+sub-lineage	l16.s04	453.0	453.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l16
+sub-lineage	l16.s05	314.0	314.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l16
+sub-lineage	l16.s06	186.0	186.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l16
+sub-lineage	l16.s07	299.0	296.0	3.0	0.39898	0.5890288275	4.415777087	0.0023599764	0.02720913967	100000	higher	True	False	FDR < 0.05	l16
+sub-lineage	l16.s08	292.0	292.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l16
+sub-lineage	l17.s01	748.0	748.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l17
+sub-lineage	l17.s02	727.0	727.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l17
+sub-lineage	l17.s03	590.0	588.0	2.0	0.23493	0.455848544	3.872053609	0.0140398596	0.1214034918	100000	higher	True	False	not significant	l17
+sub-lineage	l17.s04	469.0	469.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l17
+sub-lineage	l17.s05	455.0	455.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l17
+sub-lineage	l17.s06	168.0	168.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l17
+sub-lineage	l18.s01	699.0	699.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l18
+sub-lineage	l18.s02	621.0	620.0	0.0	0.24977	0.4328798299	-0.576996161	1.0	1.0	100000	higher	True	False	not significant	l18
+sub-lineage	l18.s03	549.0	549.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l18
+sub-lineage	l18.s04	315.0	315.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l18
+sub-lineage	l18.s05	292.0	292.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l18
+sub-lineage	l18.s06	271.0	271.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l18
+sub-lineage	l18.s07	259.0	259.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l18
+sub-lineage	l19.s01	1646.0	1640.0	6.0	1.23106	0.9766735772	4.882839171	5.999940001e-05	0.0008819911801	100000	higher	True	False	FDR < 0.05	l19
+sub-lineage	l19.s02	406.0	406.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l19
+sub-lineage	l19.s03	323.0	323.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l19
+sub-lineage	l19.s04	335.0	335.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l19
+sub-lineage	l19.s05	209.0	208.0	1.0	0.22454	0.4172790294	1.858372804	0.2245477545	0.9233152423	100000	higher	True	False	not significant	l19
+sub-lineage	l20.s01	862.0	861.0	0.0	0.07318	0.2604317331	-0.280994943	1.0	1.0	100000	higher	True	False	not significant	l20
+sub-lineage	l20.s02	76.0	76.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l20
+sub-lineage	l20.s03	361.0	361.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l20
+sub-lineage	l20.s04	290.0	290.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l20
+sub-lineage	l21.s01	726.0	726.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l21
+sub-lineage	l21.s02	0.0	0.0	0.0	0.0	0.0				100000	higher	False	False	not tested (no labelled slot)	l21
+sub-lineage	l21.s03	287.0	287.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l21
+sub-lineage	l22.s01	740.0	740.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l22
+sub-lineage	l22.s02	589.0	589.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l22
+sub-lineage	l23.s01	453.0	453.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l23
+sub-lineage	l23.s02	296.0	296.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l23
+sub-lineage	l23.s03	293.0	292.0	1.0	0.13632	0.3431280484	2.51707782	0.1363286367	0.7597612519	100000	higher	True	False	not significant	l23
+sub-lineage	l24.s01	442.0	437.0	0.0	1.07171	0.8784689385	-1.219974837	1.0	1.0	100000	higher	True	False	not significant	l24
+sub-lineage	l24.s02	296.0	296.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l24
+sub-lineage	l24.s03	217.0	217.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l24
+sub-lineage	l25.s01	455.0	455.0	0.0	0.0	0.0		1.0	1.0	100000	higher	True	True	degenerate (null SD 0)	l25
+sub-lineage	l25.s02	452.0	448.0	4.0	0.62382	0.7249059302	4.657404305	0.0005899941001	0.00788446661	100000	higher	True	False	FDR < 0.05	l25
